@@ -865,21 +865,21 @@
   "mobile": 50,
   "total": 60,
   "competition": "낮음",
-  "date": "2026-11-21"
+  "date": "2026-11-29"
  },
  "비크": {
-  "pc": 60,
-  "mobile": 490,
-  "total": 550,
-  "competition": "높음",
-  "date": "2026-11-21"
+  "pc": 70,
+  "mobile": 500,
+  "total": 570,
+  "competition": "중간",
+  "date": "2026-11-29"
  },
  "비크마을": {
   "pc": 5,
   "mobile": 5,
   "total": 10,
   "competition": "낮음",
-  "date": "2026-11-21"
+  "date": "2026-11-29"
  },
  "블랙프라이데이": {
   "pc": 89800,
@@ -1167,5 +1167,26 @@
   "total": 70,
   "competition": "높음",
   "date": "2026-11-28"
+ },
+ "아이슬란드신혼여행": {
+  "pc": 170,
+  "mobile": 420,
+  "total": 590,
+  "competition": "높음",
+  "date": "2026-11-29"
+ },
+ "아이슬란드여행": {
+  "pc": 1830,
+  "mobile": 7000,
+  "total": 8830,
+  "competition": "높음",
+  "date": "2026-11-29"
+ },
+ "아이슬란드신혼여행추천": {
+  "pc": 5,
+  "mobile": 5,
+  "total": 10,
+  "competition": "낮음",
+  "date": "2026-11-29"
  }
 }
