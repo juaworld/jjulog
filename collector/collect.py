@@ -203,6 +203,58 @@ def fetch_visitors(blog_id):
 
 # ---------------------------------------------------------------- 글 본문 분석
 
+# ---------------------------------------------------------------- 원고 점검 (블라이 통합분석 참고)
+
+# 형태소 분석기 없이 어절에서 흔한 조사·어미만 떼어 낸다 (근사치)
+JOSA = sorted("은 는 이 가 을 를 에 의 도 로 으로 에서 와 과 까지 부터 에게 한테 이나 나 랑 이랑 만 께서 에는 에도 "
+              "에서도 으로는 로는 이라 라서 이라서 이에요 예요 입니다 이고 하고 처럼 보다 마다 인데 이죠 이다".split(),
+              key=len, reverse=True)
+STOP = set("그리고 그래서 하지만 그런데 정말 진짜 너무 아주 많이 조금 이렇게 저렇게 그렇게 있어요 했어요 합니다 "
+           "있습니다 했습니다 하는 있는 없는 같은 이번 저희 제가 우리 여기 거기 이런 그런 저런 하나 가지".split())
+# 블라이가 나누는 유형을 따라 직접 만든 목록 (블라이 목록 자체는 비공개)
+FLAG_WORDS = {
+    "비속어": "존나 졸라 씨발 시발 개새 병신 지랄 미친놈 꺼져 닥쳐 ㅅㅂ ㅂㅅ".split(),
+    "상업어": "최저가 특가 할인 무료 공짜 쿠폰 이벤트 구매 판매 주문 가격 결제 협찬 광고 체험단 공구 사은품 적립".split(),
+    "금융광고": "보험 대출 투자 수익 금리 주식 코인 재테크 적금 예금 펀드 신용 카드론 대부".split(),
+    "강조어": "진짜 정말 아주 가장 최고 제일 특별 완전 무조건 대박 최강 역대급 강추 레전드 미쳤".split(),
+}
+
+
+def words(text):
+    """한글·영문 어절 → 조사 뗀 낱말 (두 글자 이상)."""
+    out = []
+    for w in re.findall(r"[가-힣A-Za-z]+", text):
+        for j in JOSA:
+            if len(w) > len(j) + 1 and w.endswith(j):
+                w = w[:-len(j)]
+                break
+        if len(w) >= 2:
+            out.append(w)
+    return out
+
+
+def post_links(main, blog_id):
+    """본문 링크: 글감 링크(oglink)는 같은 링크가 썸네일·제목으로 두 번 나와 id로 한 번만 센다."""
+    seen, links = set(), []
+    for a in re.finditer(r"<a\b[^>]*__se_link[^>]*>", main):
+        tag = a.group(0)
+        kind = re.search(r'data-linktype="(\w+)"', tag)
+        href = re.search(r'href="(https?://[^"]+)"', tag)
+        if not href or not kind or kind.group(1) in ("img", "sticker"):
+            continue
+        lid = re.search(r'"id"\s*:\s*"([^"]+)"', html.unescape(tag))
+        key = lid.group(1) if lid else (href.group(1), a.start())
+        if key in seen:
+            continue
+        seen.add(key)
+        links.append(html.unescape(href.group(1)))
+    mine = re.compile(rf"^https?://(m\.)?blog\.naver\.com/{re.escape(blog_id)}\b", re.I)
+    internal = [u for u in links if mine.match(u)]
+    external = [u for u in links if not mine.match(u)]
+    dup = len(internal) - len(set(internal))
+    return internal, external, dup
+
+
 def analyze_post(blog_id, log_no, title, keyword):
     """글 본문을 읽어 원고 지표와 최적화 점수(0~100)를 낸다."""
     try:
@@ -224,28 +276,59 @@ def analyze_post(blog_id, log_no, title, keyword):
         "videos": main.count("se-video"),
         "quotes": main.count("se-quotation-container"),
         "headings": main.count("se-section-sectionTitle"),
-        "links": main.count("se-oglink") // 2,
+        "links": 0,
         "maps": min(main.count("se-placesMap"), 1),
         "title_len": len(title),
         # 띄어쓰기를 무시하고 센다 (태그는 붙여 쓰고 본문은 띄어 쓰는 경우가 많음)
         "kw_count": text.replace(" ", "").count(keyword.replace(" ", "")) if keyword else None,
     }
 
+    # 블라이 통합분석 항목: 제목 형태소 수, 제목·본문 연관성, 형태소 과다 반복, 비속어·상업어, 링크
+    internal, external, dup = post_links(main, blog_id)
+    m["links"] = len(internal) + len(external)
+    m["links_internal"], m["links_external"], m["links_dup"] = len(internal), len(external), dup
+    tw = [w for w in dict.fromkeys(words(title)) if w not in STOP]
+    body_words = words(text)
+    counts = {}
+    for w in body_words:
+        counts[w] = counts.get(w, 0) + 1
+    joined = text.replace(" ", "")
+    m["title_words"] = len(tw)
+    m["title_in_body"] = round(sum(1 for w in tw if w in joined) / len(tw), 2) if tw else None
+    top = sorted(((c, w) for w, c in counts.items() if w not in STOP), reverse=True)[:5]
+    m["top_words"] = [[w, c] for c, w in top]
+    vocab = set(words(title)) | set(body_words)  # 낱말 단위로 비교 ('대부분'이 '대부'로 잡히지 않게)
+    m["flags"] = {kind: sorted(w for w in lst if w in vocab) for kind, lst in FLAG_WORDS.items()}
+
     checks = []  # (점수, 만점, 통과 여부, 팁)
 
     def add(ok_ratio, weight, tip):
         checks.append((weight * ok_ratio, weight, ok_ratio >= 0.99, tip))
 
-    add(min(1, chars / 1500), 30, f"본문 {chars:,}자 — 1,500자 이상 권장")
-    add(min(1, m["images"] / 8), 20, f"사진 {m['images']}장 — 8장 이상 권장")
-    add(1 if 15 <= m["title_len"] <= 40 else 0.5, 10, f"제목 {m['title_len']}자 — 15~40자 권장")
+    add(min(1, chars / 1500), 20, f"본문 {chars:,}자 — 1,500자 이상 권장")
+    add(min(1, m["images"] / 8), 15, f"사진 {m['images']}장 — 8장 이상 권장")
+    title_ok = (0.5 if 15 <= m["title_len"] <= 40 else 0.25) + (0.5 if 3 <= len(tw) <= 12 else 0.25)
+    add(title_ok, 10, f"제목 {m['title_len']}자·낱말 {len(tw)}개 — 15~40자, 낱말 3~12개 권장")
     if keyword:
         k = m["kw_count"] or 0
-        add(1 if 3 <= k <= 10 else (0.6 if k else 0), 20, f"대표 키워드 '{keyword}' 본문 {k}회 — 3~10회 권장")
+        add(1 if 3 <= k <= 10 else (0.6 if k else 0), 15, f"대표 키워드 '{keyword}' 본문 {k}회 — 3~10회 권장")
     else:
-        add(0, 20, "태그가 없어요 — 대표 키워드를 태그 첫 번째에 넣어보세요")
+        add(0, 15, "태그가 없어요 — 대표 키워드를 태그 첫 번째에 넣어보세요")
+    rel = m["title_in_body"]
+    if rel is not None:
+        add(1 if rel >= 0.7 else rel / 0.7, 10,
+            f"제목 낱말 중 본문에 나오는 건 {round(rel * 100)}% — 70% 이상이면 제목과 본문이 어울려요")
+    over = [w for c, w in top if c > 20]
+    add(0 if over else 1, 5, f"'{', '.join(over)}' 본문 {top[0][0] if top else 0}회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요")
     add(1 if (m["headings"] + m["quotes"]) >= 2 else 0.5, 10, "소제목·인용구로 문단 나누기")
-    add(1 if (m["videos"] or m["maps"]) else 0.5, 10, "동영상이나 지도 1개 이상")
+    add(1 if (m["videos"] or m["maps"]) else 0.5, 5, "동영상이나 지도 1개 이상")
+    ext = len(external)
+    add(1 if not ext and not dup else 0.7 if ext <= 2 and not dup else 0.3, 5,
+        f"외부 링크 {ext}개{f' · 같은 내부 링크 {dup}번 중복' if dup else ''} — 외부(특히 단축·제휴) 링크는 적을수록 안전")
+    f = m["flags"]
+    risky = f["비속어"] + f["금융광고"] + f["상업어"]
+    add(0 if f["비속어"] else 1 if len(risky) <= 3 else 0.5, 5,
+        "주의 단어: " + ", ".join(f"{k} {', '.join(v)}" for k, v in f.items() if v and k != "강조어"))
     score = round(sum(c[0] for c in checks))
     m["score"] = score
     m["tips"] = [c[3] for c in checks if not c[2]]
@@ -895,6 +978,9 @@ def collect_blog(blog_id, out, cfg, stamp):
             item["total_search"] = tot or old["total_search"]
             if item["status"] == "누락" and item["total_search"] == "노출":
                 item["status"] = "노출"
+            # 발행 하루 안 된 글은 아직 검색 색인 전이라 누락으로 치지 않는다 (노출률 계산에서도 빠짐)
+            if item["status"] == "누락" and stamp - datetime.fromisoformat(p["date"]) < timedelta(hours=24):
+                item["status"] = "반영 대기"
         else:
             item["status"], item["total_search"] = "검색 비허용", None
         item["keywords"] = [{"keyword": t, **search.rank(t, p["logNo"])}

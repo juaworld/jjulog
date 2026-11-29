@@ -303,7 +303,7 @@ function ago(iso) {
   return Math.round(m / 1440) + "일 전";
 }
 
-const BLOG_TAB = {"노출": ["s-ok", "블로그탭 노출"], "누락": ["s-miss", "블로그탭 누락"], "에러": ["s-err", "확인 실패"], "검색 비허용": ["s-off", "검색 꺼짐"]};
+const BLOG_TAB = {"노출": ["s-ok", "블로그탭 노출"], "누락": ["s-miss", "블로그탭 누락"], "에러": ["s-err", "확인 실패"], "검색 비허용": ["s-off", "검색 꺼짐"], "반영 대기": ["s-err", "검색 반영 대기"]};
 const FACTOR_COLOR = {visitors: "var(--coral)", keyword: "var(--sun)", exposure: "var(--leaf)", total: "var(--sky)",
   pace: "#9a6bc0", consistency: "#7a9a3a", engagement: "#c0577f", content: "var(--ink-3)"};
 const COMP = {"낮음": "c-low", "중간": "c-mid", "높음": "c-high"};
@@ -514,7 +514,7 @@ function render(d, history, vseries) {
           <button data-s="all" class="on">전체</button><button data-s="miss">누락</button>
           <button data-s="nototal">통검 미노출</button><button data-s="low">점수 80 미만</button></span></h3>
         <div class="plist" id="postList"></div>
-        <p class="note">블로그탭: 제목 그대로 블로그 검색(정확도·최신)에 보이는지 · 통검: 통합검색 첫 화면에 보이는지 · 동그라미: 글 최적화 점수. 글을 누르면 자세히 보여요.</p>
+        <p class="note">발행 24시간 안 된 글은 '검색 반영 대기'로 보고 노출률 계산에서 빼요. 블로그탭: 제목 그대로 블로그 검색(정확도·최신)에 보이는지 · 통검: 통합검색 첫 화면에 보이는지 · 동그라미: 글 최적화 점수. 글을 누르면 자세히 보여요.</p>
       </section>
     </div>
     <div>
@@ -824,8 +824,13 @@ function renderPosts(posts, filter) {
     <div class="detail">
       ${c ? `<div class="metrics">
         <div>글자 수<b>${fmt(c.chars)}</b></div><div>사진<b>${c.images}</b></div><div>동영상<b>${c.videos}</b></div>
-        <div>인용·소제목<b>${c.quotes + c.headings}</b></div><div>링크<b>${c.links}</b></div><div>제목 길이<b>${c.title_len}</b></div>
-        <div>키워드 반복<b>${c.kw_count ?? "—"}</b></div></div>
+        <div>인용·소제목<b>${c.quotes + c.headings}</b></div>
+        <div>링크 내부·외부<b>${c.links_internal != null ? `${c.links_internal} · ${c.links_external}${c.links_dup ? ` (중복 ${c.links_dup})` : ""}` : c.links}</b></div>
+        <div>제목 길이<b>${c.title_len}자</b></div>${c.title_words != null ? `<div>제목 낱말<b>${c.title_words}개</b></div>` : ""}
+        <div>키워드 반복<b>${c.kw_count ?? "—"}</b></div>
+        ${c.title_in_body != null ? `<div>제목↔본문<b>${pct(c.title_in_body)}</b></div>` : ""}</div>
+        ${c.top_words ? `<div class="note" style="margin:0">많이 쓴 낱말 ${c.top_words.map(([w, n]) => `${esc(w)} ${n}`).join(" · ")}</div>` : ""}
+        ${c.flags && Object.values(c.flags).some(v => v.length) ? `<div class="note" style="margin:0">주의 단어 ${Object.entries(c.flags).filter(([, v]) => v.length).map(([k, v]) => `<b>${esc(k)}</b> ${v.map(esc).join(", ")}`).join(" · ")}</div>` : ""}
         ${c.tips.length ? `<ul class="tips">${c.tips.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : `<div class="note">최적화 체크를 모두 통과했어요 👍</div>`}`
         : `<div class="note">본문을 읽지 못했어요.</div>`}
       <a class="go" href="${esc(p.url)}" target="_blank" rel="noopener">글 열기 ↗</a>
