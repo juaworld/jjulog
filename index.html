@@ -140,6 +140,10 @@ a{color:inherit}
 .diag .bad i{background:var(--plum-soft);color:var(--plum)}
 .diag b{font-weight:700;font-size:14px}
 .diag p{grid-column:2;margin:0;font-size:13px;color:var(--ink-2)}
+.diag > .warn{margin-top:0;color:var(--ink);font-weight:400;font-size:inherit}  /* 히어로의 .warn 배지 스타일이 새지 않게 */
+.diag .m-high i{background:var(--plum-soft);color:var(--plum)}
+.diag .m-mid i{background:var(--sun-soft);color:var(--sun)}
+.diag .m-info i{background:var(--sky-soft);color:var(--sky)}
 
 .tabs{display:inline-flex;background:var(--card-2);border-radius:999px;padding:3px;gap:2px;flex-wrap:wrap}
 .tabs button{border:0;background:none;color:var(--ink-2);border-radius:999px;padding:4px 11px;font:inherit;font-size:12px;cursor:pointer}
@@ -928,10 +932,15 @@ function renderPosts(posts, filter) {
     return `<details class="post"><summary>
       <div style="min-width:0"><div class="tt">${esc(p.title)}</div>
         <div class="mt"><span class="tag ${cls}">${txt}</span>${tot}<span>${esc(p.date.slice(5, 10).replace("-", "/"))}</span>${p.likes != null ? `<span>♥ ${p.likes}</span>` : ""}<span>💬 ${p.comments}</span>
-        ${(p.keywords || []).map(kwChip).join("")}</div></div>
+        ${(p.keywords || []).map(kwChip).join("")}</div>
+        ${p.status === "누락" && p.miss && p.miss.length ? `<div class="mt" style="color:var(--plum)">원인 추정: ${esc(p.miss[0].title)}${p.miss.length > 1 ? ` 외 ${p.miss.length - 1}개` : ""} — 눌러서 보기</div>` : ""}</div>
       <div class="opt" style="--p:${c ? c.score : 0};--c:${color}" title="글 최적화 점수"><span>${c ? c.score : "—"}</span></div>
     </summary>
     <div class="detail">
+      ${p.miss && p.miss.length ? `<div><b style="font-size:14px">${p.status === "누락" ? "왜 누락됐을까" : "반영 전 점검"}</b>
+        <span class="note" style="margin-left:6px">가능성 높은 순 · 네이버는 사유를 알려주지 않아 정황으로 추정</span>
+        <div class="diag" style="margin-top:8px">${p.miss.map(m => `<div class="m-${m.level}"><i>${m.level === "high" ? "!" : m.level === "mid" ? "?" : "i"}</i>
+          <b>${esc(m.title)}</b><p>${esc(m.detail)}</p></div>`).join("")}</div></div>` : ""}
       ${c ? `<div class="metrics">
         <div>글자 수<b>${fmt(c.chars)}</b></div><div>사진<b>${c.images}</b></div><div>동영상<b>${c.videos}</b></div>
         <div>인용·소제목<b>${c.quotes + c.headings}</b></div>

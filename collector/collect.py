@@ -287,6 +287,7 @@ def analyze_post(blog_id, log_no, title, keyword):
     internal, external, dup = post_links(main, blog_id)
     m["links"] = len(internal) + len(external)
     m["links_internal"], m["links_external"], m["links_dup"] = len(internal), len(external), dup
+    m["short_links"] = sum(1 for u in external if SHORT_LINK.match(u))
     tw = [w for w in dict.fromkeys(words(title)) if w not in STOP]
     body_words = words(text)
     counts = {}
@@ -299,6 +300,7 @@ def analyze_post(blog_id, log_no, title, keyword):
     m["top_words"] = [[w, c] for c, w in top]
     vocab = set(words(title)) | set(body_words)  # 낱말 단위로 비교 ('대부분'이 '대부'로 잡히지 않게)
     m["flags"] = {kind: sorted(w for w in lst if w in vocab) for kind, lst in FLAG_WORDS.items()}
+    m["_sig"] = {hash(joined[i:i + 6]) for i in range(0, max(0, len(joined) - 5), 2)}  # 누락 원인: 내 글끼리 중복
 
     checks = []  # (점수, 만점, 통과 여부, 팁)
 
@@ -585,6 +587,85 @@ def estimate_index(posts_12w, checked, visitors, info):
                                       for k in kws if k.get("rank") and k["rank"] <= 10] or [0]),
         },
     }
+
+
+# 단축·제휴 링크로 자주 쓰이는 주소 (네이버가 스팸 신호로 볼 수 있다고 알려진 유형)
+SHORT_LINK = re.compile(r"https?://(www\.)?(3ha\.in|bit\.ly|han\.gl|me2\.do|url\.kr|vo\.la|tinyurl\.com|"
+                        r"link\.coupang\.com|coupa\.ng|myrealt\.rip|abit\.ly|t\.ly|cutt\.ly|is\.gd)/", re.I)
+
+
+def miss_reasons(item, checked, plist, titles, stamp, exposure_rate):
+    """블로그탭 누락 글의 가능성 높은 원인 (네이버는 사유를 알려주지 않아 정황으로 추정).
+    level: high 유력 · mid 가능 · info 참고"""
+    out = []
+    add = lambda level, title, detail: out.append({"level": level, "title": title, "detail": detail})
+    c = item.get("content") or {}
+    age_h = (stamp - datetime.fromisoformat(item["date"])).total_seconds() / 3600
+
+    ranked = [k for k in item.get("keywords", []) if k.get("rank")]
+    if ranked:
+        k = min(ranked, key=lambda k: k["rank"])
+        add("info", "검색엔 들어가 있어요 — 제목 검색에서만 밀린 것",
+            f"태그 '{k['keyword']}' 검색에서 {k['rank']}위로 나와요. 진짜 누락(색인 제외)이 아니라 "
+            "같은 제목·비슷한 제목 글이 많아 제목 그대로 검색했을 때 안 보이는 경우예요.")
+    if age_h < 72:
+        add("mid", f"발행 {round(age_h)}시간 — 아직 반영 중일 수 있어요", "보통 하루 안에, 늦으면 2~3일 뒤 반영돼요. 그 전에 지우거나 다시 올리지 마세요.")
+
+    sig = c.get("_sig") or set()
+    if sig:
+        best, sim = None, 0
+        for o in checked:
+            os_ = (o.get("content") or {}).get("_sig")
+            if o is item or not os_:
+                continue
+            v = len(sig & os_) / min(len(sig), len(os_))
+            if v > sim:
+                best, sim = o, v
+        if sim >= 0.3:
+            add("high", f"내 다른 글과 본문이 {round(sim * 100)}% 겹쳐요 (유사 문서)",
+                f"'{best['title'][:40]}'와 문장이 많이 같아요. 네이버는 비슷한 글 중 하나만 보여줘요 — 겹치는 문단을 새로 쓰세요.")
+
+    tw = set(words(item["title"])) - STOP
+    for no, t in titles.items():
+        if no == item["logNo"] or not tw:
+            continue
+        ow = set(words(t)) - STOP
+        if ow and len(tw & ow) / len(tw | ow) >= 0.7:
+            add("high", "내 예전 글과 제목이 거의 같아요", f"'{t[:40]}' — 제목이 겹치면 한쪽만 노출되기 쉬워요.")
+            break
+
+    day = item["date"][:10]
+    same = sum(1 for p in plist if p["date"][:10] == day)
+    if same >= 3:
+        add("mid", f"같은 날 글 {same}개 발행", "짧은 시간에 몰아 올리면 일부가 늦게 반영되거나 빠질 수 있어요. 하루 1~2개 간격을 두세요.")
+
+    links = c.get("links_external") or 0
+    if c and links:
+        short = c.get("short_links") or 0
+        if short:
+            add("mid", f"단축·제휴 링크 {short}개", "단축 주소·제휴 링크는 스팸 신호로 볼 수 있어요. 원래 주소로 바꾸거나 개수를 줄여 보세요.")
+        elif links >= 3:
+            add("mid", f"외부 링크 {links}개", "외부 링크가 많으면 광고성 글로 볼 수 있어요.")
+    f = c.get("flags") or {}
+    if f.get("비속어"):
+        add("high", "비속어", ", ".join(f["비속어"]) + " — 제목·본문에서 빼세요.")
+    risky = (f.get("금융광고") or []) + (f.get("상업어") or [])
+    if len(risky) >= 3:
+        add("mid", "광고성 단어", ", ".join(risky) + " — 많으면 상업성 글로 분류될 수 있어요.")
+    over = [w for w, n in (c.get("top_words") or []) if n > 20]
+    if over or (c.get("kw_count") or 0) > 15:
+        add("mid", "같은 낱말 반복 과다", f"{', '.join(over) or '대표 키워드'} — 20회 넘게 반복하면 어뷰징으로 볼 수 있어요.")
+    if c and (c.get("chars", 0) < 800 or c.get("images", 0) == 0):
+        add("mid", "본문이 얇아요", f"글자 {c.get('chars', 0):,}자 · 사진 {c.get('images', 0)}장 — 정보가 적은 글은 뒤로 밀려요.")
+    if exposure_rate is not None and exposure_rate < 0.5:
+        add("high", f"다른 글도 많이 누락돼요 (노출률 {round(exposure_rate * 100)}%)",
+            "글 하나가 아니라 블로그 전체 문제(저품질)일 수 있어요. 진단의 '저품질 의심'을 같이 보세요.")
+    if not [o for o in out if o["level"] != "info"]:
+        add("info", "쭈로그가 확인할 수 있는 원인은 없어요",
+            "쭈로그가 못 보는 원인: 발행 뒤 잦은 수정, 다른 사이트·카페에 같은 글·사진, 네이버 일시 지연. "
+            "2~3일 지켜보고, 그래도 누락이면 그때 본문 일부를 새로 쓰세요.")
+    order = {"high": 0, "mid": 1, "info": 2}
+    return sorted(out, key=lambda o: order[o["level"]])
 
 
 def diagnose(idx, checked, plist, visitor_series):
@@ -1060,6 +1141,14 @@ def collect_blog(blog_id, out, cfg, stamp):
 
     idx = estimate_index(posts_12w, checked, visitors, info)
     diag, risk = diagnose(idx, checked, posts_12w, vseries)
+    titles = {p["logNo"]: p["title"] for p in post_stats}
+    for item in checked:
+        if item["status"] in ("누락", "반영 대기"):
+            others = [o for o in checked if o is not item and o["status"] in ("노출", "누락")]
+            rate = sum(o["status"] == "노출" for o in others) / len(others) if len(others) >= 5 else None
+            item["miss"] = miss_reasons(item, checked, plist, titles, stamp, rate)
+    for item in checked:
+        (item.get("content") or {}).pop("_sig", None)
     idx["low_quality_risk"] = risk
     idx["plan"] = level_plan(idx, checked, posts_12w, avg_visitors(visitors), cfg.get("goal_grade", "최적1"))
     idx["reflect"] = reflect_estimate(plist, load_json(os.path.join(out, "history.json"), []), idx, stamp)
