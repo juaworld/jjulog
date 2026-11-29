@@ -1,10 +1,10 @@
 {
  "configured": true,
  "blog_id": "hbokey",
- "updated_at": "2026-11-29T11:50:52.181895+09:00",
+ "updated_at": "2026-11-30T00:24:55.066280+09:00",
  "search_mode": "web",
  "keyword_tool": true,
- "search_calls": 69,
+ "search_calls": 84,
  "search_reused": 0,
  "search_blocked": false,
  "profile": {
@@ -16,9 +16,9 @@
  "info": {
   "name": "쭈아월드｜우당탕탕 신혼일기",
   "nickname": "쭈아",
-  "subscribers": 881,
-  "total_visitors": 63270,
-  "today_visitors": 140,
+  "subscribers": 899,
+  "total_visitors": 63586,
+  "today_visitors": 8,
   "topic": "세계여행",
   "power_blog": false,
   "naver_mate": false,
@@ -26,13 +26,9 @@
   "official": false
  },
  "total_posts": 146,
- "last_post": "2026-11-29T08:50:54.647068+09:00",
+ "last_post": "2026-11-29T08:24:58.322344+09:00",
  "posts_12w": 45,
  "visitors": [
-  {
-   "date": "2026-11-25",
-   "count": 581
-  },
   {
    "date": "2026-11-26",
    "count": 498
@@ -47,11 +43,15 @@
   },
   {
    "date": "2026-11-29",
-   "count": 140
+   "count": 448
+  },
+  {
+   "date": "2026-11-30",
+   "count": 8
   }
  ],
  "index": {
-  "score": 64.2,
+  "score": 63.6,
   "grade": "준최5",
   "grade_index": 5,
   "grades": [
@@ -93,25 +93,25 @@
     "key": "visitors",
     "label": "방문자 규모",
     "weight": 30,
-    "value": 0.669
+    "value": 0.661
    },
    {
     "key": "keyword",
     "label": "키워드 경쟁력",
     "weight": 30,
-    "value": 0.423
+    "value": 0.41
    },
    {
     "key": "exposure",
     "label": "블로그탭 노출",
     "weight": 10,
-    "value": 0.933
+    "value": 1.0
    },
    {
     "key": "total",
     "label": "통합검색 노출",
     "weight": 10,
-    "value": 0.867
+    "value": 0.8
    },
    {
     "key": "pace",
@@ -129,60 +129,60 @@
     "key": "engagement",
     "label": "소통·구독",
     "weight": 5,
-    "value": 0.944
+    "value": 0.948
    }
   ],
   "stats": {
    "weekly_posts": 3.8,
    "weeks_active": 8,
-   "exposure_rate": 0.933,
-   "total_exposure_rate": 0.867,
-   "avg_comments": 51.2,
-   "avg_content_score": 93,
-   "visitors_avg": 472.0,
-   "top10_keywords": 18,
+   "exposure_rate": 1.0,
+   "total_exposure_rate": 0.8,
+   "avg_comments": 52.2,
+   "avg_content_score": 92,
+   "visitors_avg": 438.8,
+   "top10_keywords": 17,
    "best_top10_volume": 6710
   },
   "low_quality_risk": false,
   "plan": {
    "next_grade": "준최6",
    "next_at": 65.9,
-   "need": 1.7,
+   "need": 2.3,
    "this_at": 60.7,
    "scenarios": [
     {
      "label": "최근 12주 평균 속도 그대로",
      "per_week": 3.8,
-     "weeks": 12,
-     "after_4w": 64.7,
-     "after_12w": 65.9
+     "weeks": null,
+     "after_4w": 64.1,
+     "after_12w": 65.3
     },
     {
      "label": "주 3개 · 대표 키워드 월 검색 1~3천, 10위 안",
      "per_week": 3,
-     "weeks": 1,
-     "after_4w": 68.4,
-     "after_12w": 70.2
+     "weeks": 2,
+     "after_4w": 68.2,
+     "after_12w": 70.0
     },
     {
      "label": "주 5개 · 대표 키워드 월 검색 1~3천, 10위 안",
      "per_week": 5,
      "weeks": 2,
-     "after_4w": 70.7,
-     "after_12w": 73.0
+     "after_4w": 70.5,
+     "after_12w": 72.8
     },
     {
      "label": "매일 1개 · 대표 키워드 월 검색 3~5천, 5위 안",
      "per_week": 7,
      "weeks": 1,
-     "after_4w": 73.3,
-     "after_12w": 77.6
+     "after_4w": 73.1,
+     "after_12w": 77.3
     }
    ],
    "levers": [
     {
      "label": "방문자 규모",
-     "how": "하루 방문이 472명 → 944명이 되면",
+     "how": "하루 방문이 439명 → 878명이 되면",
      "gain": 2.2
     },
     {
@@ -193,39 +193,39 @@
     {
      "label": "키워드 경쟁력",
      "how": "새 글 5개를 월 검색 2천 키워드 10위 안에 띄우면",
-     "gain": 1.1
+     "gain": 1.4
     }
    ],
    "goal": {
     "grade": "최적1",
     "at": 75.1,
-    "score": 64.2,
-    "need": 10.9,
+    "score": 63.6,
+    "need": 11.5,
     "progress": 85,
-    "visitors_now": 472,
+    "visitors_now": 439,
     "factors": [
      {
       "key": "visitors",
       "label": "방문자 규모",
-      "points": 20.1,
+      "points": 19.8,
       "max": 30.0
      },
      {
       "key": "keyword",
       "label": "키워드 경쟁력",
-      "points": 12.7,
+      "points": 12.3,
       "max": 30.0
      },
      {
       "key": "exposure",
       "label": "블로그탭 노출",
-      "points": 9.3,
+      "points": 10.0,
       "max": 10.0
      },
      {
       "key": "total",
       "label": "통합검색 노출",
-      "points": 8.7,
+      "points": 8.0,
       "max": 10.0
      },
      {
@@ -251,50 +251,50 @@
      {
       "label": "주 3개",
       "weeks": null,
-      "score_12w": 64.8
+      "score_12w": 64.2
      },
      {
       "label": "주 5개",
       "weeks": null,
-      "score_12w": 67.6
+      "score_12w": 67.0
      },
      {
       "label": "매일 1개",
       "weeks": null,
-      "score_12w": 70.5
+      "score_12w": 69.9
      }
     ],
     "daily": [
      {
       "weeks": 2,
-      "score": 65.2
+      "score": 64.6
      },
      {
       "weeks": 4,
-      "score": 66.3
+      "score": 65.7
      },
      {
       "weeks": 6,
-      "score": 67.3
+      "score": 66.7
      },
      {
       "weeks": 8,
-      "score": 68.4
+      "score": 67.8
      },
      {
       "weeks": 10,
-      "score": 69.4
+      "score": 68.8
      },
      {
       "weeks": 12,
-      "score": 70.5
+      "score": 69.9
      }
     ],
-    "after_daily": 70.5,
-    "remain_after_daily": 4.6,
+    "after_daily": 69.9,
+    "remain_after_daily": 5.2,
     "finish": [
      {
-      "how": "하루 방문 472명 → 약 1958명"
+      "how": "하루 방문 439명 → 약 2193명"
      }
     ]
    }
@@ -302,7 +302,7 @@
   "reflect": {
    "grade": "준최5",
    "since": "2026-10-30",
-   "days": 31,
+   "days": 32,
    "gap": {
     "from": "2026-08-28",
     "to": "2026-10-01",
@@ -312,8 +312,8 @@
    "weeks_left": 4,
    "daily_then": {
     "weeks": 4,
-    "score": 66.3,
-    "grade": "준최6"
+    "score": 65.7,
+    "grade": "준최5"
    }
   }
  },
@@ -321,17 +321,17 @@
   {
    "level": "good",
    "title": "블로그탭 노출",
-   "detail": "최근 글 93%가 블로그 검색에 보여요."
+   "detail": "최근 글 100%가 블로그 검색에 보여요."
   },
   {
    "level": "good",
    "title": "통합검색 진입",
-   "detail": "최근 글 87%가 통합검색(통검)에도 떠요."
+   "detail": "최근 글 80%가 통합검색(통검)에도 떠요."
   },
   {
    "level": "good",
    "title": "최근 7일 발행",
-   "detail": "최근 7일 동안 8개 발행. 주 3개 이상이 지수에 유리해요."
+   "detail": "최근 7일 동안 7개 발행. 주 3개 이상이 지수에 유리해요."
   },
   {
    "level": "warn",
@@ -341,22 +341,22 @@
   {
    "level": "good",
    "title": "글 최적화",
-   "detail": "최근 글 평균 93점. 글자 수·사진·키워드 반복을 맞추면 올라가요."
+   "detail": "최근 글 평균 92점. 글자 수·사진·키워드 반복을 맞추면 올라가요."
   },
   {
    "level": "warn",
    "title": "방문자 추세",
-   "detail": "최근 5일 평균 406명, 그 전 5일 대비 -31%."
+   "detail": "최근 5일 평균 353명, 그 전 5일 대비 -40%."
   }
  ],
  "posts": [
   {
    "logNo": "224489876244",
-   "title": "아이슬란드 신혼여행 추천 이유 5가지｜오로라, 빙하, 렌트카 여행 직접 가 보니",
+   "title": "아이슬란드 신혼여행 추천 이유 5가지, 9월 오로라 빙하 렌트카 후기",
    "url": "https://blog.naver.com/hbokey/224489876244",
-   "date": "2026-11-29T08:50:54.647068+09:00",
-   "comments": 4,
-   "likes": 13,
+   "date": "2026-11-29T08:24:58.322344+09:00",
+   "comments": 35,
+   "likes": 34,
    "category": "해외여행·신혼여행",
    "tags": [
     "아이슬란드신혼여행",
@@ -380,7 +380,7 @@
     "9월아이슬란드",
     "오로라여행"
    ],
-   "status": "누락",
+   "status": "반영 대기",
    "total_search": "미노출",
    "keywords": [
     {
@@ -424,29 +424,87 @@
     }
    ],
    "content": {
-    "chars": 1773,
+    "chars": 1705,
     "images": 22,
     "videos": 0,
     "quotes": 7,
     "headings": 0,
-    "links": 16,
+    "links": 4,
     "maps": 0,
-    "title_len": 44,
-    "kw_count": 5,
+    "title_len": 38,
+    "kw_count": 2,
+    "links_internal": 3,
+    "links_external": 1,
+    "links_dup": 0,
+    "short_links": 1,
+    "title_words": 8,
+    "title_in_body": 0.88,
+    "top_words": [
+     [
+      "오로라",
+      10
+     ],
+     [
+      "아이슬란드",
+      10
+     ],
+     [
+      "신혼여행",
+      8
+     ],
+     [
+      "빙하",
+      8
+     ],
+     [
+      "얼음",
+      6
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "결제"
+     ],
+     "금융광고": [
+      "보험"
+     ],
+     "강조어": [
+      "가장",
+      "아주",
+      "정말",
+      "제일",
+      "진짜",
+      "최고"
+     ]
+    },
     "score": 90,
     "tips": [
-     "제목 44자 — 15~40자 권장",
-     "동영상이나 지도 1개 이상"
+     "대표 키워드 '아이슬란드신혼여행' 본문 2회 — 3~10회 권장",
+     "동영상이나 지도 1개 이상",
+     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
-   }
+   },
+   "miss": [
+    {
+     "level": "mid",
+     "title": "발행 16시간 — 아직 반영 중일 수 있어요",
+     "detail": "보통 하루 안에, 늦으면 2~3일 뒤 반영돼요. 그 전에 지우거나 다시 올리지 마세요."
+    },
+    {
+     "level": "mid",
+     "title": "단축·제휴 링크 1개",
+     "detail": "단축 주소·제휴 링크는 스팸 신호로 볼 수 있어요. 원래 주소로 바꾸거나 개수를 줄여 보세요."
+    }
+   ]
   },
   {
    "logNo": "224485736146",
    "title": "아이슬란드 블루라군 예약 방법과 후기｜실리카 머드팩과 인워터바 꿀팁",
    "url": "https://blog.naver.com/hbokey/224485736146",
    "date": "2026-11-28T12:00:00+09:00",
-   "comments": 41,
-   "likes": 36,
+   "comments": 44,
+   "likes": 39,
    "category": "해외여행·신혼여행",
    "tags": [
     "블루라군",
@@ -484,7 +542,7 @@
    "keywords": [
     {
      "keyword": "블루라군",
-     "rank": 2,
+     "rank": 3,
      "of": 30,
      "volume": {
       "pc": 780,
@@ -528,13 +586,54 @@
     "videos": 0,
     "quotes": 11,
     "headings": 0,
-    "links": 28,
+    "links": 7,
     "maps": 1,
     "title_len": 37,
     "kw_count": 19,
+    "links_internal": 5,
+    "links_external": 2,
+    "links_dup": 0,
+    "short_links": 2,
+    "title_words": 9,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "블루라군",
+      18
+     ],
+     [
+      "아이슬란드",
+      11
+     ],
+     [
+      "시간",
+      11
+     ],
+     [
+      "예약",
+      10
+     ],
+     [
+      "음료",
+      7
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "최저가"
+     ],
+     "금융광고": [],
+     "강조어": [
+      "정말",
+      "제일",
+      "진짜"
+     ]
+    },
     "score": 92,
     "tips": [
-     "대표 키워드 '블루라군' 본문 19회 — 3~10회 권장"
+     "대표 키워드 '블루라군' 본문 19회 — 3~10회 권장",
+     "외부 링크 2개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
    }
   },
@@ -543,8 +642,8 @@
    "title": "중치마 후기 3탄｜치이카와 파자마파티즈 오르골 우사기와 카드팩 언박싱",
    "url": "https://blog.naver.com/hbokey/224485673237",
    "date": "2026-11-27T12:00:00+09:00",
-   "comments": 38,
-   "likes": 33,
+   "comments": 46,
+   "likes": 39,
    "category": "신혼살림·생활 리뷰",
    "tags": [
     "중치마",
@@ -586,8 +685,8 @@
     },
     {
      "keyword": "중치마후기",
-     "rank": 22,
-     "of": 31,
+     "rank": 21,
+     "of": 30,
      "volume": {
       "pc": 120,
       "mobile": 330,
@@ -617,13 +716,50 @@
     "videos": 1,
     "quotes": 7,
     "headings": 0,
-    "links": 20,
+    "links": 5,
     "maps": 0,
     "title_len": 38,
     "kw_count": 8,
-    "score": 99,
+    "links_internal": 3,
+    "links_external": 2,
+    "links_dup": 0,
+    "short_links": 2,
+    "title_words": 8,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "오르골",
+      14
+     ],
+     [
+      "우사기",
+      12
+     ],
+     [
+      "치이카",
+      10
+     ],
+     [
+      "중치마",
+      8
+     ],
+     [
+      "잠옷",
+      7
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "진짜"
+     ]
+    },
+    "score": 98,
     "tips": [
-     "본문 1,437자 — 1,500자 이상 권장"
+     "본문 1,437자 — 1,500자 이상 권장",
+     "외부 링크 2개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
    }
   },
@@ -633,7 +769,7 @@
    "url": "https://blog.naver.com/hbokey/224489752499",
    "date": "2026-11-26T12:00:00+09:00",
    "comments": 68,
-   "likes": 46,
+   "likes": 47,
    "category": "뷰티·헤어 리뷰",
    "tags": [
     "메이플자이미용실",
@@ -706,11 +842,47 @@
     "videos": 1,
     "quotes": 9,
     "headings": 0,
-    "links": 12,
+    "links": 3,
     "maps": 1,
     "title_len": 38,
     "kw_count": 0,
-    "score": 78,
+    "links_internal": 3,
+    "links_external": 0,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 7,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "아이디헤어",
+      10
+     ],
+     [
+      "메종드",
+      8
+     ],
+     [
+      "수민",
+      6
+     ],
+     [
+      "이미지",
+      5
+     ],
+     [
+      "원장님",
+      5
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "진짜"
+     ]
+    },
+    "score": 83,
     "tips": [
      "본문 1,375자 — 1,500자 이상 권장",
      "대표 키워드 '메이플자이미용실' 본문 0회 — 3~10회 권장"
@@ -796,14 +968,53 @@
     "videos": 0,
     "quotes": 18,
     "headings": 0,
-    "links": 16,
+    "links": 23,
     "maps": 0,
     "title_len": 45,
     "kw_count": 5,
-    "score": 90,
+    "links_internal": 4,
+    "links_external": 19,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 10,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "마켓",
+      31
+     ],
+     [
+      "크리스마스",
+      24
+     ],
+     [
+      "출처",
+      19
+     ],
+     [
+      "사진",
+      19
+     ],
+     [
+      "Wikimedia",
+      19
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장",
+      "정말"
+     ]
+    },
+    "score": 86,
     "tips": [
-     "제목 45자 — 15~40자 권장",
-     "동영상이나 지도 1개 이상"
+     "제목 45자·낱말 10개 — 15~40자, 낱말 3~12개 권장",
+     "'마켓, 크리스마스' 본문 31회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "동영상이나 지도 1개 이상",
+     "외부 링크 19개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
    }
   },
@@ -886,12 +1097,51 @@
     "videos": 0,
     "quotes": 9,
     "headings": 0,
-    "links": 20,
+    "links": 5,
     "maps": 1,
     "title_len": 38,
     "kw_count": 4,
-    "score": 100,
-    "tips": []
+    "links_internal": 4,
+    "links_external": 1,
+    "links_dup": 0,
+    "short_links": 1,
+    "title_words": 10,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "아포텍",
+      14
+     ],
+     [
+      "아이슬란드",
+      13
+     ],
+     [
+      "건물",
+      7
+     ],
+     [
+      "소금",
+      6
+     ],
+     [
+      "레이캬비크",
+      6
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "정말",
+      "진짜"
+     ]
+    },
+    "score": 98,
+    "tips": [
+     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
    }
   },
   {
@@ -900,7 +1150,7 @@
    "url": "https://blog.naver.com/hbokey/224485666184",
    "date": "2026-11-23T12:00:00+09:00",
    "comments": 34,
-   "likes": 47,
+   "likes": 48,
    "category": "해외여행·신혼여행",
    "tags": [
     "스톡스네스",
@@ -925,7 +1175,7 @@
     "유럽신혼여행"
    ],
    "status": "노출",
-   "total_search": "노출",
+   "total_search": "미노출",
    "keywords": [
     {
      "keyword": "스톡스네스",
@@ -973,13 +1223,56 @@
     "videos": 0,
     "quotes": 9,
     "headings": 0,
-    "links": 16,
+    "links": 4,
     "maps": 1,
     "title_len": 40,
     "kw_count": 12,
+    "links_internal": 3,
+    "links_external": 1,
+    "links_dup": 0,
+    "short_links": 1,
+    "title_words": 10,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "스톡스네스",
+      12
+     ],
+     [
+      "입장료",
+      10
+     ],
+     [
+      "모래",
+      9
+     ],
+     [
+      "베스트라호른",
+      8
+     ],
+     [
+      "바이킹",
+      8
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "결제",
+      "무료"
+     ],
+     "금융광고": [],
+     "강조어": [
+      "대박",
+      "아주",
+      "제일",
+      "진짜"
+     ]
+    },
     "score": 92,
     "tips": [
-     "대표 키워드 '스톡스네스' 본문 12회 — 3~10회 권장"
+     "대표 키워드 '스톡스네스' 본문 12회 — 3~10회 권장",
+     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
    }
   },
@@ -1021,11 +1314,11 @@
      "rank": null,
      "of": 30,
      "volume": {
-      "pc": 89800,
-      "mobile": 260100,
-      "total": 349900,
+      "pc": 99700,
+      "mobile": 294900,
+      "total": 394600,
       "competition": "높음",
-      "date": "2026-11-22"
+      "date": "2026-11-30"
      },
      "docs": null
     },
@@ -1038,7 +1331,7 @@
       "mobile": 5,
       "total": 10,
       "competition": "높음",
-      "date": "2026-11-22"
+      "date": "2026-11-30"
      },
      "docs": null
     },
@@ -1047,11 +1340,11 @@
      "rank": null,
      "of": 30,
      "volume": {
-      "pc": 7430,
-      "mobile": 19900,
-      "total": 27330,
+      "pc": 8640,
+      "mobile": 24000,
+      "total": 32640,
       "competition": "높음",
-      "date": "2026-11-22"
+      "date": "2026-11-30"
      },
      "docs": null
     }
@@ -1062,15 +1355,59 @@
     "videos": 0,
     "quotes": 12,
     "headings": 0,
-    "links": 27,
+    "links": 7,
     "maps": 0,
     "title_len": 45,
     "kw_count": 8,
+    "links_internal": 3,
+    "links_external": 4,
+    "links_dup": 0,
+    "short_links": 4,
+    "title_words": 9,
+    "title_in_body": 0.89,
+    "top_words": [
+     [
+      "할인",
+      11
+     ],
+     [
+      "여행",
+      11
+     ],
+     [
+      "숙소",
+      11
+     ],
+     [
+      "쿠폰",
+      10
+     ],
+     [
+      "최대",
+      10
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "결제",
+      "이벤트",
+      "쿠폰",
+      "특가",
+      "할인"
+     ],
+     "금융광고": [],
+     "강조어": [
+      "제일"
+     ]
+    },
     "score": 88,
     "tips": [
      "본문 1,389자 — 1,500자 이상 권장",
-     "제목 45자 — 15~40자 권장",
-     "동영상이나 지도 1개 이상"
+     "제목 45자·낱말 9개 — 15~40자, 낱말 3~12개 권장",
+     "동영상이나 지도 1개 이상",
+     "외부 링크 4개 — 외부(특히 단축·제휴) 링크는 적을수록 안전",
+     "주의 단어: 상업어 결제, 이벤트, 쿠폰, 특가, 할인"
     ]
    }
   },
@@ -1153,12 +1490,54 @@
     "videos": 0,
     "quotes": 9,
     "headings": 0,
-    "links": 20,
+    "links": 5,
     "maps": 1,
     "title_len": 38,
     "kw_count": 4,
-    "score": 100,
-    "tips": []
+    "links_internal": 4,
+    "links_external": 1,
+    "links_dup": 0,
+    "short_links": 1,
+    "title_words": 9,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "마을",
+      25
+     ],
+     [
+      "비크",
+      15
+     ],
+     [
+      "교회",
+      13
+     ],
+     [
+      "아이슬란드",
+      12
+     ],
+     [
+      "주유소",
+      9
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "무료"
+     ],
+     "금융광고": [],
+     "강조어": [
+      "가장",
+      "제일"
+     ]
+    },
+    "score": 94,
+    "tips": [
+     "'마을' 본문 25회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
    }
   },
   {
@@ -1240,13 +1619,52 @@
     "videos": 0,
     "quotes": 9,
     "headings": 0,
-    "links": 16,
+    "links": 12,
     "maps": 1,
     "title_len": 37,
     "kw_count": 12,
-    "score": 92,
+    "links_internal": 4,
+    "links_external": 8,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 10,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "치이카",
+      24
+     ],
+     [
+      "예약",
+      14
+     ],
+     [
+      "클리닉",
+      12
+     ],
+     [
+      "더현대",
+      9
+     ],
+     [
+      "출처",
+      8
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "결제",
+      "주문"
+     ],
+     "금융광고": [],
+     "강조어": []
+    },
+    "score": 86,
     "tips": [
-     "대표 키워드 '치이카와클리닉' 본문 12회 — 3~10회 권장"
+     "대표 키워드 '치이카와클리닉' 본문 12회 — 3~10회 권장",
+     "'치이카' 본문 24회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 8개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
    }
   },
@@ -1303,12 +1721,54 @@
     "videos": 0,
     "quotes": 10,
     "headings": 0,
-    "links": 16,
+    "links": 4,
     "maps": 1,
     "title_len": 36,
     "kw_count": 4,
-    "score": 100,
-    "tips": []
+    "links_internal": 3,
+    "links_external": 1,
+    "links_dup": 0,
+    "short_links": 1,
+    "title_words": 9,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "빙하",
+      23
+     ],
+     [
+      "얼음",
+      14
+     ],
+     [
+      "아이슬란드",
+      11
+     ],
+     [
+      "스카프타펠",
+      11
+     ],
+     [
+      "투어",
+      8
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "무료"
+     ],
+     "금융광고": [],
+     "강조어": [
+      "정말",
+      "진짜"
+     ]
+    },
+    "score": 94,
+    "tips": [
+     "'빙하' 본문 23회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
    }
   },
   {
@@ -1346,7 +1806,7 @@
    "keywords": [
     {
      "keyword": "스타벅스프리퀀시북커버",
-     "rank": 9,
+     "rank": 17,
      "of": 31,
      "volume": {
       "pc": 1070,
@@ -1364,14 +1824,54 @@
     "videos": 0,
     "quotes": 8,
     "headings": 0,
-    "links": 16,
+    "links": 4,
     "maps": 0,
     "title_len": 42,
     "kw_count": 5,
+    "links_internal": 4,
+    "links_external": 0,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 9,
+    "title_in_body": 0.89,
+    "top_words": [
+     [
+      "스타벅스",
+      33
+     ],
+     [
+      "코리아",
+      19
+     ],
+     [
+      "사진",
+      19
+     ],
+     [
+      "예약",
+      17
+     ],
+     [
+      "북커버",
+      14
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "무료",
+      "쿠폰"
+     ],
+     "금융광고": [],
+     "강조어": [
+      "제일"
+     ]
+    },
     "score": 89,
     "tips": [
      "본문 1,447자 — 1,500자 이상 권장",
-     "제목 42자 — 15~40자 권장",
+     "제목 42자·낱말 9개 — 15~40자, 낱말 3~12개 권장",
+     "'스타벅스' 본문 33회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
      "동영상이나 지도 1개 이상"
     ]
    }
@@ -1429,10 +1929,47 @@
     "videos": 0,
     "quotes": 10,
     "headings": 0,
-    "links": 16,
+    "links": 4,
     "maps": 1,
     "title_len": 36,
     "kw_count": 4,
+    "links_internal": 4,
+    "links_external": 0,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 8,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "셀포스",
+      14
+     ],
+     [
+      "아이슬란드",
+      11
+     ],
+     [
+      "마을",
+      10
+     ],
+     [
+      "건물",
+      10
+     ],
+     [
+      "신시가지",
+      9
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "정말",
+      "제일"
+     ]
+    },
     "score": 100,
     "tips": []
    }
@@ -1490,13 +2027,52 @@
     "videos": 2,
     "quotes": 8,
     "headings": 0,
-    "links": 16,
+    "links": 4,
     "maps": 1,
     "title_len": 37,
     "kw_count": 16,
+    "links_internal": 3,
+    "links_external": 1,
+    "links_dup": 0,
+    "short_links": 1,
+    "title_words": 9,
+    "title_in_body": 0.89,
+    "top_words": [
+     [
+      "군누베르",
+      15
+     ],
+     [
+      "김이",
+      10
+     ],
+     [
+      "화산",
+      8
+     ],
+     [
+      "전망대",
+      7
+     ],
+     [
+      "레이캬네스",
+      7
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "무료"
+     ],
+     "금융광고": [],
+     "강조어": [
+      "가장"
+     ]
+    },
     "score": 92,
     "tips": [
-     "대표 키워드 '군누베르' 본문 16회 — 3~10회 권장"
+     "대표 키워드 '군누베르' 본문 16회 — 3~10회 권장",
+     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
    }
   },
@@ -1553,13 +2129,54 @@
     "videos": 0,
     "quotes": 10,
     "headings": 0,
-    "links": 24,
+    "links": 6,
     "maps": 0,
     "title_len": 36,
     "kw_count": 9,
-    "score": 95,
+    "links_internal": 4,
+    "links_external": 2,
+    "links_dup": 0,
+    "short_links": 2,
+    "title_words": 8,
+    "title_in_body": 0.88,
+    "top_words": [
+     [
+      "치이카",
+      9
+     ],
+     [
+      "중치마",
+      9
+     ],
+     [
+      "우사기",
+      9
+     ],
+     [
+      "랏코",
+      7
+     ],
+     [
+      "마스코트",
+      6
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "주문"
+     ],
+     "금융광고": [],
+     "강조어": [
+      "정말",
+      "제일",
+      "최강"
+     ]
+    },
+    "score": 96,
     "tips": [
-     "동영상이나 지도 1개 이상"
+     "동영상이나 지도 1개 이상",
+     "외부 링크 2개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
    }
   }
@@ -1567,14 +2184,14 @@
  "post_stats": [
   {
    "logNo": "224489876244",
-   "title": "아이슬란드 신혼여행 추천 이유 5가지｜오로라, 빙하, 렌트카 여행 직접 가 보니",
+   "title": "아이슬란드 신혼여행 추천 이유 5가지, 9월 오로라 빙하 렌트카 후기",
    "url": "https://blog.naver.com/hbokey/224489876244",
    "date": "2026-11-29T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 13,
-   "comments": 4,
+   "likes": 34,
+   "comments": 35,
    "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjNfMjA4/MDAxNzk1NDIyNzc4Mzc0.4ngTreIAjcXWWIAbVoxhVCyk9gAJN0o7Z5a8B3h0CvAg.kojqgrp8bmClU3UqDLN5dvlW8u7l7vc0z6_asQSQwDsg.PNG/thumb_r5.png"
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMzBfNDYg/MDAxNzk1OTY1MjczMzkw.Wthba9uDdLHyPKv-o2ELmseSIfYP4avU692lxYjQEdkg.HEE3TiTSLp4kM6Qy-5G73UbgEVQsZ9fPVgpVeuCW6J4g.PNG/thumb_iceland_reason5.png"
   },
   {
    "logNo": "224485736146",
@@ -1582,8 +2199,8 @@
    "url": "https://blog.naver.com/hbokey/224485736146",
    "date": "2026-11-28T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 36,
-   "comments": 41,
+   "likes": 39,
+   "comments": 44,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjFfMjU4/MDAxNzk1MjIyMDU0ODI0.iBuhBsQu2xPsuVXeKGvaZtEB21znHi3caikE_fVTI3Ig.5DR1ZgvDuDik2wir-R1gfAms-BoJdfS-H3jtgDrlZk8g.PNG/thumb_bluelagoon2.png"
   },
@@ -1593,8 +2210,8 @@
    "url": "https://blog.naver.com/hbokey/224485673237",
    "date": "2026-11-27T08:20:00+09:00",
    "category": "신혼살림·생활 리뷰",
-   "likes": 33,
-   "comments": 38,
+   "likes": 39,
+   "comments": 46,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTZfMjMz/MDAxNzk0Nzg1MTc1NjEw.Yz1CxLe4mZEq8SRNmi_1JG8RJtYVfaNkKBxuqVuCag4g.THiuCZV8oyTjFY3pPO1yVAMJ9YRWx7er6tJlBMNZI1sg.PNG/thumb_j3b.png"
   },
@@ -1604,7 +2221,7 @@
    "url": "https://blog.naver.com/hbokey/224489752499",
    "date": "2026-11-26T08:20:00+09:00",
    "category": "뷰티·헤어 리뷰",
-   "likes": 46,
+   "likes": 47,
    "comments": 68,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjNfMTUg/MDAxNzk1NDAzNTc3MzEx.ikGJVai2gzUj4o6vWqUp6SvFlXyti-F0vmUPKabbS8kg.pKvK7YHhxQiQfZVvgbOMNTg_Vnikbllx2kiEoxE9qTkg.PNG/thumb_h.png"
@@ -1637,7 +2254,7 @@
    "url": "https://blog.naver.com/hbokey/224485666184",
    "date": "2026-11-23T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 47,
+   "likes": 48,
    "comments": 34,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTZfMjIz/MDAxNzk0Nzg1OTEwNTkz.r5PUIsSPlUidCHqA4AFwOtRgqQ_AZri6wMCuEV5a2JYg.FWtA7WCuthYB-H0IE8K8U8atemyZ7704O8S1sSxTUlgg.PNG/thumb_e.png"
@@ -1813,7 +2430,7 @@
    "url": "https://blog.naver.com/hbokey/224467190796",
    "date": "2026-11-07T08:20:00+09:00",
    "category": "신혼살림·생활 리뷰",
-   "likes": 32,
+   "likes": 33,
    "comments": 18,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjY5/MDAxNzkzODUxMzEyODM4.EQbXMq0W1huqAwiSVvUekAHZY6mNqcEYJIQ_Sp55-h8g.no5m6fAt876uG2LNFjcKlCVdvHb4HWb20fAzL3GBXqEg.PNG/thumb_jc.png"
@@ -3177,19 +3794,19 @@
   "count": 21,
   "my_rank": 2,
   "top_percent": 10,
-  "same_topic": 10,
+  "same_topic": 9,
   "my_place": {
    "visitors_avg": 2,
    "subscribers": 5,
    "posts_30d": 1,
-   "total_posts": 12
+   "total_posts": 14
   },
   "averages": {
-   "visitors_avg": 114.0,
-   "subscribers": 650.5,
-   "posts_30d": 14.5,
-   "total_posts": 304.9,
-   "score": 47.0
+   "visitors_avg": 117.9,
+   "subscribers": 660.8,
+   "posts_30d": 16.1,
+   "total_posts": 332.6,
+   "score": 45.1
   },
   "blogs": [
    {
@@ -3197,9 +3814,9 @@
     "name": "제이폴의 유럽 미국 살아가며 담는 여행",
     "nickname": "제이폴",
     "topic": "세계여행",
-    "subscribers": 3924,
-    "today_visitors": 126,
-    "visitors_avg": 347.5,
+    "subscribers": 3927,
+    "today_visitors": 12,
+    "visitors_avg": 304.5,
     "total_posts": 383,
     "posts_30d": 30,
     "shared": [
@@ -3209,11 +3826,11 @@
      },
      {
       "keyword": "레이캬비크맛집",
-      "rank": 5
+      "rank": 4
      },
      {
       "keyword": "아이슬란드맛집",
-      "rank": 10
+      "rank": 8
      },
      {
       "keyword": "블루라군예약",
@@ -3221,7 +3838,7 @@
      }
     ],
     "influencer": false,
-    "score": 77.1,
+    "score": 76.4,
     "rank": 1
    },
    {
@@ -3229,13 +3846,13 @@
     "name": "쭈아월드｜우당탕탕 신혼일기",
     "nickname": "쭈아",
     "topic": "세계여행",
-    "subscribers": 881,
-    "today_visitors": 140,
-    "visitors_avg": 472.0,
+    "subscribers": 899,
+    "today_visitors": 8,
+    "visitors_avg": 438.8,
     "total_posts": 146,
-    "posts_30d": 31,
+    "posts_30d": 30,
     "shared": [],
-    "score": 74.4,
+    "score": 74.0,
     "me": true,
     "rank": 2
    },
@@ -3245,26 +3862,34 @@
     "nickname": "eoye",
     "topic": "맛집",
     "subscribers": 520,
-    "today_visitors": 89,
-    "visitors_avg": 288.2,
-    "total_posts": 644,
+    "today_visitors": 4,
+    "visitors_avg": 288.8,
+    "total_posts": 645,
     "posts_30d": 30,
     "shared": [
      {
+      "keyword": "아이슬란드기념품추천",
+      "rank": 1
+     },
+     {
+      "keyword": "아이슬란드기념품",
+      "rank": 2
+     },
+     {
       "keyword": "아이슬란드셀포스",
-      "rank": 6
+      "rank": 7
      },
      {
       "keyword": "아이슬란드여행",
-      "rank": 8
+      "rank": 11
      },
      {
       "keyword": "레이캬비크맛집추천",
-      "rank": 18
+      "rank": 20
      },
      {
       "keyword": "아이슬란드맛집",
-      "rank": 25
+      "rank": 27
      }
     ],
     "influencer": false,
@@ -3272,46 +3897,14 @@
     "rank": 3
    },
    {
-    "blog_id": "dailysmomo",
-    "name": "모모의 일상'ᴗ'♡",
-    "nickname": "모모",
-    "topic": "맛집",
-    "subscribers": 423,
-    "today_visitors": 116,
-    "visitors_avg": 311.5,
-    "total_posts": 229,
-    "posts_30d": 30,
-    "shared": [
-     {
-      "keyword": "아이슬란드맛집",
-      "rank": 1
-     },
-     {
-      "keyword": "아이슬란드신혼여행",
-      "rank": 10
-     },
-     {
-      "keyword": "아이슬란드신혼여행추천",
-      "rank": 10
-     },
-     {
-      "keyword": "아이슬란드비크",
-      "rank": 10
-     }
-    ],
-    "influencer": false,
-    "score": 71.1,
-    "rank": 4
-   },
-   {
     "blog_id": "myeongmi0408",
     "name": "하고 싶은거 다 해❤️‍",
     "nickname": "명짱 일상로그",
     "topic": "맛집",
     "subscribers": 1118,
-    "today_visitors": 155,
-    "visitors_avg": 500.2,
-    "total_posts": 1059,
+    "today_visitors": 12,
+    "visitors_avg": 514.0,
+    "total_posts": 1060,
     "posts_30d": 20,
     "shared": [
      {
@@ -3324,24 +3917,276 @@
      },
      {
       "keyword": "비크",
-      "rank": 4
+      "rank": 5
      },
      {
       "keyword": "아이슬란드신혼여행추천",
-      "rank": 19
+      "rank": 16
      }
     ],
     "influencer": false,
-    "score": 71.0,
+    "score": 71.1,
+    "rank": 4
+   },
+   {
+    "blog_id": "dailysmomo",
+    "name": "모모의 일상'ᴗ'♡",
+    "nickname": "모모",
+    "topic": "맛집",
+    "subscribers": 423,
+    "today_visitors": 7,
+    "visitors_avg": 308.5,
+    "total_posts": 229,
+    "posts_30d": 29,
+    "shared": [
+     {
+      "keyword": "아이슬란드맛집",
+      "rank": 1
+     },
+     {
+      "keyword": "아이슬란드신혼여행추천",
+      "rank": 6
+     },
+     {
+      "keyword": "아이슬란드비크",
+      "rank": 8
+     },
+     {
+      "keyword": "아이슬란드신혼여행",
+      "rank": 10
+     },
+     {
+      "keyword": "아이슬란드기념품추천",
+      "rank": 11
+     },
+     {
+      "keyword": "아이슬란드기념품",
+      "rank": 11
+     }
+    ],
+    "influencer": false,
+    "score": 70.4,
     "rank": 5
+   },
+   {
+    "blog_id": "i_want_it_",
+    "name": "오늘의 아온",
+    "nickname": "아온",
+    "topic": "세계여행",
+    "subscribers": 1684,
+    "today_visitors": 5,
+    "visitors_avg": 183.5,
+    "total_posts": 400,
+    "posts_30d": 19,
+    "shared": [
+     {
+      "keyword": "레이캬비크맛집",
+      "rank": 2
+     },
+     {
+      "keyword": "레이캬비크맛집추천",
+      "rank": 3
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 4
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 5
+     },
+     {
+      "keyword": "아이슬란드맛집",
+      "rank": 5
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 10
+     },
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 16
+     },
+     {
+      "keyword": "아이슬란드셀포스",
+      "rank": 29
+     }
+    ],
+    "influencer": false,
+    "score": 64.6,
+    "rank": 6
+   },
+   {
+    "blog_id": "roadeat-",
+    "name": "로드투잇",
+    "nickname": "로드잇",
+    "topic": "세계여행",
+    "subscribers": 816,
+    "today_visitors": 8,
+    "visitors_avg": 399.0,
+    "total_posts": 375,
+    "posts_30d": 15,
+    "shared": [
+     {
+      "keyword": "블루라군예약",
+      "rank": 7
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 10
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 12
+     },
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 17
+     }
+    ],
+    "influencer": false,
+    "score": 64.4,
+    "rank": 7
+   },
+   {
+    "blog_id": "dazzle10_",
+    "name": "효용",
+    "nickname": "효용",
+    "topic": "일상·생각",
+    "subscribers": 139,
+    "today_visitors": 8,
+    "visitors_avg": 147.8,
+    "total_posts": 158,
+    "posts_30d": 17,
+    "shared": [
+     {
+      "keyword": "비크마을",
+      "rank": 2
+     },
+     {
+      "keyword": "스톡스네스주차",
+      "rank": 8
+     },
+     {
+      "keyword": "비크",
+      "rank": 8
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 18
+     },
+     {
+      "keyword": "스톡스네스",
+      "rank": 21
+     },
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 21
+     },
+     {
+      "keyword": "아이슬란드기념품추천",
+      "rank": 22
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 26
+     },
+     {
+      "keyword": "스톡스네스입장료",
+      "rank": 26
+     },
+     {
+      "keyword": "아이슬란드셀포스",
+      "rank": 26
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 28
+     }
+    ],
+    "influencer": false,
+    "score": 55.5,
+    "rank": 8
+   },
+   {
+    "blog_id": "lovefromlike",
+    "name": "깨의 체크포인트",
+    "nickname": "깨",
+    "topic": "세계여행",
+    "subscribers": 795,
+    "today_visitors": 3,
+    "visitors_avg": 87.8,
+    "total_posts": 979,
+    "posts_30d": 11,
+    "shared": [
+     {
+      "keyword": "블루라군",
+      "rank": 4
+     },
+     {
+      "keyword": "비크마을",
+      "rank": 13
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 15
+     },
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 19
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 22
+     }
+    ],
+    "influencer": false,
+    "score": 54.7,
+    "rank": 9
+   },
+   {
+    "blog_id": "4traveler_",
+    "name": "포트래블러 | 4인 가족의 세계여행",
+    "nickname": "포트래블러",
+    "topic": "세계여행",
+    "subscribers": 8,
+    "today_visitors": 6,
+    "visitors_avg": 124.8,
+    "total_posts": 27,
+    "posts_30d": 27,
+    "shared": [
+     {
+      "keyword": "아이슬란드비크",
+      "rank": 9
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 14
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 15
+     },
+     {
+      "keyword": "비크",
+      "rank": 18
+     },
+     {
+      "keyword": "아이슬란드여행",
+      "rank": 24
+     }
+    ],
+    "influencer": false,
+    "score": 53.2,
+    "rank": 10
    },
    {
     "blog_id": "rlaskawndo",
     "name": "빛 토탈케어서비스",
     "nickname": "빛 토탈케어",
     "topic": "인테리어·DIY",
-    "subscribers": 2030,
-    "today_visitors": 56,
+    "subscribers": 2035,
+    "today_visitors": 3,
     "visitors_avg": null,
     "total_posts": 473,
     "posts_30d": 30,
@@ -3356,7 +4201,7 @@
      },
      {
       "keyword": "아이슬란드여행",
-      "rank": 12
+      "rank": 13
      },
      {
       "keyword": "아이슬란드비크",
@@ -3364,180 +4209,84 @@
      }
     ],
     "influencer": false,
-    "score": 66.1,
-    "rank": 6
+    "score": 51.7,
+    "rank": 11
    },
    {
-    "blog_id": "i_want_it_",
-    "name": "오늘의 아온",
-    "nickname": "아온",
-    "topic": "세계여행",
-    "subscribers": 1684,
-    "today_visitors": 38,
-    "visitors_avg": 192.2,
-    "total_posts": 400,
-    "posts_30d": 19,
+    "blog_id": "jh_cg93",
+    "name": "꿍이랑 Happy Travel",
+    "nickname": "꿍이트래블",
+    "topic": "국내여행",
+    "subscribers": 107,
+    "today_visitors": 6,
+    "visitors_avg": null,
+    "total_posts": 358,
+    "posts_30d": 30,
     "shared": [
      {
-      "keyword": "레이캬비크맛집",
-      "rank": 2
-     },
-     {
-      "keyword": "레이캬비크맛집추천",
-      "rank": 3
-     },
-     {
-      "keyword": "블루라군",
-      "rank": 4
-     },
-     {
-      "keyword": "아이슬란드블루라군",
-      "rank": 4
-     },
-     {
-      "keyword": "아이슬란드맛집",
+      "keyword": "블루라군예약",
       "rank": 5
      },
      {
-      "keyword": "블루라군예약",
-      "rank": 10
-     },
-     {
-      "keyword": "아이슬란드빙하투어",
-      "rank": 15
-     },
-     {
-      "keyword": "아이슬란드셀포스",
-      "rank": 29
-     }
-    ],
-    "influencer": false,
-    "score": 64.8,
-    "rank": 7
-   },
-   {
-    "blog_id": "roadeat-",
-    "name": "로드투잇",
-    "nickname": "로드잇",
-    "topic": "세계여행",
-    "subscribers": 815,
-    "today_visitors": 111,
-    "visitors_avg": 413.0,
-    "total_posts": 374,
-    "posts_30d": 15,
-    "shared": [
-     {
-      "keyword": "블루라군예약",
-      "rank": 7
-     },
-     {
-      "keyword": "블루라군",
-      "rank": 10
-     },
-     {
-      "keyword": "아이슬란드블루라군",
-      "rank": 10
-     },
-     {
-      "keyword": "아이슬란드빙하투어",
-      "rank": 19
-     }
-    ],
-    "influencer": false,
-    "score": 64.6,
-    "rank": 8
-   },
-   {
-    "blog_id": "lovefromlike",
-    "name": "깨의 체크포인트",
-    "nickname": "깨",
-    "topic": "세계여행",
-    "subscribers": 794,
-    "today_visitors": 26,
-    "visitors_avg": 88.2,
-    "total_posts": 979,
-    "posts_30d": 12,
-    "shared": [
-     {
-      "keyword": "블루라군",
-      "rank": 5
-     },
-     {
-      "keyword": "비크마을",
-      "rank": 11
-     },
-     {
-      "keyword": "아이슬란드블루라군",
-      "rank": 12
-     },
-     {
-      "keyword": "아이슬란드빙하투어",
-      "rank": 20
-     },
-     {
-      "keyword": "블루라군예약",
-      "rank": 21
-     }
-    ],
-    "influencer": false,
-    "score": 55.4,
-    "rank": 9
-   },
-   {
-    "blog_id": "dazzle10_",
-    "name": "효용",
-    "nickname": "효용",
-    "topic": "일상·생각",
-    "subscribers": 139,
-    "today_visitors": 74,
-    "visitors_avg": 138.8,
-    "total_posts": 158,
-    "posts_30d": 17,
-    "shared": [
-     {
-      "keyword": "비크마을",
-      "rank": 2
-     },
-     {
-      "keyword": "비크",
-      "rank": 7
-     },
-     {
-      "keyword": "스톡스네스주차",
-      "rank": 8
-     },
-     {
-      "keyword": "블루라군예약",
+      "keyword": "아이슬란드여행",
       "rank": 16
      },
      {
-      "keyword": "스톡스네스",
-      "rank": 21
-     },
-     {
-      "keyword": "아이슬란드빙하투어",
-      "rank": 23
+      "keyword": "아이슬란드블루라군",
+      "rank": 24
      },
      {
       "keyword": "블루라군",
-      "rank": 25
+      "rank": 29
      },
      {
-      "keyword": "스톡스네스입장료",
-      "rank": 26
-     },
-     {
-      "keyword": "아이슬란드셀포스",
-      "rank": 26
-     },
-     {
-      "keyword": "아이슬란드블루라군",
-      "rank": 27
+      "keyword": "베르사유궁전예약",
+      "rank": 30
      }
     ],
     "influencer": false,
-    "score": 55.2,
-    "rank": 10
+    "score": 48.0,
+    "rank": 12
+   },
+   {
+    "blog_id": "gwang1005",
+    "name": "Pinocchio diary",
+    "nickname": "피노키오 트래블러",
+    "topic": "일상·생각",
+    "subscribers": 181,
+    "today_visitors": 2,
+    "visitors_avg": null,
+    "total_posts": 344,
+    "posts_30d": 8,
+    "shared": [
+     {
+      "keyword": "아이슬란드신혼여행추천",
+      "rank": 4
+     },
+     {
+      "keyword": "아이슬란드신혼여행",
+      "rank": 5
+     },
+     {
+      "keyword": "아이슬란드비크",
+      "rank": 5
+     },
+     {
+      "keyword": "비크",
+      "rank": 10
+     },
+     {
+      "keyword": "아이슬란드여행",
+      "rank": 26
+     },
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 26
+     }
+    ],
+    "influencer": false,
+    "score": 29.8,
+    "rank": 13
    },
    {
     "blog_id": "answer130",
@@ -3545,7 +4294,7 @@
     "nickname": "김쥬",
     "topic": "세계여행",
     "subscribers": 106,
-    "today_visitors": 10,
+    "today_visitors": 2,
     "visitors_avg": null,
     "total_posts": 65,
     "posts_30d": 12,
@@ -3559,169 +4308,33 @@
       "rank": 8
      },
      {
-      "keyword": "레이캬비크맛집",
-      "rank": 12
+      "keyword": "아이슬란드기념품",
+      "rank": 13
      },
      {
-      "keyword": "레이캬비크맛집추천",
+      "keyword": "레이캬비크맛집",
       "rank": 14
      },
      {
+      "keyword": "레이캬비크맛집추천",
+      "rank": 15
+     },
+     {
       "keyword": "블루라군",
-      "rank": 19
+      "rank": 22
      },
      {
       "keyword": "아이슬란드블루라군",
-      "rank": 21
+      "rank": 23
      },
      {
       "keyword": "아이슬란드비크",
-      "rank": 26
-     }
-    ],
-    "influencer": false,
-    "score": 36.4,
-    "rank": 11
-   },
-   {
-    "blog_id": "gwang1005",
-    "name": "Pinocchio diary",
-    "nickname": "피노키오 트래블러",
-    "topic": "일상·생각",
-    "subscribers": 181,
-    "today_visitors": 9,
-    "visitors_avg": null,
-    "total_posts": 344,
-    "posts_30d": 8,
-    "shared": [
-     {
-      "keyword": "아이슬란드신혼여행",
-      "rank": 5
-     },
-     {
-      "keyword": "아이슬란드신혼여행추천",
-      "rank": 5
-     },
-     {
-      "keyword": "아이슬란드비크",
-      "rank": 6
-     },
-     {
-      "keyword": "비크",
-      "rank": 11
-     },
-     {
-      "keyword": "아이슬란드여행",
       "rank": 24
-     },
-     {
-      "keyword": "아이슬란드빙하투어",
-      "rank": 27
      }
     ],
     "influencer": false,
-    "score": 36.4,
-    "rank": 12
-   },
-   {
-    "blog_id": "attachment7",
-    "name": "사랑둥이 미니메추리",
-    "nickname": "하늘보리",
-    "topic": "세계여행",
-    "subscribers": 29,
-    "today_visitors": 16,
-    "visitors_avg": null,
-    "total_posts": 63,
-    "posts_30d": 12,
-    "shared": [
-     {
-      "keyword": "아이슬란드셀포스",
-      "rank": 3
-     },
-     {
-      "keyword": "아이슬란드맛집",
-      "rank": 13
-     },
-     {
-      "keyword": "아이슬란드비크",
-      "rank": 18
-     },
-     {
-      "keyword": "비크",
-      "rank": 19
-     },
-     {
-      "keyword": "아이슬란드빙하투어",
-      "rank": 26
-     }
-    ],
-    "influencer": false,
-    "score": 35.9,
-    "rank": 13
-   },
-   {
-    "blog_id": "yhy0481",
-    "name": "편집샵",
-    "nickname": "사고감",
-    "topic": "",
-    "subscribers": 147,
-    "today_visitors": 13,
-    "visitors_avg": null,
-    "total_posts": 9,
-    "posts_30d": 9,
-    "shared": [
-     {
-      "keyword": "아이슬란드신혼여행추천",
-      "rank": 1
-     },
-     {
-      "keyword": "아이슬란드신혼여행",
-      "rank": 2
-     },
-     {
-      "keyword": "아이슬란드비크",
-      "rank": 4
-     },
-     {
-      "keyword": "아이슬란드빙하투어",
-      "rank": 8
-     }
-    ],
-    "influencer": false,
-    "score": 34.0,
+    "score": 29.3,
     "rank": 14
-   },
-   {
-    "blog_id": "todaygottong",
-    "name": "오늘의 꼬똥.*･",
-    "nickname": "꼬똥",
-    "topic": "세계여행",
-    "subscribers": 39,
-    "today_visitors": 23,
-    "visitors_avg": null,
-    "total_posts": 23,
-    "posts_30d": 7,
-    "shared": [
-     {
-      "keyword": "레이캬비크맛집",
-      "rank": 6
-     },
-     {
-      "keyword": "레이캬비크맛집추천",
-      "rank": 8
-     },
-     {
-      "keyword": "비크마을",
-      "rank": 13
-     },
-     {
-      "keyword": "아이슬란드여행",
-      "rank": 17
-     }
-    ],
-    "influencer": false,
-    "score": 33.9,
-    "rank": 15
    },
    {
     "blog_id": "hslovehr",
@@ -3729,7 +4342,7 @@
     "nickname": "라넌큘리",
     "topic": "세계여행",
     "subscribers": 808,
-    "today_visitors": 2,
+    "today_visitors": 0,
     "visitors_avg": null,
     "total_posts": 686,
     "posts_30d": 7,
@@ -3743,97 +4356,21 @@
       "rank": 7
      },
      {
+      "keyword": "블루라군예약",
+      "rank": 9
+     },
+     {
       "keyword": "스톡스네스입장료",
       "rank": 10
      },
      {
       "keyword": "아이슬란드블루라군",
       "rank": 11
-     },
-     {
-      "keyword": "블루라군예약",
-      "rank": 11
      }
     ],
     "influencer": false,
-    "score": 33.3,
-    "rank": 16
-   },
-   {
-    "blog_id": "apostro-pp",
-    "name": "apostro\"P\"",
-    "nickname": "P들의 일상",
-    "topic": "일상·생각",
-    "subscribers": 32,
-    "today_visitors": 11,
-    "visitors_avg": null,
-    "total_posts": 16,
-    "posts_30d": 9,
-    "shared": [
-     {
-      "keyword": "레이캬비크맛집",
-      "rank": 17
-     },
-     {
-      "keyword": "아이슬란드비크",
-      "rank": 19
-     },
-     {
-      "keyword": "아이슬란드신혼여행",
-      "rank": 20
-     },
-     {
-      "keyword": "아이슬란드맛집",
-      "rank": 28
-     },
-     {
-      "keyword": "아이슬란드신혼여행추천",
-      "rank": 30
-     },
-     {
-      "keyword": "블루라군예약",
-      "rank": 30
-     },
-     {
-      "keyword": "레이캬비크맛집추천",
-      "rank": 30
-     }
-    ],
-    "influencer": false,
-    "score": 30.6,
-    "rank": 17
-   },
-   {
-    "blog_id": "siwol__day",
-    "name": "어제는 끝났고, 내일은 멀었고, 오늘은 모른다.",
-    "nickname": "시월",
-    "topic": "세계여행",
-    "subscribers": 37,
-    "today_visitors": 10,
-    "visitors_avg": null,
-    "total_posts": 27,
-    "posts_30d": 8,
-    "shared": [
-     {
-      "keyword": "비크마을",
-      "rank": 4
-     },
-     {
-      "keyword": "아이슬란드비크",
-      "rank": 13
-     },
-     {
-      "keyword": "아이슬란드여행",
-      "rank": 19
-     },
-     {
-      "keyword": "아이슬란드빙하투어",
-      "rank": 21
-     }
-    ],
-    "influencer": false,
-    "score": 30.4,
-    "rank": 18
+    "score": 27.3,
+    "rank": 15
    },
    {
     "blog_id": "yjjang608",
@@ -3841,47 +4378,131 @@
     "nickname": "지짱",
     "topic": "취미",
     "subscribers": 138,
-    "today_visitors": 4,
+    "today_visitors": 1,
     "visitors_avg": null,
     "total_posts": 31,
     "posts_30d": 9,
     "shared": [
      {
-      "keyword": "레이캬비크맛집",
-      "rank": 3
-     },
-     {
       "keyword": "비크마을",
       "rank": 3
-     },
-     {
-      "keyword": "레이캬비크맛집추천",
-      "rank": 4
      },
      {
       "keyword": "아이슬란드맛집",
       "rank": 4
      },
      {
-      "keyword": "아이슬란드여행",
-      "rank": 13
+      "keyword": "레이캬비크맛집",
+      "rank": 5
+     },
+     {
+      "keyword": "레이캬비크맛집추천",
+      "rank": 5
      },
      {
       "keyword": "아이슬란드빙하투어",
-      "rank": 16
+      "rank": 14
+     },
+     {
+      "keyword": "아이슬란드여행",
+      "rank": 15
+     },
+     {
+      "keyword": "아이슬란드기념품추천",
+      "rank": 21
      },
      {
       "keyword": "아이슬란드신혼여행추천",
-      "rank": 28
+      "rank": 24
      },
      {
       "keyword": "아이슬란드셀포스",
       "rank": 28
+     },
+     {
+      "keyword": "아이슬란드기념품",
+      "rank": 29
      }
     ],
     "influencer": false,
-    "score": 29.8,
-    "rank": 19
+    "score": 24.8,
+    "rank": 16
+   },
+   {
+    "blog_id": "yhy0481",
+    "name": "편집샵",
+    "nickname": "사고감",
+    "topic": "",
+    "subscribers": 149,
+    "today_visitors": 1,
+    "visitors_avg": null,
+    "total_posts": 10,
+    "posts_30d": 10,
+    "shared": [
+     {
+      "keyword": "아이슬란드신혼여행",
+      "rank": 1
+     },
+     {
+      "keyword": "아이슬란드신혼여행추천",
+      "rank": 1
+     },
+     {
+      "keyword": "아이슬란드비크",
+      "rank": 12
+     },
+     {
+      "keyword": "아이슬란드기념품",
+      "rank": 26
+     }
+    ],
+    "influencer": false,
+    "score": 24.3,
+    "rank": 17
+   },
+   {
+    "blog_id": "todaygottong",
+    "name": "오늘의 꼬똥.*･",
+    "nickname": "꼬똥",
+    "topic": "세계여행",
+    "subscribers": 39,
+    "today_visitors": 2,
+    "visitors_avg": null,
+    "total_posts": 23,
+    "posts_30d": 7,
+    "shared": [
+     {
+      "keyword": "레이캬비크맛집",
+      "rank": 3
+     },
+     {
+      "keyword": "아이슬란드기념품추천",
+      "rank": 3
+     },
+     {
+      "keyword": "아이슬란드기념품",
+      "rank": 3
+     },
+     {
+      "keyword": "레이캬비크맛집추천",
+      "rank": 6
+     },
+     {
+      "keyword": "비크마을",
+      "rank": 15
+     },
+     {
+      "keyword": "아이슬란드여행",
+      "rank": 21
+     },
+     {
+      "keyword": "아이슬란드비크",
+      "rank": 30
+     }
+    ],
+    "influencer": false,
+    "score": 22.6,
+    "rank": 18
    },
    {
     "blog_id": "climax2002",
@@ -3889,7 +4510,7 @@
     "nickname": "김삐리리",
     "topic": "세계여행",
     "subscribers": 41,
-    "today_visitors": 9,
+    "today_visitors": 1,
     "visitors_avg": null,
     "total_posts": 121,
     "posts_30d": 4,
@@ -3908,43 +4529,87 @@
      },
      {
       "keyword": "스톡스네스입장료",
-      "rank": 14
+      "rank": 13
      }
     ],
     "influencer": false,
-    "score": 29.2,
-    "rank": 20
+    "score": 20.5,
+    "rank": 19
    },
    {
-    "blog_id": "jjmmiii",
-    "name": "지미의 작업실 밖 기록",
-    "nickname": "지미",
+    "blog_id": "februar_",
+    "name": "Februar_",
+    "nickname": "Februar",
     "topic": "일상·생각",
-    "subscribers": 6,
-    "today_visitors": 1,
+    "subscribers": 145,
+    "today_visitors": 0,
     "visitors_avg": null,
-    "total_posts": 14,
-    "posts_30d": 2,
+    "total_posts": 239,
+    "posts_30d": 4,
     "shared": [
      {
-      "keyword": "스톡스네스주차",
-      "rank": 3
+      "keyword": "레이캬비크맛집추천",
+      "rank": 4
      },
      {
-      "keyword": "스톡스네스입장료",
-      "rank": 5
+      "keyword": "레이캬비크맛집",
+      "rank": 10
      },
      {
-      "keyword": "스톡스네스",
-      "rank": 20
+      "keyword": "아이슬란드맛집",
+      "rank": 14
      },
      {
-      "keyword": "비크마을",
+      "keyword": "아이슬란드기념품추천",
+      "rank": 18
+     },
+     {
+      "keyword": "아이슬란드기념품",
       "rank": 30
      }
     ],
     "influencer": false,
-    "score": 12.7,
+    "score": 20.3,
+    "rank": 20
+   },
+   {
+    "blog_id": "ellen040718",
+    "name": "eun_zip 모음집",
+    "nickname": "리진입니다만",
+    "topic": "",
+    "subscribers": 36,
+    "today_visitors": 2,
+    "visitors_avg": null,
+    "total_posts": 47,
+    "posts_30d": 2,
+    "shared": [
+     {
+      "keyword": "군누베르",
+      "rank": 2
+     },
+     {
+      "keyword": "아이슬란드기념품추천",
+      "rank": 5
+     },
+     {
+      "keyword": "아이슬란드기념품",
+      "rank": 5
+     },
+     {
+      "keyword": "아이슬란드맛집",
+      "rank": 15
+     },
+     {
+      "keyword": "레이캬비크맛집",
+      "rank": 23
+     },
+     {
+      "keyword": "레이캬비크맛집추천",
+      "rank": 29
+     }
+    ],
+    "influencer": false,
+    "score": 19.9,
     "rank": 21
    }
   ]

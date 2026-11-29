@@ -11,7 +11,7 @@
   "mobile": 5,
   "total": 10,
   "competition": "높음",
-  "date": "2026-10-31"
+  "date": "2026-11-30"
  },
  "서울웨딩홀추천": {
   "pc": 320,
@@ -28,39 +28,39 @@
   "date": "2026-10-31"
  },
  "뚜레쥬르아그작케이크": {
-  "pc": null,
-  "mobile": null,
-  "total": 2920,
+  "pc": 230,
+  "mobile": 1570,
+  "total": 1800,
   "competition": "중간",
-  "date": "2026-10-23"
+  "date": "2026-11-30"
  },
  "뚜레쥬르아그작": {
-  "pc": null,
-  "mobile": null,
-  "total": 4100,
-  "competition": "중간",
-  "date": "2026-10-23"
+  "pc": 280,
+  "mobile": 2670,
+  "total": 2950,
+  "competition": "낮음",
+  "date": "2026-11-30"
  },
  "베르사유궁전후기": {
-  "pc": 10,
+  "pc": 5,
   "mobile": 10,
-  "total": 20,
+  "total": 15,
   "competition": "높음",
-  "date": "2026-10-31"
+  "date": "2026-11-30"
  },
  "베르사유궁전": {
-  "pc": null,
-  "mobile": null,
-  "total": 8460,
+  "pc": 1220,
+  "mobile": 5190,
+  "total": 6410,
   "competition": "높음",
-  "date": "2026-10-23"
+  "date": "2026-11-30"
  },
  "베르사유궁전예약": {
-  "pc": null,
-  "mobile": null,
-  "total": 1760,
+  "pc": 260,
+  "mobile": 650,
+  "total": 910,
   "competition": "높음",
-  "date": "2026-10-23"
+  "date": "2026-11-30"
  },
  "루브르박물관줄없이입장": {
   "pc": 5,
@@ -105,18 +105,18 @@
   "date": "2026-10-23"
  },
  "아이슬란드기념품": {
-  "pc": 80,
-  "mobile": 370,
-  "total": 450,
+  "pc": 90,
+  "mobile": 500,
+  "total": 590,
   "competition": "중간",
-  "date": "2026-10-31"
+  "date": "2026-11-30"
  },
  "아이슬란드기념품추천": {
-  "pc": null,
-  "mobile": null,
-  "total": 80,
-  "competition": "중간",
-  "date": "2026-10-23"
+  "pc": 5,
+  "mobile": 40,
+  "total": 45,
+  "competition": "낮음",
+  "date": "2026-11-30"
  },
  "아이슬란드쇼핑": {
   "pc": null,
@@ -154,11 +154,11 @@
   "date": "2026-10-23"
  },
  "잠실긴머리커트": {
-  "pc": null,
-  "mobile": null,
+  "pc": 5,
+  "mobile": 5,
   "total": 10,
   "competition": "낮음",
-  "date": "2026-10-23"
+  "date": "2026-11-30"
  },
  "잠실뿌리볼륨펌": {
   "pc": null,
@@ -252,18 +252,18 @@
   "date": "2026-11-01"
  },
  "웨딩홀체크리스트": {
-  "pc": 280,
-  "mobile": 430,
-  "total": 710,
-  "competition": "높음",
-  "date": "2026-11-01"
+  "pc": 220,
+  "mobile": 370,
+  "total": 590,
+  "competition": "중간",
+  "date": "2026-11-30"
  },
  "웨딩홀투어질문": {
   "pc": 5,
-  "mobile": 10,
-  "total": 15,
-  "competition": "높음",
-  "date": "2026-11-01"
+  "mobile": 5,
+  "total": 10,
+  "competition": "중간",
+  "date": "2026-11-30"
  },
  "디즈니랜드파리": {
   "pc": 100,
@@ -277,14 +277,14 @@
   "mobile": 5,
   "total": 10,
   "competition": "높음",
-  "date": "2026-11-01"
+  "date": "2026-11-30"
  },
  "디즈니랜드파리꿀팁": {
   "pc": 5,
-  "mobile": 20,
-  "total": 25,
+  "mobile": 30,
+  "total": 35,
   "competition": "중간",
-  "date": "2026-11-01"
+  "date": "2026-11-30"
  },
  "생트샤펠": {
   "pc": 480,
@@ -294,18 +294,18 @@
   "date": "2026-11-02"
  },
  "파리생트샤펠": {
-  "pc": 80,
-  "mobile": 160,
-  "total": 240,
+  "pc": 70,
+  "mobile": 110,
+  "total": 180,
   "competition": "높음",
-  "date": "2026-11-02"
+  "date": "2026-11-30"
  },
  "세인트샤펠": {
-  "pc": 10,
-  "mobile": 60,
-  "total": 70,
+  "pc": 5,
+  "mobile": 40,
+  "total": 45,
   "competition": "중간",
-  "date": "2026-11-02"
+  "date": "2026-11-30"
  },
  "용산떡볶이맛집": {
   "pc": 20,
@@ -882,25 +882,25 @@
   "date": "2026-11-29"
  },
  "블랙프라이데이": {
-  "pc": 89800,
-  "mobile": 260100,
-  "total": 349900,
+  "pc": 99700,
+  "mobile": 294900,
+  "total": 394600,
   "competition": "높음",
-  "date": "2026-11-22"
+  "date": "2026-11-30"
  },
  "블랙프라이데이2026": {
   "pc": 5,
   "mobile": 5,
   "total": 10,
   "competition": "높음",
-  "date": "2026-11-22"
+  "date": "2026-11-30"
  },
  "블프": {
-  "pc": 7430,
-  "mobile": 19900,
-  "total": 27330,
+  "pc": 8640,
+  "mobile": 24000,
+  "total": 32640,
   "competition": "높음",
-  "date": "2026-11-22"
+  "date": "2026-11-30"
  },
  "스톡스네스": {
   "pc": 10,
