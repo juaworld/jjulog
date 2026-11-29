@@ -24,7 +24,6 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-import zlib
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1008,17 +1007,18 @@ def collect_blog(blog_id, out, cfg, stamp):
     watch = [{"keyword": kw, **search.rank(kw)} for kw in cfg.get("keywords", [])]
 
     # 지난 키워드 재확인: 최근 글 범위에서 빠졌지만 한 번이라도 10위 안에 들었던 키워드를
-    # 요일로 나눠 하루 최대 15개씩 다시 본다 → 일주일이면 한 바퀴 (노출 성과의 '지금' 상태용)
+    # 가장 오래 확인 안 한 것부터 한 번에 최대 15개씩 다시 본다 (노출 성과의 '지금' 상태용)
     hist_path = os.path.join(out, "history.json")
-    ever = {}
+    ever, checked_on = {}, {}
     for h in load_json(hist_path, []):
         if h.get("blog_id") != blog_id:
             continue
         for k, v in (h.get("kw") or {}).items():
+            checked_on[k] = h["date"]
             if len(v) > 2 and v[0] and v[0] <= 10:
                 ever[k] = v[2]
     current = {k["keyword"] for c in checked for k in c["keywords"]}
-    due = sorted(k for k in ever if k not in current and zlib.crc32(k.encode()) % 7 == stamp.weekday())
+    due = sorted((k for k in ever if k not in current), key=lambda k: (checked_on.get(k, ""), k))
     rechecked = [{"keyword": k, "logNo": ever[k], **search.rank(k, ever[k])} for k in due[:15]]
     if rechecked:
         print(f"지난 키워드 재확인 {len(rechecked)}개")

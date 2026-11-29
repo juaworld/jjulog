@@ -2,9 +2,8 @@ name: 쭈로그 수집
 run-name: ${{ inputs.blog_id && format('쭈로그 수집 · {0}', inputs.blog_id) || '쭈로그 수집' }}
 
 on:
-  schedule:
-    - cron: "0 22 * * *"   # 매일 07:00 (KST)
-  workflow_dispatch:        # Actions 탭에서 수동 실행 (또는 사이트에서 다른 블로그 분석 요청)
+  # 매일 자동 수집은 껐음 — 사이트의 ↻ 버튼(또는 Actions 탭)으로 필요할 때만 갱신
+  workflow_dispatch:        # 사이트 ↻ 버튼 · 다른 블로그 분석 요청 · Actions 탭 수동 실행
     inputs:
       blog_id:
         description: "다른 블로그 아이디 (비우면 내 블로그)"
