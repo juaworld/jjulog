@@ -223,6 +223,28 @@ a{color:inherit}
 .why-l ul{margin:4px 0 0;padding-left:16px;color:var(--ink-2)}
 @media (max-width:600px){.why-l > div{grid-template-columns:42px 1fr;gap:8px}}
 
+/* 키워드 노출 성과 */
+.lg-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+@media (max-width:760px){.lg-cards{grid-template-columns:repeat(2,1fr)}}
+.lg-cards div{background:var(--paper);border-radius:14px;padding:10px 14px;font-size:12px;color:var(--ink-3)}
+.lg-cards b{display:block;font-size:24px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.3}
+.lg-cards b small{font-size:13px;font-weight:500;color:var(--ink-2)}
+.lg-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+@media (max-width:860px){.lg-2{grid-template-columns:1fr}}
+.lg-box{background:var(--paper);border-radius:16px;padding:14px 16px;min-width:0}
+.lg-box h4{margin:0 0 8px;font-size:14px}
+.lg-best{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13px}
+.lg-best span{color:var(--ink-3)}
+.lg-best div{min-width:0}
+.lg-best small{display:block;color:var(--ink-3);font-size:12px}
+.lg-re{display:grid;gap:0}
+.lg-re div{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:7px 0;border-top:1px dashed var(--rule);font-size:13px}
+.lg-re div:first-child{border-top:0}
+.lg-re b{font-weight:700}
+.lg-re em{font-style:normal;font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+.lg-re small{grid-column:1 / -1;color:var(--ink-3);font-size:12px}
+.lg-t .now{color:var(--leaf);font-weight:700}
+
 /* 인기 글 */
 .top-l{display:grid;gap:8px;counter-reset:n}
 .tp{display:grid;grid-template-columns:28px 56px 1fr auto;gap:12px;align-items:center;background:var(--paper);border-radius:16px;padding:10px 14px 10px 10px;text-decoration:none}
@@ -544,6 +566,8 @@ function render(d, history, vseries) {
     </div>
   </div>
 
+  ${history.some(h => h.kw) ? `<section class="sec" id="kwLedger"></section>` : ""}
+
   ${d.post_stats && d.post_stats.length ? `<section class="sec" id="topPosts"></section>` : ""}
 
   ${d.competitors && d.competitors.count > 1 ? `<section class="sec" id="rivals"></section>` : ""}
@@ -558,6 +582,7 @@ function render(d, history, vseries) {
 
   renderPosts(d.posts, "all");
   tabs("#postF", b => renderPosts(d.posts, b.dataset.s));
+  if ($("#kwLedger")) renderLedger(history, d.post_stats || [], d.search_mode);
   if ($("#topPosts")) renderTop(d.post_stats);
   if ($("#rivals")) renderRivals(d.competitors, history);
 
@@ -612,7 +637,8 @@ function whyChange(history, idx, mode) {
     consistency: () => `최근 12주 중 글 쓴 주 ${fromTo(sa.weeks_active, sb.weeks_active, "주")}`,
     engagement: () => `평균 댓글 ${fromTo(sa.avg_comments, sb.avg_comments, "개")} · 구독자 ${fromTo(a.subscribers, b.subscribers, "명")}`,
     keyword: () => {
-      const ka = a.kw || {}, kb = b.kw || {}, n = Object.keys(kb).length || 1;
+      const own = kw => Object.fromEntries(Object.entries(kw || {}).filter(([, v]) => v[3] !== "r"));  // 재확인 키워드 제외
+      const ka = own(a.kw), kb = own(b.kw), n = Object.keys(kb).length || 1;
       const rk = r => r ? r + "위" : "순위 밖";
       const moves = Object.keys(kb).filter(k => k in ka).map(k => {
         const [r0] = ka[k], [r1, vol] = kb[k];
@@ -754,6 +780,87 @@ function renderRivals(c, history) {
 }
 
 // 인기 글: 종합 = 기간 안 최댓값 대비 공감 + 댓글 (+ 조회수 공개 시) 평균
+// 키워드 노출 성과 (블라이 '블로그 노출 성과' 참고): 매일 기록한 키워드 순위로 '블로그탭 10위 안'을 노출로 본다
+function renderLedger(history, postStats, mode) {
+  const TOP = 10, days = history.filter(h => h.kw), today = days[days.length - 1].date;
+  const titles = Object.fromEntries(postStats.map(p => [p.logNo, p.title]));
+  const L = {};
+  days.forEach(h => Object.entries(h.kw).forEach(([k, v]) => {
+    const [r, vol, no] = v;
+    const e = L[k] ||= {k, seen: 0, top: 0, best: null, bestD: null, first: null, last: null, run: 0, maxRun: 0, vol: null, no: null, checked: null, rank: null};
+    e.seen++; e.vol = vol ?? e.vol; e.no = no ?? e.no; e.checked = h.date; e.rank = r;
+    if (r && r <= TOP) {
+      e.top++; e.first ||= h.date; e.last = h.date; e.run++; e.maxRun = Math.max(e.maxRun, e.run);
+      if (e.best == null || r < e.best) { e.best = r; e.bestD = h.date; }
+    } else e.run = 0;
+  }));
+  const all = Object.values(L), ever = all.filter(e => e.top);
+  if (!ever.length) { $("#kwLedger").innerHTML = `<h3 class="hand">키워드 노출 성과</h3><div class="empty">아직 10위 안에 든 키워드가 없어요.</div>`; return; }
+  const isNow = e => e.checked === today && e.rank && e.rank <= TOP;
+  const now = ever.filter(isNow);
+  const dd = s => s ? s.slice(5).replace("-", "/") : "—";
+  const vol = e => e.vol != null ? fmt(e.vol) : "—";
+  const state = e => e.checked === today ? (isNow(e) ? `<span class="now">지금 ${e.rank}위</span>` : `지금 ${e.rank ? e.rank + "위" : "순위 밖"}`)
+    : `${dd(e.checked)} 확인 ${e.rank ? e.rank + "위" : "순위 밖"}`;
+  const title = no => esc(titles[no] || "(지난 글)");
+
+  // 글별
+  const posts = {};
+  ever.forEach(e => { const p = posts[e.no] ||= {no: e.no, kws: [], first: e.first, last: e.last};
+    p.kws.push(e); if (e.first < p.first) p.first = e.first; if (e.last > p.last) p.last = e.last; });
+  const plist = Object.values(posts).sort((a, b) => b.kws.length - a.kws.length || (b.last > a.last ? 1 : -1));
+  const nowPosts = new Set(now.map(e => e.no));
+
+  const biggest = ever.reduce((a, b) => ((b.vol || 0) > (a.vol || 0) ? b : a));
+  const longest = ever.reduce((a, b) => (b.maxRun > a.maxRun ? b : a));
+  const firsts = ever.filter(e => e.best === 1);
+  const most = plist[0];
+  // 마지막 확인 때 10위 밖인 것만 (확인을 못 한 것과 떨어진 것을 섞지 않게)
+  const again = ever.filter(e => !(e.rank && e.rank <= TOP)).sort((a, b) => (b.vol || 0) - (a.vol || 0));
+  const waiting = ever.filter(e => e.checked !== today && e.rank && e.rank <= TOP).length;
+
+  $("#kwLedger").innerHTML = `
+    <h3 class="hand">키워드 노출 성과 <span class="tabs" id="lgF"><button data-m="n" class="on">키워드 수</button><button data-m="v">월 검색량 합</button></span></h3>
+    <div class="lg-cards">
+      <div>10위 안에 든 키워드<b>${ever.length}<small>개</small></b>${dd(days[0].date)}부터 ${days.length}일 기록</div>
+      <div>여러 날 든 키워드<b>${ever.filter(e => e.top >= 2).length}<small>개</small></b>5일 이상 ${ever.filter(e => e.top >= 5).length}개</div>
+      <div>노출을 만든 글<b>${plist.length}<small>개</small></b>지금 노출 중인 글 ${nowPosts.size}개</div>
+      <div>지금 10위 안<b>${now.length}<small>개</small></b>${dd(today)} 수집 기준</div>
+    </div>
+    <div class="chart" id="lgChart"></div>
+    <div class="lg-2">
+      <div class="lg-box"><h4>대표 성과</h4><div class="lg-best">
+        <span>가장 큰 키워드</span><div><b>${esc(biggest.k)}</b><small>월 ${vol(biggest)} · 최고 ${biggest.best}위(${dd(biggest.bestD)}) · ${state(biggest)}</small></div>
+        <span>가장 오래 버틴</span><div><b>${esc(longest.k)}</b><small>${longest.maxRun}일 연속 10위 안 · 월 ${vol(longest)}</small></div>
+        <span>1위 해본 키워드</span><div><b>${firsts.length}개</b><small>${firsts.slice(0, 4).map(e => esc(e.k)).join(" · ")}${firsts.length > 4 ? " 외" : ""}</small></div>
+        <span>키워드 가장 많이 잡은 글</span><div><b style="display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${title(most.no)}</b><small>키워드 ${most.kws.length}개 · 1위 ${most.kws.filter(e => e.best === 1).length}개 · ${dd(most.first)}~${dd(most.last)}</small></div>
+      </div></div>
+      <div class="lg-box"><h4>다시 써볼 키워드 <small style="color:var(--ink-3);font-weight:400">${again.length}개 · 예전엔 10위 안, 마지막 확인 땐 밖${waiting ? ` · 재확인 기다리는 키워드 ${waiting}개` : ""}</small></h4>
+        <div class="lg-re">${again.slice(0, 5).map(e => `<div><b>${esc(e.k)}</b><em>${vol(e)}</em>
+          <small>최고 ${e.best}위(${dd(e.bestD)}) · 10위 안 ${e.top}일 · 마지막 ${dd(e.last)} · ${state(e)}</small></div>`).join("")}</div>
+        ${again.length > 5 ? `<details style="margin-top:6px"><summary class="go" style="cursor:pointer">모두 보기</summary><div class="lg-re">${again.slice(5).map(e => `<div><b>${esc(e.k)}</b><em>${vol(e)}</em>
+          <small>최고 ${e.best}위(${dd(e.bestD)}) · 10위 안 ${e.top}일 · 마지막 ${dd(e.last)} · ${state(e)}</small></div>`).join("")}</div></details>` : ""}
+      </div>
+    </div>
+    <h4 style="margin:0 0 8px;font-size:14px">글별 성과 <small style="color:var(--ink-3);font-weight:400">${plist.length}개</small></h4>
+    <div class="rt-wrap"><table class="rt lg-t"><tr><th>#</th><th>글</th><th>잡은 키워드</th><th>1위</th><th>최고 순위</th><th>기간</th><th>지금</th></tr>
+      ${plist.slice(0, 10).map((p, i) => { const b = p.kws.reduce((a, x) => (x.best < a.best || (x.best === a.best && (x.vol || 0) > (a.vol || 0)) ? x : a));
+        const n = p.kws.filter(isNow).length;
+        return `<tr><td>${i + 1}</td><td>${p.no ? `<a href="https://blog.naver.com/${esc(days[0].blog_id || "")}/${esc(p.no)}" target="_blank" rel="noopener">${title(p.no)}</a>` : title(p.no)}</td>
+        <td>${p.kws.length}개</td><td>${p.kws.filter(e => e.best === 1).length}개</td><td>${b.best}위 <span class="sub" style="display:inline">${esc(b.k)}</span></td>
+        <td>${dd(p.first)}~${dd(p.last)}</td><td>${n ? `<span class="now">노출 중 ${n}</span>` : "—"}</td></tr>`; }).join("")}</table></div>
+    <p class="note">노출 = 블로그탭 ${TOP}위 안 (블라이는 통합검색 블로그 칸 위치라 숫자가 달라요). 추적 대상은 최근 글 15개의 태그 + 예전에 10위 안에 들었던 키워드(요일 나눠 주 1회 재확인).
+      ${mode === "api" ? "" : "기본 모드는 30위 안팎까지만 봐요. "}'지금'은 오늘 확인한 키워드만, 나머지는 마지막 확인 날짜로 보여요.</p>`;
+
+  const draw = m => barChart($("#lgChart"), days.map(h => {
+    const top = Object.entries(h.kw).filter(([, v]) => v[0] && v[0] <= TOP && v[3] !== "r");  // 재확인분은 날마다 달라 빼고 그림
+    const y = m === "v" ? top.reduce((a, [, v]) => a + (v[1] || 0), 0) : top.length;
+    return {x: dd(h.date), y, label: `${h.date} · 10위 안 ${top.length}개 · 월 검색량 합 ${fmt(top.reduce((a, [, v]) => a + (v[1] || 0), 0))}`};
+  }));
+  draw("n");
+  tabs("#lgF", b => draw(b.dataset.m));
+}
+
 function renderTop(all) {
   const hasViews = all.some(p => p.views != null);
   const SORT = {score: "종합", likes: "공감", comments: "댓글", ...(hasViews ? {views: "조회수"} : {})};

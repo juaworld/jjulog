@@ -24,6 +24,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import zlib
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1006,14 +1007,31 @@ def collect_blog(blog_id, out, cfg, stamp):
 
     watch = [{"keyword": kw, **search.rank(kw)} for kw in cfg.get("keywords", [])]
 
+    # 지난 키워드 재확인: 최근 글 범위에서 빠졌지만 한 번이라도 10위 안에 들었던 키워드를
+    # 요일로 나눠 하루 최대 15개씩 다시 본다 → 일주일이면 한 바퀴 (노출 성과의 '지금' 상태용)
+    hist_path = os.path.join(out, "history.json")
+    ever = {}
+    for h in load_json(hist_path, []):
+        if h.get("blog_id") != blog_id:
+            continue
+        for k, v in (h.get("kw") or {}).items():
+            if len(v) > 2 and v[0] and v[0] <= 10:
+                ever[k] = v[2]
+    current = {k["keyword"] for c in checked for k in c["keywords"]}
+    due = sorted(k for k in ever if k not in current and zlib.crc32(k.encode()) % 7 == stamp.weekday())
+    rechecked = [{"keyword": k, "logNo": ever[k], **search.rank(k, ever[k])} for k in due[:15]]
+    if rechecked:
+        print(f"지난 키워드 재확인 {len(rechecked)}개")
+
     # 키워드 검색량 (검색광고 API 키가 있을 때)
     tool = KeywordTool()
-    all_kw = [k["keyword"] for c in checked for k in c["keywords"]] + [w["keyword"] for w in watch]
+    all_kw = ([k["keyword"] for c in checked for k in c["keywords"]] + [w["keyword"] for w in watch]
+              + [r["keyword"] for r in rechecked])
     kv_path = os.path.join(DATA_DIR, "keyword_volumes.json")
     kv_cache = load_json(kv_path, {})
     vols = tool.volumes(all_kw, kv_cache)
     save_json(kv_path, kv_cache)
-    for k in [k for c in checked for k in c["keywords"]] + watch:
+    for k in [k for c in checked for k in c["keywords"]] + watch + rechecked:
         k["volume"] = vols.get(k["keyword"].replace(" ", ""))
         k["docs"] = search.doc_counts.get(k["keyword"])
 
@@ -1069,7 +1087,6 @@ def collect_blog(blog_id, out, cfg, stamp):
         "competitors": competitors,
     })
 
-    hist_path = os.path.join(out, "history.json")
     today = stamp.strftime("%Y-%m-%d")
     history = [h for h in load_json(hist_path, []) if h.get("blog_id") == blog_id and h["date"] != today]
     history.append({
@@ -1088,8 +1105,10 @@ def collect_blog(blog_id, out, cfg, stamp):
                     for f in idx["factors"]},
         "stats": {k: idx["stats"].get(k) for k in ("visitors_avg", "weekly_posts", "weeks_active",
                                                   "avg_comments", "top10_keywords")},
-        "kw": {k["keyword"]: [k.get("rank"), (k.get("volume") or {}).get("total")]
-               for c in checked for k in c.get("keywords", []) if not k.get("error")},
+        "kw": {k["keyword"]: [k.get("rank"), (k.get("volume") or {}).get("total"), c["logNo"]]
+               for c in checked for k in c.get("keywords", []) if not k.get("error")}
+              | {r["keyword"]: [r.get("rank"), (r.get("volume") or {}).get("total"), r["logNo"], "r"]
+                 for r in rechecked if not r.get("error") and r["keyword"] not in current},  # "r" = 재확인
     })
     save_json(hist_path, history[-400:])
     print(f"완료: {idx['grade']} ({idx['score']}점), 블로그탭 {idx['stats']['exposure_rate']}, "
