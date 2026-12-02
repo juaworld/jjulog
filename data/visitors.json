@@ -211,7 +211,17 @@
  },
  {
   "date": "2026-11-30",
-  "count": 8,
+  "count": 545,
+  "blog_id": "hbokey"
+ },
+ {
+  "date": "2026-12-01",
+  "count": 503,
+  "blog_id": "hbokey"
+ },
+ {
+  "date": "2026-12-02",
+  "count": 259,
   "blog_id": "hbokey"
  }
 ]
