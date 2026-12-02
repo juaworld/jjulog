@@ -385,7 +385,11 @@ function findBar() {
 
 const TOKEN_KEY = "jjulog-gh-token";
 function getToken() { try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } }
-function setToken(t) { try { t ? localStorage.setItem(TOKEN_KEY, t) : localStorage.removeItem(TOKEN_KEY); } catch (e) {} }
+function setToken(t) {
+  try { t ? localStorage.setItem(TOKEN_KEY, t) : localStorage.removeItem(TOKEN_KEY); } catch (e) {}
+  // 브라우저가 저장 공간을 정리할 때 이 사이트 데이터(토큰)는 지우지 말라고 요청 (크롬·파이어폭스)
+  try { if (t && navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
+}
 
 function renderAsk(id, error, again) {
   const tok = getToken();
@@ -397,7 +401,7 @@ function renderAsk(id, error, again) {
       <p class="note">GitHub에서 수집이 돌아요. 네이버 검색이 막히지 않게 하루 몇 번만 써 주세요. <a href="#" id="tokOff">토큰 지우기</a></p>`
     : `<div class="box"><b>처음 한 번만: GitHub 토큰 넣기</b>
       <ol>
-        <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 토큰 만들기</a> 열기 (juaworld 계정)</li>
+        <li><a href="https://github.com/settings/personal-access-tokens/new?name=jjulog-refresh&amp;description=jjulog+site+refresh+button&amp;target_name=juaworld&amp;expires_in=365&amp;actions=write&amp;contents=read" target="_blank" rel="noopener">GitHub 토큰 만들기</a> 열기 (juaworld 계정)</li>
         <li>Token name 아무거나 · Expiration 원하는 기간</li>
         <li>Repository access → <b>Only select repositories</b> → <b>jjulog</b></li>
         <li>Permissions → Repository permissions → <b>Actions: Read and write</b>, <b>Contents: Read-only</b></li>
