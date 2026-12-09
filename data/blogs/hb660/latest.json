@@ -1,10 +1,10 @@
 {
  "configured": true,
  "blog_id": "hb660",
- "updated_at": "2026-11-25T10:45:24.164727+09:00",
+ "updated_at": "2026-12-09T12:38:23.969911+09:00",
  "search_mode": "web",
  "keyword_tool": true,
- "search_calls": 51,
+ "search_calls": 57,
  "search_reused": 0,
  "search_blocked": false,
  "profile": {
@@ -16,44 +16,44 @@
  "info": {
   "name": "㈜한백건축사사무소",
   "nickname": "주 한백건축사사무소",
-  "subscribers": 13115,
-  "total_visitors": 182777,
-  "today_visitors": 24,
+  "subscribers": 13139,
+  "total_visitors": 184399,
+  "today_visitors": 80,
   "topic": "비즈니스·경제",
   "power_blog": false,
   "naver_mate": false,
   "mate_citations": null,
   "official": true
  },
- "total_posts": 305,
- "last_post": "2026-11-23T12:00:00+09:00",
- "posts_12w": 17,
+ "total_posts": 316,
+ "last_post": "2026-12-09T08:38:27.095028+09:00",
+ "posts_12w": 26,
  "visitors": [
   {
-   "date": "2026-11-21",
-   "count": 20
+   "date": "2026-12-05",
+   "count": 88
   },
   {
-   "date": "2026-11-22",
-   "count": 25
+   "date": "2026-12-06",
+   "count": 72
   },
   {
-   "date": "2026-11-23",
-   "count": 96
+   "date": "2026-12-07",
+   "count": 173
   },
   {
-   "date": "2026-11-24",
-   "count": 77
+   "date": "2026-12-08",
+   "count": 165
   },
   {
-   "date": "2026-11-25",
-   "count": 24
+   "date": "2026-12-09",
+   "count": 80
   }
  ],
  "index": {
-  "score": 47.7,
-  "grade": "준최2",
-  "grade_index": 2,
+  "score": 57.0,
+  "grade": "준최4",
+  "grade_index": 4,
   "grades": [
    "일반",
    "준최1",
@@ -93,13 +93,13 @@
     "key": "visitors",
     "label": "방문자 규모",
     "weight": 30,
-    "value": 0.436
+    "value": 0.525
    },
    {
     "key": "keyword",
     "label": "키워드 경쟁력",
     "weight": 30,
-    "value": 0.123
+    "value": 0.315
    },
    {
     "key": "exposure",
@@ -117,7 +117,7 @@
     "key": "pace",
     "label": "발행 페이스",
     "weight": 10,
-    "value": 0.202
+    "value": 0.31
    },
    {
     "key": "consistency",
@@ -129,91 +129,91 @@
     "key": "engagement",
     "label": "소통·구독",
     "weight": 5,
-    "value": 0.923
+    "value": 0.877
    }
   ],
   "stats": {
-   "weekly_posts": 1.4,
+   "weekly_posts": 2.2,
    "weeks_active": 12,
    "exposure_rate": 1.0,
    "total_exposure_rate": 0.933,
-   "avg_comments": 15.5,
-   "avg_content_score": 92,
-   "visitors_avg": 54.5,
-   "top10_keywords": 8,
-   "best_top10_volume": 550
+   "avg_comments": 11.0,
+   "avg_content_score": 93,
+   "visitors_avg": 124.5,
+   "top10_keywords": 14,
+   "best_top10_volume": 5610
   },
   "low_quality_risk": false,
   "plan": {
-   "next_grade": "준최3",
-   "next_at": 48.1,
-   "need": 0.4,
-   "this_at": 40.0,
+   "next_grade": "준최5",
+   "next_at": 60.7,
+   "need": 3.7,
+   "this_at": 54.8,
    "scenarios": [
     {
      "label": "최근 12주 평균 속도 그대로",
-     "per_week": 1.4,
-     "weeks": 3,
-     "after_4w": 47.8,
-     "after_12w": 47.7
+     "per_week": 2.2,
+     "weeks": null,
+     "after_4w": 57.0,
+     "after_12w": 57.1
     },
     {
      "label": "주 3개 · 대표 키워드 월 검색 1~3천, 10위 안",
      "per_week": 3,
-     "weeks": 1,
-     "after_4w": 61.2,
-     "after_12w": 64.4
+     "weeks": 2,
+     "after_4w": 65.2,
+     "after_12w": 66.9
     },
     {
      "label": "주 5개 · 대표 키워드 월 검색 1~3천, 10위 안",
      "per_week": 5,
      "weeks": 1,
-     "after_4w": 63.9,
-     "after_12w": 67.3
+     "after_4w": 67.0,
+     "after_12w": 69.7
     },
     {
      "label": "매일 1개 · 대표 키워드 월 검색 3~5천, 5위 안",
      "per_week": 7,
      "weeks": 1,
-     "after_4w": 66.5,
-     "after_12w": 71.8
+     "after_4w": 69.6,
+     "after_12w": 74.2
     }
    ],
    "levers": [
     {
      "label": "키워드 경쟁력",
      "how": "새 글 5개를 월 검색 2천 키워드 10위 안에 띄우면",
-     "gain": 6.1
+     "gain": 3.7
+    },
+    {
+     "label": "방문자 규모",
+     "how": "하루 방문이 124명 → 249명이 되면",
+     "gain": 2.2
     },
     {
      "label": "발행 페이스",
      "how": "12주 동안 주 3개씩 쓰면",
-     "gain": 2.3
-    },
-    {
-     "label": "방문자 규모",
-     "how": "하루 방문이 54명 → 109명이 되면",
-     "gain": 2.3
+     "gain": 1.2
     }
    ],
    "goal": {
     "grade": "최적1",
     "at": 75.1,
-    "score": 47.7,
-    "need": 27.4,
-    "progress": 64,
-    "visitors_now": 54,
+    "score": 57.0,
+    "need": 18.1,
+    "progress": 76,
+    "visitors_now": 124,
     "factors": [
      {
       "key": "visitors",
       "label": "방문자 규모",
-      "points": 13.1,
+      "points": 15.8,
       "max": 30.0
      },
      {
       "key": "keyword",
       "label": "키워드 경쟁력",
-      "points": 3.7,
+      "points": 9.4,
       "max": 30.0
      },
      {
@@ -231,7 +231,7 @@
      {
       "key": "pace",
       "label": "발행 페이스",
-      "points": 2.0,
+      "points": 3.1,
       "max": 10.0
      },
      {
@@ -243,7 +243,7 @@
      {
       "key": "engagement",
       "label": "소통·구독",
-      "points": 4.6,
+      "points": 4.4,
       "max": 5.0
      }
     ],
@@ -251,54 +251,58 @@
      {
       "label": "주 3개",
       "weeks": null,
-      "score_12w": 50.0
+      "score_12w": 58.2
      },
      {
       "label": "주 5개",
       "weeks": null,
-      "score_12w": 52.9
+      "score_12w": 61.1
      },
      {
       "label": "매일 1개",
       "weeks": null,
-      "score_12w": 55.7
+      "score_12w": 63.9
      }
     ],
     "daily": [
      {
       "weeks": 2,
-      "score": 49.1
+      "score": 58.2
      },
      {
       "weeks": 4,
-      "score": 50.4
+      "score": 59.3
      },
      {
       "weeks": 6,
-      "score": 51.7
+      "score": 60.5
      },
      {
       "weeks": 8,
-      "score": 53.1
+      "score": 61.6
      },
      {
       "weeks": 10,
-      "score": 54.4
+      "score": 62.8
      },
      {
       "weeks": 12,
-      "score": 55.7
+      "score": 63.9
      }
     ],
-    "after_daily": 55.7,
-    "remain_after_daily": 19.4,
-    "finish": []
+    "after_daily": 63.9,
+    "remain_after_daily": 11.2,
+    "finish": [
+     {
+      "how": "하루 방문 124명 → 약 3901명"
+     }
+    ]
    }
   },
   "reflect": {
-   "grade": "준최2",
-   "since": "2026-10-30",
-   "days": 2,
+   "grade": "준최4",
+   "since": "2026-12-09",
+   "days": 1,
    "gap": null,
    "clean_on": null,
    "weeks_left": null,
@@ -317,9 +321,9 @@
    "detail": "최근 글 93%가 통합검색(통검)에도 떠요."
   },
   {
-   "level": "warn",
+   "level": "good",
    "title": "최근 7일 발행",
-   "detail": "최근 7일 동안 2개 발행. 주 3개 이상이 지수에 유리해요."
+   "detail": "최근 7일 동안 5개 발행. 주 3개 이상이 지수에 유리해요."
   },
   {
    "level": "warn",
@@ -329,22 +333,1330 @@
   {
    "level": "good",
    "title": "글 최적화",
-   "detail": "최근 글 평균 92점. 글자 수·사진·키워드 반복을 맞추면 올라가요."
+   "detail": "최근 글 평균 93점. 글자 수·사진·키워드 반복을 맞추면 올라가요."
   },
   {
-   "level": "warn",
+   "level": "good",
    "title": "방문자 추세",
-   "detail": "최근 5일 평균 48명, 그 전 5일 대비 -11%."
+   "detail": "최근 5일 평균 116명, 그 전 5일 대비 +139%."
   }
  ],
  "posts": [
+  {
+   "logNo": "224500959437",
+   "title": "공장부지 사기 전 확인 5단계, 공장 되는 땅 보는 법｜토지이용계획열람",
+   "url": "https://blog.naver.com/hb660/224500959437",
+   "date": "2026-12-09T08:38:27.095028+09:00",
+   "comments": 7,
+   "likes": 59,
+   "category": "건축 소식",
+   "tags": [
+    "토지이용계획열람",
+    "토지이음",
+    "용도지역확인",
+    "계획관리지역공장",
+    "공장부지",
+    "공장설립승인",
+    "수도권정비계획법",
+    "접도요건",
+    "공장부지확인",
+    "공장부지확인하는법",
+    "농지전용",
+    "산지전용",
+    "산업단지입주",
+    "개별입지"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "토지이용계획열람",
+     "rank": 5,
+     "of": 30,
+     "volume": {
+      "pc": 5,
+      "mobile": 5,
+      "total": 10,
+      "competition": "낮음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "토지이음",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 206700,
+      "mobile": 88200,
+      "total": 294900,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "용도지역확인",
+     "rank": 9,
+     "of": 30,
+     "volume": {
+      "pc": 130,
+      "mobile": 60,
+      "total": 190,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 3808,
+    "images": 18,
+    "videos": 0,
+    "quotes": 12,
+    "headings": 0,
+    "links": 17,
+    "maps": 1,
+    "title_len": 39,
+    "kw_count": 4,
+    "links_internal": 5,
+    "links_external": 12,
+    "links_dup": 1,
+    "short_links": 0,
+    "title_words": 8,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "공장",
+      26
+     ],
+     [
+      "토지이음",
+      18
+     ],
+     [
+      "도로",
+      16
+     ],
+     [
+      "출처",
+      14
+     ],
+     [
+      "별표",
+      14
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": []
+    },
+    "score": 92,
+    "tips": [
+     "'공장' 본문 26회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 12개 · 같은 내부 링크 1번 중복 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224500938924",
+   "title": "개발행위허가 진입도로, 공장부지 계약 전 건축법상 도로 확인｜접도요건",
+   "url": "https://blog.naver.com/hb660/224500938924",
+   "date": "2026-12-08T12:00:00+09:00",
+   "comments": 7,
+   "likes": 81,
+   "category": "건축 소식",
+   "tags": [
+    "건축법상도로",
+    "현황도로",
+    "접도요건",
+    "공장부지도로폭",
+    "진입도로",
+    "개발행위허가",
+    "개발행위허가운영지침",
+    "개발행위허가진입도로",
+    "도로폭확인방법",
+    "건축법제44조"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "건축법상도로",
+     "rank": 6,
+     "of": 30,
+     "volume": {
+      "pc": 80,
+      "mobile": 40,
+      "total": 120,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "현황도로",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 5,
+      "mobile": 5,
+      "total": 10,
+      "competition": "낮음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "접도요건",
+     "rank": 2,
+     "of": 29,
+     "volume": {
+      "pc": 40,
+      "mobile": 180,
+      "total": 220,
+      "competition": "낮음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 3808,
+    "images": 19,
+    "videos": 0,
+    "quotes": 11,
+    "headings": 0,
+    "links": 18,
+    "maps": 1,
+    "title_len": 38,
+    "kw_count": 8,
+    "links_internal": 5,
+    "links_external": 13,
+    "links_dup": 1,
+    "short_links": 0,
+    "title_words": 8,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "도로",
+      41
+     ],
+     [
+      "기준",
+      17
+     ],
+     [
+      "이상",
+      16
+     ],
+     [
+      "출처",
+      15
+     ],
+     [
+      "미터",
+      12
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장"
+     ]
+    },
+    "score": 92,
+    "tips": [
+     "'도로' 본문 41회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 13개 · 같은 내부 링크 1번 중복 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224500887759",
+   "title": "국립춘천박물관 오백나한 전시실과 원형 중앙홀, 건축 답사 미리 보기",
+   "url": "https://blog.naver.com/hb660/224500887759",
+   "date": "2026-12-07T12:00:00+09:00",
+   "comments": 6,
+   "likes": 86,
+   "category": "건축 칼럼",
+   "tags": [
+    "국립춘천박물관",
+    "춘천박물관",
+    "국립춘천박물관오백나한",
+    "오백나한",
+    "박물관건축",
+    "원형천창",
+    "한국건축가협회상",
+    "건축답사",
+    "창령사터오백나한",
+    "국립춘천박물관입장료",
+    "임채진"
+   ],
+   "status": "노출",
+   "total_search": "미노출",
+   "keywords": [
+    {
+     "keyword": "국립춘천박물관",
+     "rank": 6,
+     "of": 30,
+     "volume": {
+      "pc": 1120,
+      "mobile": 4490,
+      "total": 5610,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "춘천박물관",
+     "rank": 3,
+     "of": 30,
+     "volume": {
+      "pc": 510,
+      "mobile": 1770,
+      "total": 2280,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "국립춘천박물관오백나한",
+     "rank": 1,
+     "of": 30,
+     "volume": {
+      "pc": 5,
+      "mobile": 5,
+      "total": 10,
+      "competition": "낮음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 2400,
+    "images": 18,
+    "videos": 0,
+    "quotes": 7,
+    "headings": 0,
+    "links": 20,
+    "maps": 1,
+    "title_len": 37,
+    "kw_count": 43,
+    "links_internal": 3,
+    "links_external": 17,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 9,
+    "title_in_body": 0.78,
+    "top_words": [
+     [
+      "국립춘천박물관",
+      43
+     ],
+     [
+      "출처",
+      17
+     ],
+     [
+      "사진",
+      15
+     ],
+     [
+      "중앙홀",
+      12
+     ],
+     [
+      "원형",
+      10
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": []
+    },
+    "score": 86,
+    "tips": [
+     "대표 키워드 '국립춘천박물관' 본문 43회 — 3~10회 권장",
+     "'국립춘천박물관' 본문 43회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 17개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224500900325",
+   "title": "춘천 상상마당, 김수근 건축가가 그린 두 날개와 부채꼴 야외극장",
+   "url": "https://blog.naver.com/hb660/224500900325",
+   "date": "2026-12-04T12:00:00+09:00",
+   "comments": 11,
+   "likes": 89,
+   "category": "건축 칼럼",
+   "tags": [
+    "춘천상상마당",
+    "상상마당춘천",
+    "상상마당춘천아트센터",
+    "김수근건축가",
+    "김수근",
+    "춘천어린이회관",
+    "벽돌건축",
+    "건축답사",
+    "KTNG상상마당춘천",
+    "춘천상상마당아트센터",
+    "춘천어린이회관건축가",
+    "상상마당춘천건축가",
+    "강원도어린이회관",
+    "의암호"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "춘천상상마당",
+     "rank": null,
+     "of": 31,
+     "volume": {
+      "pc": 300,
+      "mobile": 1040,
+      "total": 1340,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "상상마당춘천",
+     "rank": null,
+     "of": 31,
+     "volume": {
+      "pc": 130,
+      "mobile": 450,
+      "total": 580,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "상상마당춘천아트센터",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 5,
+      "mobile": 20,
+      "total": 25,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 2173,
+    "images": 17,
+    "videos": 0,
+    "quotes": 9,
+    "headings": 0,
+    "links": 19,
+    "maps": 1,
+    "title_len": 35,
+    "kw_count": 6,
+    "links_internal": 3,
+    "links_external": 16,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 8,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "출처",
+      16
+     ],
+     [
+      "상상마당",
+      16
+     ],
+     [
+      "춘천",
+      14
+     ],
+     [
+      "사진",
+      14
+     ],
+     [
+      "건물",
+      9
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장"
+     ]
+    },
+    "score": 96,
+    "tips": [
+     "외부 링크 16개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224500869903",
+   "title": "구하우스 미술관, 조민석 건축가의 픽셀 벽돌과 마당 배치｜양평 구하우스 미술관",
+   "url": "https://blog.naver.com/hb660/224500869903",
+   "date": "2026-12-03T12:00:00+09:00",
+   "comments": 3,
+   "likes": 86,
+   "category": "건축 칼럼",
+   "tags": [
+    "구하우스미술관",
+    "구하우스",
+    "양평구하우스",
+    "양평구하우스미술관",
+    "구하우스미술관건축가",
+    "조민석건축가",
+    "매스스터디스",
+    "양평미술관",
+    "벽돌건축",
+    "건축답사",
+    "조민석",
+    "구하우스뮤지엄",
+    "미술관건축",
+    "양평군건축문화상"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "구하우스미술관",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 320,
+      "mobile": 2130,
+      "total": 2450,
+      "competition": "낮음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "구하우스",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 280,
+      "mobile": 700,
+      "total": 980,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "양평구하우스",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 60,
+      "mobile": 250,
+      "total": 310,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 2089,
+    "images": 17,
+    "videos": 0,
+    "quotes": 8,
+    "headings": 0,
+    "links": 19,
+    "maps": 1,
+    "title_len": 43,
+    "kw_count": 20,
+    "links_internal": 3,
+    "links_external": 16,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 9,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "구하우스",
+      30
+     ],
+     [
+      "미술관",
+      25
+     ],
+     [
+      "출처",
+      16
+     ],
+     [
+      "사진",
+      12
+     ],
+     [
+      "정원",
+      11
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장"
+     ]
+    },
+    "score": 83,
+    "tips": [
+     "제목 43자·낱말 9개 — 15~40자, 낱말 3~12개 권장",
+     "대표 키워드 '구하우스미술관' 본문 20회 — 3~10회 권장",
+     "'구하우스, 미술관' 본문 30회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 16개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224500835394",
+   "title": "양평 이함캠퍼스, 김개천 건축가의 일획과 물길로 읽는 배치",
+   "url": "https://blog.naver.com/hb660/224500835394",
+   "date": "2026-12-02T12:00:00+09:00",
+   "comments": 8,
+   "likes": 91,
+   "category": "건축 칼럼",
+   "tags": [
+    "이함캠퍼스",
+    "양평이함캠퍼스",
+    "이함캠퍼스건축가",
+    "김개천",
+    "이함캠퍼스전시",
+    "양평미술관",
+    "노출콘크리트",
+    "건축답사",
+    "배치도",
+    "김개천건축가",
+    "노출콘크리트건축",
+    "미술관건축"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "이함캠퍼스",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 820,
+      "mobile": 2850,
+      "total": 3670,
+      "competition": "낮음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "양평이함캠퍼스",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 250,
+      "mobile": 1730,
+      "total": 1980,
+      "competition": "낮음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "이함캠퍼스건축가",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 5,
+      "mobile": 20,
+      "total": 25,
+      "competition": "낮음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 2364,
+    "images": 19,
+    "videos": 0,
+    "quotes": 8,
+    "headings": 0,
+    "links": 21,
+    "maps": 1,
+    "title_len": 32,
+    "kw_count": 19,
+    "links_internal": 3,
+    "links_external": 18,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 8,
+    "title_in_body": 0.88,
+    "top_words": [
+     [
+      "이함캠퍼스",
+      19
+     ],
+     [
+      "출처",
+      18
+     ],
+     [
+      "건물",
+      17
+     ],
+     [
+      "사진",
+      16
+     ],
+     [
+      "사이",
+      9
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장"
+     ]
+    },
+    "score": 90,
+    "tips": [
+     "대표 키워드 '이함캠퍼스' 본문 19회 — 3~10회 권장",
+     "외부 링크 18개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224491373053",
+   "title": "공장 설계비, 건축 설계비용 요율로 따져 보는 법｜건축사 대가기준",
+   "url": "https://blog.naver.com/hb660/224491373053",
+   "date": "2026-12-01T12:00:00+09:00",
+   "comments": 7,
+   "likes": 94,
+   "category": "건축 소식",
+   "tags": [
+    "건축설계비용",
+    "건축설계비",
+    "건축설계비용평당가격",
+    "설계비요율",
+    "건축설계비요율",
+    "건축사대가기준",
+    "공장설계비용",
+    "공장설계",
+    "공장설계비",
+    "설계비",
+    "설계비용",
+    "설계비산출방법",
+    "건축사업무범위",
+    "공사비요율",
+    "실비정액가산식",
+    "감리비",
+    "공장신축",
+    "공장인허가",
+    "한백건축사사무소",
+    "한백건축"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "건축설계비용",
+     "rank": 1,
+     "of": 30,
+     "volume": {
+      "pc": 20,
+      "mobile": 60,
+      "total": 80,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "건축설계비",
+     "rank": 1,
+     "of": 33,
+     "volume": {
+      "pc": 10,
+      "mobile": 30,
+      "total": 40,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "건축설계비용평당가격",
+     "rank": 1,
+     "of": 30,
+     "volume": {
+      "pc": 10,
+      "mobile": 30,
+      "total": 40,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 3483,
+    "images": 15,
+    "videos": 0,
+    "quotes": 9,
+    "headings": 0,
+    "links": 12,
+    "maps": 1,
+    "title_len": 36,
+    "kw_count": 7,
+    "links_internal": 3,
+    "links_external": 9,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 9,
+    "title_in_body": 0.89,
+    "top_words": [
+     [
+      "공장",
+      18
+     ],
+     [
+      "공사비",
+      14
+     ],
+     [
+      "대가기준",
+      13
+     ],
+     [
+      "대가",
+      12
+     ],
+     [
+      "요율",
+      11
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장"
+     ]
+    },
+    "score": 96,
+    "tips": [
+     "외부 링크 9개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224491339088",
+   "title": "건물신축단가표, 공장 건축비 평당과 별도 비용｜한국부동산원",
+   "url": "https://blog.naver.com/hb660/224491339088",
+   "date": "2026-11-30T12:00:00+09:00",
+   "comments": 9,
+   "likes": 81,
+   "category": "건축 소식",
+   "tags": [
+    "건물신축단가표",
+    "공장건축비평당",
+    "공장건축비",
+    "공장건축비용",
+    "공장평당건축비",
+    "창고건축비용",
+    "창고건축비",
+    "건설공사비지수",
+    "공장신축",
+    "공장신축단가",
+    "공장신축비용",
+    "건축비평당",
+    "한국부동산원",
+    "철골조공장",
+    "공장공사비",
+    "공사비지수",
+    "공장설계",
+    "공장인허가",
+    "한백건축사사무소",
+    "한백건축"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "건물신축단가표",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 290,
+      "mobile": 60,
+      "total": 350,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "공장건축비평당",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 10,
+      "mobile": 10,
+      "total": 20,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "공장건축비",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 20,
+      "mobile": 20,
+      "total": 40,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 3573,
+    "images": 15,
+    "videos": 0,
+    "quotes": 11,
+    "headings": 0,
+    "links": 14,
+    "maps": 1,
+    "title_len": 32,
+    "kw_count": 9,
+    "links_internal": 5,
+    "links_external": 9,
+    "links_dup": 1,
+    "short_links": 0,
+    "title_words": 7,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "공장",
+      35
+     ],
+     [
+      "창고",
+      15
+     ],
+     [
+      "공사비",
+      13
+     ],
+     [
+      "출처",
+      12
+     ],
+     [
+      "비용",
+      12
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "가격"
+     ],
+     "금융광고": [
+      "대출"
+     ],
+     "강조어": [
+      "가장"
+     ]
+    },
+    "score": 92,
+    "tips": [
+     "'공장' 본문 35회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 9개 · 같은 내부 링크 1번 중복 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224483047071",
+   "title": "유리온실 스마트팜 설계, 부속동까지 한 동선으로 묶은 천안 사례",
+   "url": "https://blog.naver.com/hb660/224483047071",
+   "date": "2026-11-27T12:00:00+09:00",
+   "comments": 16,
+   "likes": 101,
+   "category": "식품ㆍ스마트팜",
+   "tags": [
+    "유리온실",
+    "유리온실스마트팜",
+    "스마트팜설계",
+    "천안스마트팜",
+    "스마트팜",
+    "스마트팜시설",
+    "스마트팜건축",
+    "연동형유리온실",
+    "유리온실설계",
+    "온실설계",
+    "온실건축",
+    "농업시설설계",
+    "스마트팜창업",
+    "스마트팜시설비용",
+    "농업용온실",
+    "유리온실허가",
+    "천안입장면",
+    "공장설계",
+    "한백건축사사무소",
+    "한백건축"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "유리온실",
+     "rank": 4,
+     "of": 30,
+     "volume": {
+      "pc": 310,
+      "mobile": 1190,
+      "total": 1500,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "유리온실스마트팜",
+     "rank": 1,
+     "of": 30,
+     "volume": {
+      "pc": 10,
+      "mobile": 10,
+      "total": 20,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "스마트팜설계",
+     "rank": 1,
+     "of": 30,
+     "volume": {
+      "pc": 10,
+      "mobile": 10,
+      "total": 20,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 1769,
+    "images": 8,
+    "videos": 0,
+    "quotes": 9,
+    "headings": 0,
+    "links": 3,
+    "maps": 1,
+    "title_len": 35,
+    "kw_count": 8,
+    "links_internal": 3,
+    "links_external": 0,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 8,
+    "title_in_body": 0.88,
+    "top_words": [
+     [
+      "재배",
+      12
+     ],
+     [
+      "스마트팜",
+      11
+     ],
+     [
+      "설비",
+      11
+     ],
+     [
+      "유리온실",
+      8
+     ],
+     [
+      "온실",
+      8
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장"
+     ]
+    },
+    "score": 100,
+    "tips": []
+   }
+  },
+  {
+   "logNo": "224484505807",
+   "title": "다세대 다가구 규제 완화, 1천㎡ 미만·다가구 4층｜건축법 시행령",
+   "url": "https://blog.naver.com/hb660/224484505807",
+   "date": "2026-11-26T12:00:00+09:00",
+   "comments": 9,
+   "likes": 90,
+   "category": "건축 소식",
+   "tags": [
+    "다세대다가구규제완화",
+    "다세대다가구차이",
+    "다가구주택4층",
+    "다세대주택뜻",
+    "다가구주택뜻",
+    "다세대다가구",
+    "다가구주택",
+    "다세대주택",
+    "다가구주택층수",
+    "다세대주택면적기준",
+    "연립주택",
+    "건축법시행령개정",
+    "건축법시행령",
+    "주민공동시설",
+    "도시형생활주택",
+    "정북일조",
+    "건축허가",
+    "공장인허가",
+    "한백건축사사무소",
+    "한백건축"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "다세대다가구규제완화",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 40,
+      "mobile": 80,
+      "total": 120,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "다세대다가구차이",
+     "rank": null,
+     "of": 32,
+     "volume": {
+      "pc": 950,
+      "mobile": 1970,
+      "total": 2920,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "다가구주택4층",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 120,
+      "mobile": 160,
+      "total": 280,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 4014,
+    "images": 16,
+    "videos": 0,
+    "quotes": 12,
+    "headings": 0,
+    "links": 15,
+    "maps": 1,
+    "title_len": 36,
+    "kw_count": 5,
+    "links_internal": 5,
+    "links_external": 10,
+    "links_dup": 1,
+    "short_links": 0,
+    "title_words": 7,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "기준",
+      29
+     ],
+     [
+      "주택",
+      18
+     ],
+     [
+      "층수",
+      13
+     ],
+     [
+      "다가구주택",
+      13
+     ],
+     [
+      "출처",
+      12
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장",
+      "무조건"
+     ]
+    },
+    "score": 92,
+    "tips": [
+     "'기준' 본문 29회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 10개 · 같은 내부 링크 1번 중복 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224481944943",
+   "title": "공장디자인 정문 하나로 바꾼 출근길과 직원 휴게실｜그린필드 팩토리",
+   "url": "https://blog.naver.com/hb660/224481944943",
+   "date": "2026-11-25T12:00:00+09:00",
+   "comments": 8,
+   "likes": 95,
+   "category": "건축 칼럼",
+   "tags": [
+    "직원휴게공간",
+    "사옥형공장",
+    "공장인허가",
+    "공장설계",
+    "한백건축사사무소",
+    "한백건축",
+    "직원복지공간",
+    "공장조경",
+    "공장중정",
+    "아트리움",
+    "그린필드팩토리",
+    "RIBA국제상",
+    "공장디자인",
+    "직원휴게실"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "직원휴게공간",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 10,
+      "mobile": 10,
+      "total": 20,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 3083,
+    "images": 17,
+    "videos": 0,
+    "quotes": 8,
+    "headings": 0,
+    "links": 18,
+    "maps": 1,
+    "title_len": 36,
+    "kw_count": 5,
+    "links_internal": 5,
+    "links_external": 13,
+    "links_dup": 2,
+    "short_links": 0,
+    "title_words": 8,
+    "title_in_body": 0.88,
+    "top_words": [
+     [
+      "출처",
+      15
+     ],
+     [
+      "공장",
+      13
+     ],
+     [
+      "직원",
+      11
+     ],
+     [
+      "RIBA",
+      11
+     ],
+     [
+      "사진",
+      9
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장",
+      "정말"
+     ]
+    },
+    "score": 96,
+    "tips": [
+     "외부 링크 13개 · 같은 내부 링크 2번 중복 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
   {
    "logNo": "224483026425",
    "title": "일조권 사선제한 완화 시행, 변경허가도 새 기준｜국토부 안내",
    "url": "https://blog.naver.com/hb660/224483026425",
    "date": "2026-11-23T12:00:00+09:00",
-   "comments": 6,
-   "likes": 86,
+   "comments": 7,
+   "likes": 95,
    "category": "건축 소식",
    "tags": [
     "일조권사선제한",
@@ -366,40 +1678,14 @@
    "keywords": [
     {
      "keyword": "일조권사선제한",
-     "rank": 6,
+     "rank": 12,
      "of": 30,
      "volume": {
       "pc": 290,
-      "mobile": 260,
-      "total": 550,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "일조권사선제한완화",
-     "rank": 4,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "일조사선완화",
-     "rank": 21,
-     "of": 30,
-     "volume": {
-      "pc": 40,
-      "mobile": 5,
-      "total": 45,
-      "competition": "중간",
-      "date": "2026-11-25"
+      "mobile": 240,
+      "total": 530,
+      "competition": "높음",
+      "date": "2026-12-09"
      },
      "docs": null
     }
@@ -410,12 +1696,50 @@
     "videos": 0,
     "quotes": 9,
     "headings": 0,
-    "links": 12,
+    "links": 16,
     "maps": 1,
     "title_len": 33,
     "kw_count": 5,
-    "score": 100,
-    "tips": []
+    "links_internal": 5,
+    "links_external": 11,
+    "links_dup": 2,
+    "short_links": 0,
+    "title_words": 8,
+    "title_in_body": 0.88,
+    "top_words": [
+     [
+      "기준",
+      19
+     ],
+     [
+      "출처",
+      13
+     ],
+     [
+      "개정",
+      12
+     ],
+     [
+      "국토교통부",
+      11
+     ],
+     [
+      "높이",
+      10
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장"
+     ]
+    },
+    "score": 96,
+    "tips": [
+     "외부 링크 11개 · 같은 내부 링크 2번 중복 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
    }
   },
   {
@@ -423,8 +1747,8 @@
    "title": "공장외관, 쇼룸과 루버로 보여줄 곳만 여는 전면부｜이노베이트 본사",
    "url": "https://blog.naver.com/hb660/224471600104",
    "date": "2026-11-19T12:00:00+09:00",
-   "comments": 7,
-   "likes": 112,
+   "comments": 8,
+   "likes": 116,
    "category": "건축 칼럼",
    "tags": [
     "공장쇼룸",
@@ -454,33 +1778,7 @@
       "mobile": 5,
       "total": 10,
       "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "외관파사드",
-     "rank": 17,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "사옥형공장",
-     "rank": 28,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "높음",
-      "date": "2026-11-25"
+      "date": "2026-12-09"
      },
      "docs": null
     }
@@ -491,1060 +1789,379 @@
     "videos": 0,
     "quotes": 9,
     "headings": 0,
-    "links": 12,
+    "links": 17,
     "maps": 1,
     "title_len": 36,
     "kw_count": 5,
-    "score": 100,
-    "tips": []
+    "links_internal": 3,
+    "links_external": 14,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 9,
+    "title_in_body": 0.78,
+    "top_words": [
+     [
+      "출처",
+      14
+     ],
+     [
+      "매스",
+      14
+     ],
+     [
+      "루버",
+      14
+     ],
+     [
+      "globe",
+      14
+     ],
+     [
+      "쇼룸",
+      12
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": []
+    },
+    "score": 96,
+    "tips": [
+     "외부 링크 14개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
    }
   },
   {
    "logNo": "224471585162",
-   "title": "건축물 해체 허가, 여러 동 한 번에 신청 추진｜시행규칙 개정안",
+   "title": "건축물 해체계획서, 동별 순서와 일괄 신청 추진｜해체 허가 개정안",
    "url": "https://blog.naver.com/hb660/224471585162",
    "date": "2026-11-16T12:00:00+09:00",
    "comments": 7,
-   "likes": 109,
+   "likes": 112,
    "category": "건축 소식",
    "tags": [
-    "공장해체허가",
-    "건축물해체",
+    "건축물해체계획서",
     "해체계획서",
+    "건축물해체허가",
+    "건축물해체신고",
+    "건물철거신고",
+    "철거허가",
+    "해체허가",
+    "해체신고",
+    "동별해체순서",
+    "해체공사",
+    "해체공사감리",
     "건축물관리법",
     "건축물관리법시행규칙",
+    "시행규칙개정안",
     "공장철거",
-    "공장인허가",
     "공장신축",
+    "공장인허가",
     "공장설계",
     "한백건축사사무소",
-    "한백건축",
-    "건축물해체허가",
-    "건축물해체신고대상"
+    "한백건축"
    ],
    "status": "노출",
    "total_search": "노출",
    "keywords": [
     {
-     "keyword": "공장해체허가",
+     "keyword": "건축물해체계획서",
      "rank": null,
      "of": 30,
      "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "건축물해체",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 40,
-      "mobile": 10,
-      "total": 50,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "해체계획서",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 250,
-      "mobile": 80,
-      "total": 330,
+      "pc": 200,
+      "mobile": 60,
+      "total": 260,
       "competition": "높음",
-      "date": "2026-11-25"
+      "date": "2026-12-09"
      },
      "docs": null
     }
    ],
    "content": {
-    "chars": 3736,
+    "chars": 3833,
     "images": 15,
     "videos": 0,
     "quotes": 9,
     "headings": 0,
-    "links": 12,
+    "links": 14,
     "maps": 1,
-    "title_len": 35,
-    "kw_count": 0,
-    "score": 80,
+    "title_len": 36,
+    "kw_count": 7,
+    "links_internal": 5,
+    "links_external": 9,
+    "links_dup": 2,
+    "short_links": 0,
+    "title_words": 10,
+    "title_in_body": 0.9,
+    "top_words": [
+     [
+      "해체",
+      28
+     ],
+     [
+      "건물",
+      24
+     ],
+     [
+      "건축물",
+      23
+     ],
+     [
+      "허가",
+      16
+     ],
+     [
+      "해체계획서",
+      15
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": []
+    },
+    "score": 92,
     "tips": [
-     "대표 키워드 '공장해체허가' 본문 0회 — 3~10회 권장"
+     "'해체, 건물, 건축물' 본문 28회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 9개 · 같은 내부 링크 2번 중복 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
    }
   },
   {
    "logNo": "224465690056",
-   "title": "공장 조경면적 고민, 좁은 도로변 녹지를 계단 위로 올리다｜유모토 일렉트릭 공장",
+   "title": "조경 면적 기준, 공장 조경면적을 계단 위로 올리다｜유모토 일렉트릭",
    "url": "https://blog.naver.com/hb660/224465690056",
    "date": "2026-11-12T12:00:00+09:00",
    "comments": 13,
-   "likes": 115,
+   "likes": 118,
    "category": "건축 칼럼",
    "tags": [
-    "사옥형공장신축",
-    "사옥형공장",
-    "공장인허가",
-    "공장외관디자인",
-    "공장설계",
-    "소부장공장",
-    "정밀가공공장",
-    "공장조경",
-    "한백건축사사무소",
-    "한백건축",
-    "유모토일렉트릭",
-    "YKAD",
+    "조경면적기준",
     "공장조경면적",
-    "조경면적기준"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "사옥형공장신축",
-     "rank": 6,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "사옥형공장",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "공장인허가",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 20,
-      "mobile": 10,
-      "total": 30,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 3993,
-    "images": 19,
-    "videos": 0,
-    "quotes": 8,
-    "headings": 0,
-    "links": 12,
-    "maps": 1,
-    "title_len": 44,
-    "kw_count": 4,
-    "score": 95,
-    "tips": [
-     "제목 44자 — 15~40자 권장"
-    ]
-   }
-  },
-  {
-   "logNo": "224463407933",
-   "title": "구조안전확인대상 확대 추진, 200㎡ 이상 창고도 착공 전 서류 제출｜건축법 시행령 개정안",
-   "url": "https://blog.naver.com/hb660/224463407933",
-   "date": "2026-11-09T12:00:00+09:00",
-   "comments": 16,
-   "likes": 111,
-   "category": "건축 소식",
-   "tags": [
-    "창고구조안전확인",
-    "구조안전확인",
-    "가설건축물구조안전",
-    "가설건축물",
-    "건축법시행령개정안",
-    "폭설대비",
-    "설하중",
-    "착공신고",
-    "공장인허가",
-    "공장설계",
-    "한백건축사사무소",
-    "한백건축",
-    "구조안전확인대상",
-    "구조안전확인서",
-    "가설건축물존치기간"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "창고구조안전확인",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "구조안전확인",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 10,
-      "mobile": 5,
-      "total": 15,
-      "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "가설건축물구조안전",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 4156,
-    "images": 16,
-    "videos": 0,
-    "quotes": 9,
-    "headings": 0,
-    "links": 12,
-    "maps": 1,
-    "title_len": 50,
-    "kw_count": 2,
-    "score": 87,
-    "tips": [
-     "제목 50자 — 15~40자 권장",
-     "대표 키워드 '창고구조안전확인' 본문 2회 — 3~10회 권장"
-    ]
-   }
-  },
-  {
-   "logNo": "224459100939",
-   "title": "공장 채광과 자연환기 설계, 통로 천창과 벽돌 루버로 열기를 낮추는 법｜ASA STEAM",
-   "url": "https://blog.naver.com/hb660/224459100939",
-   "date": "2026-11-05T12:00:00+09:00",
-   "comments": 9,
-   "likes": 121,
-   "category": "건축 칼럼",
-   "tags": [
-    "공장채광",
-    "자연환기설계",
-    "공장천창",
-    "벽돌루버",
-    "차양루버",
-    "공장인허가",
-    "공장설계",
-    "한백건축사사무소",
-    "한백건축",
-    "공장환기",
-    "공장단열",
-    "빛공해저감",
+    "조경면적",
+    "조경면적산정방법",
+    "조경설치기준",
+    "대지안의조경",
+    "공장조경",
+    "입체조경",
+    "공장외관디자인",
     "사옥형공장",
-    "ASASTEAM"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "공장채광",
-     "rank": 3,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "자연환기설계",
-     "rank": 1,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "공장천창",
-     "rank": 1,
-     "of": 30,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 2853,
-    "images": 17,
-    "videos": 0,
-    "quotes": 8,
-    "headings": 0,
-    "links": 8,
-    "maps": 1,
-    "title_len": 49,
-    "kw_count": 5,
-    "score": 95,
-    "tips": [
-     "제목 49자 — 15~40자 권장"
-    ]
-   }
-  },
-  {
-   "logNo": "224458698650",
-   "title": "공장 외벽 마감재 기준, 위험물시설 불연재 의무화와 방화셔터 완화｜건축법 시행령·방화규칙 개정",
-   "url": "https://blog.naver.com/hb660/224458698650",
-   "date": "2026-11-02T12:00:00+09:00",
-   "comments": 14,
-   "likes": 124,
-   "category": "건축 소식",
-   "tags": [
-    "공장외벽마감재기준",
+    "사옥형공장신축",
+    "도심형공장",
+    "준공업지역",
+    "공장하역장",
+    "유모토일렉트릭",
+    "공장설계",
     "공장인허가",
-    "공장건축",
-    "복합방화셔터",
-    "불연재료",
-    "위험물저장및처리시설",
-    "건축법시행령개정",
-    "피난방화구조규칙",
-    "방화구획",
-    "건축자재품질인정",
     "공장신축",
-    "산업시설설계",
     "한백건축사사무소",
     "한백건축"
    ],
    "status": "노출",
-   "total_search": "미노출",
+   "total_search": "노출",
    "keywords": [
     {
-     "keyword": "공장외벽마감재기준",
-     "rank": 2,
-     "of": 31,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "공장인허가",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 20,
-      "mobile": 10,
-      "total": 30,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "공장건축",
-     "rank": null,
+     "keyword": "조경면적기준",
+     "rank": 12,
      "of": 30,
      "volume": {
       "pc": 70,
-      "mobile": 30,
-      "total": 100,
-      "competition": "높음",
-      "date": "2026-11-25"
+      "mobile": 20,
+      "total": 90,
+      "competition": "중간",
+      "date": "2026-12-09"
      },
      "docs": null
     }
    ],
    "content": {
-    "chars": 3841,
+    "chars": 4158,
     "images": 19,
-    "videos": 0,
-    "quotes": 9,
-    "headings": 0,
-    "links": 12,
-    "maps": 1,
-    "title_len": 52,
-    "kw_count": 4,
-    "score": 95,
-    "tips": [
-     "제목 52자 — 15~40자 권장"
-    ]
-   }
-  },
-  {
-   "logNo": "224453942052",
-   "title": "감추지 않은 설비가 얼굴이 되다｜캄포아모르 사회공간 사례에서 다시 보는 공장설계",
-   "url": "https://blog.naver.com/hb660/224453942052",
-   "date": "2026-10-29T12:00:00+09:00",
-   "comments": 12,
-   "likes": 116,
-   "category": "건축 칼럼",
-   "tags": [
-    "공장설계",
-    "공장건축",
-    "한백건축사사무소",
-    "공장리모델링",
-    "리모델링설계",
-    "공장설계사무소",
-    "공장건축설계",
-    "산업건축",
-    "노후공장",
-    "구조보강",
-    "설비타워",
-    "피난계단",
-    "공조설비",
-    "타공판",
-    "입면디자인",
-    "캄포아모르",
-    "사회공간",
-    "알리칸테",
-    "스페인건축",
-    "GalianoGarrigos",
-    "갈리아노가리고스",
-    "공공시설리모델링",
-    "강당설계",
-    "해외건축사례",
-    "건축칼럼"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "공장설계",
-     "rank": null,
-     "of": 32,
-     "volume": {
-      "pc": 90,
-      "mobile": 50,
-      "total": 140,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "공장건축",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 70,
-      "mobile": 30,
-      "total": 100,
-      "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "한백건축사사무소",
-     "rank": null,
-     "of": 29,
-     "volume": {
-      "pc": 50,
-      "mobile": 30,
-      "total": 80,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 2479,
-    "images": 19,
-    "videos": 0,
-    "quotes": 9,
-    "headings": 0,
-    "links": 12,
-    "maps": 1,
-    "title_len": 44,
-    "kw_count": 6,
-    "score": 95,
-    "tips": [
-     "제목 44자 — 15~40자 권장"
-    ]
-   }
-  },
-  {
-   "logNo": "224450014074",
-   "title": "바위에 기대어 온도를 얻다｜사를라 미디어 도서관에서 다시 보는 공장설계",
-   "url": "https://blog.naver.com/hb660/224450014074",
-   "date": "2026-10-26T12:00:00+09:00",
-   "comments": 9,
-   "likes": 121,
-   "category": "건축 칼럼",
-   "tags": [
-    "공장설계",
-    "공장건축",
-    "한백건축사사무소",
-    "공장설계사무소",
-    "공장건축설계",
-    "산업건축",
-    "해외건축사례",
-    "건축칼럼",
-    "사를라라카네다",
-    "사를라미디어도서관",
-    "미디어도서관",
-    "음악학교",
-    "도미니크쿨롱",
-    "DominiqueCoulon",
-    "프랑스건축",
-    "절벽건축",
-    "지형을활용한공장설계",
-    "열용량",
-    "축열벽",
-    "공장단열설계",
-    "원료창고설계",
-    "지역재료",
-    "질감콘크리트",
-    "중정이있는공장",
-    "고창채광"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "공장설계",
-     "rank": null,
-     "of": 32,
-     "volume": {
-      "pc": 90,
-      "mobile": 50,
-      "total": 140,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "공장건축",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 70,
-      "mobile": 30,
-      "total": 100,
-      "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "한백건축사사무소",
-     "rank": null,
-     "of": 29,
-     "volume": {
-      "pc": 50,
-      "mobile": 30,
-      "total": 80,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 2782,
-    "images": 18,
-    "videos": 0,
-    "quotes": 9,
-    "headings": 0,
-    "links": 12,
-    "maps": 1,
-    "title_len": 39,
-    "kw_count": 5,
-    "score": 100,
-    "tips": []
-   }
-  },
-  {
-   "logNo": "224447395798",
-   "title": "배관 수직통로 층간 방화구획 완화｜반도체공장 시행령 개정으로 보는 공장설계",
-   "url": "https://blog.naver.com/hb660/224447395798",
-   "date": "2026-10-22T12:00:00+09:00",
-   "comments": 10,
-   "likes": 129,
-   "category": "건축 소식",
-   "tags": [
-    "건축소식",
-    "공장설계",
-    "공장건축",
-    "한백건축사사무소",
-    "반도체공장",
-    "반도체공장설계",
-    "방화구획",
-    "층간방화구획",
-    "건축법시행령",
-    "건축법시행령개정",
-    "건축법시행령제46조",
-    "반도체공장방화구획",
-    "설비배관",
-    "배관샤프트",
-    "수직통로",
-    "성능위주설계",
-    "스프링클러",
-    "방화구획완화",
-    "공장인허가",
-    "공장신축",
-    "산업시설설계",
-    "반도체팹",
-    "클린룸",
-    "건축법개정2026",
-    "공장설계사무소"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "건축소식",
-     "rank": null,
-     "of": 31,
-     "volume": {
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "공장설계",
-     "rank": null,
-     "of": 32,
-     "volume": {
-      "pc": 90,
-      "mobile": 50,
-      "total": 140,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "공장건축",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 70,
-      "mobile": 30,
-      "total": 100,
-      "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 2786,
-    "images": 17,
-    "videos": 0,
-    "quotes": 9,
-    "headings": 0,
-    "links": 12,
-    "maps": 1,
-    "title_len": 41,
-    "kw_count": 1,
-    "score": 87,
-    "tips": [
-     "제목 41자 — 15~40자 권장",
-     "대표 키워드 '건축소식' 본문 1회 — 3~10회 권장"
-    ]
-   }
-  },
-  {
-   "logNo": "224442573068",
-   "title": "생산공간의 가능성을 넓히는 구조｜PNE Freedom Mobile Arch에서 살펴본 공장설계 아이디어",
-   "url": "https://blog.naver.com/hb660/224442573068",
-   "date": "2026-10-19T12:00:00+09:00",
-   "comments": 13,
-   "likes": 142,
-   "category": "건축 칼럼",
-   "tags": [
-    "한백건축",
-    "한백건축사사무소",
-    "공장건축",
-    "공장설계",
-    "산업시설",
-    "산업시설설계",
-    "생산시설",
-    "생산공장",
-    "공장신축",
-    "공장증축",
-    "공장리모델링",
-    "공장배치",
-    "공장구조",
-    "공장구조계획",
-    "구조그리드",
-    "장스팬구조",
-    "무주공간",
-    "생산동설계",
-    "물류동선",
-    "생산라인",
-    "공장층고",
-    "공장설비",
-    "공장증설",
-    "스마트공장",
-    "산업건축"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "한백건축",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 30,
-      "mobile": 40,
-      "total": 70,
-      "competition": "낮음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 3278,
-    "images": 17,
-    "videos": 0,
-    "quotes": 10,
-    "headings": 0,
-    "links": 12,
-    "maps": 0,
-    "title_len": 57,
-    "kw_count": 5,
-    "score": 90,
-    "tips": [
-     "제목 57자 — 15~40자 권장",
-     "동영상이나 지도 1개 이상"
-    ]
-   }
-  },
-  {
-   "logNo": "224435238496",
-   "title": "지형처럼 이어지는 산업 캠퍼스｜선전 자연사박물관에서 살펴본 공장설계 아이디어",
-   "url": "https://blog.naver.com/hb660/224435238496",
-   "date": "2026-10-12T12:00:00+09:00",
-   "comments": 17,
-   "likes": 198,
-   "category": "건축 칼럼",
-   "tags": [
-    "공장설계",
-    "공장건축",
-    "한백건축",
-    "한백건축사사무소",
-    "선전자연사박물관",
-    "공장옥상",
-    "지형형공장",
-    "캠퍼스형공장",
-    "공장동선",
-    "공장휴게공간",
-    "공장루버",
-    "공장입면",
-    "중정공장",
-    "물류동선분리",
-    "클린룸공장",
-    "산업시설건축",
-    "제조시설설계",
-    "건축공장",
-    "공장배치계획",
-    "직원복지시설",
-    "공장사무동",
-    "지붕공원",
-    "대지레벨계획",
-    "공정중심설계",
-    "한백건축공장"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "공장설계",
-     "rank": null,
-     "of": 32,
-     "volume": {
-      "pc": 90,
-      "mobile": 50,
-      "total": 140,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 2012,
-    "images": 13,
-    "videos": 0,
-    "quotes": 7,
-    "headings": 0,
-    "links": 8,
-    "maps": 0,
-    "title_len": 42,
-    "kw_count": 0,
-    "score": 70,
-    "tips": [
-     "제목 42자 — 15~40자 권장",
-     "대표 키워드 '공장설계' 본문 0회 — 3~10회 권장",
-     "동영상이나 지도 1개 이상"
-    ]
-   }
-  },
-  {
-   "logNo": "224429102362",
-   "title": "공장이 회사의 간판이 되는 시대, 아이머 패션 팩토리 공장건축 사례",
-   "url": "https://blog.naver.com/hb660/224429102362",
-   "date": "2026-10-06T12:00:00+09:00",
-   "comments": 18,
-   "likes": 162,
-   "category": "건축 칼럼",
-   "tags": [
-    "공장건축",
-    "신축공장",
-    "산업시설설계",
-    "공장신축",
-    "공장설계사례",
-    "공장건축사례",
-    "화성공장",
-    "동탄공장",
-    "제조공장",
-    "원료의약품공장",
-    "산업시설",
-    "건축설계",
-    "건축사사무소",
-    "기업건축",
-    "생산시설",
-    "물류동선설계",
-    "파사드디자인",
-    "한백건축",
-    "한백건축사사무소"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "공장건축",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 70,
-      "mobile": 30,
-      "total": 100,
-      "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 3661,
-    "images": 21,
-    "videos": 0,
-    "quotes": 6,
-    "headings": 0,
-    "links": 8,
-    "maps": 1,
-    "title_len": 37,
-    "kw_count": 8,
-    "score": 100,
-    "tips": []
-   }
-  },
-  {
-   "logNo": "224420697524",
-   "title": "자연을 담은 산업시설｜노보라이프 본사에서 살펴본 공장설계 아이디어",
-   "url": "https://blog.naver.com/hb660/224420697524",
-   "date": "2026-09-28T12:00:00+09:00",
-   "comments": 21,
-   "likes": 177,
-   "category": "건축 칼럼",
-   "tags": [
-    "공장설계",
-    "공장건축",
-    "산업시설설계",
-    "산업시설건축",
-    "공장건축설계",
-    "친환경공장",
-    "친환경건축",
-    "스마트공장",
-    "공장사무동",
-    "사옥설계",
-    "오피스건축",
-    "업무시설설계",
-    "패시브디자인",
-    "자연채광",
-    "중정건축",
-    "노출콘크리트",
-    "노보라이프본사",
-    "Novolife",
-    "StudioKrubka",
-    "태국건축",
-    "해외건축",
-    "해외건축사례",
-    "건축설계",
-    "한백건축",
-    "건축사사무소"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "공장설계",
-     "rank": null,
-     "of": 32,
-     "volume": {
-      "pc": 90,
-      "mobile": 50,
-      "total": 140,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 2906,
-    "images": 22,
     "videos": 0,
     "quotes": 8,
     "headings": 0,
-    "links": 12,
-    "maps": 0,
-    "title_len": 36,
-    "kw_count": 1,
-    "score": 87,
-    "tips": [
-     "대표 키워드 '공장설계' 본문 1회 — 3~10회 권장",
-     "동영상이나 지도 1개 이상"
-    ]
-   }
-  },
-  {
-   "logNo": "224415741493",
-   "title": "Dymak HQ에서 살펴보는 공장건축! 기능이 디자인이 되는 공장설계",
-   "url": "https://blog.naver.com/hb660/224415741493",
-   "date": "2026-09-21T12:00:00+09:00",
-   "comments": 22,
-   "likes": 173,
-   "category": "건축 칼럼",
-   "tags": [
-    "공장건축",
-    "공장설계",
-    "산업시설",
-    "산업시설설계",
-    "공장디자인",
-    "공장입면디자인",
-    "산업시설입면",
-    "공장사옥",
-    "기업사옥설계",
-    "DymakHQ",
-    "다이막HQ",
-    "BIG건축",
-    "BjarkeIngelsGroup",
-    "해외건축사례",
-    "사옥건축",
-    "친환경건축",
-    "지속가능한건축",
-    "BIPV",
-    "건물일체형태양광",
-    "태양광건축",
-    "공장태양광",
-    "공장지붕설계",
-    "에너지절감설계",
-    "공장중정",
-    "산업시설조경",
-    "완충녹지",
-    "공장외부환경",
-    "기업아이덴티티건축",
-    "기업홍보공간",
-    "쇼룸설계"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "공장건축",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 70,
-      "mobile": 30,
-      "total": 100,
-      "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 3276,
-    "images": 21,
-    "videos": 0,
-    "quotes": 15,
-    "headings": 0,
-    "links": 9,
+    "links": 17,
     "maps": 1,
-    "title_len": 38,
-    "kw_count": 3,
-    "score": 100,
-    "tips": []
+    "title_len": 37,
+    "kw_count": 6,
+    "links_internal": 3,
+    "links_external": 14,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 10,
+    "title_in_body": 0.8,
+    "top_words": [
+     [
+      "공장",
+      24
+     ],
+     [
+      "계단",
+      22
+     ],
+     [
+      "조경",
+      18
+     ],
+     [
+      "전면",
+      17
+     ],
+     [
+      "출처",
+      14
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "가장"
+     ]
+    },
+    "score": 92,
+    "tips": [
+     "'공장, 계단' 본문 24회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "외부 링크 14개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
    }
   }
  ],
  "post_stats": [
+  {
+   "logNo": "224500959437",
+   "title": "공장부지 사기 전 확인 5단계, 공장 되는 땅 보는 법｜토지이용계획열람",
+   "url": "https://blog.naver.com/hb660/224500959437",
+   "date": "2026-12-09T08:20:00+09:00",
+   "category": "건축 소식",
+   "likes": 59,
+   "comments": 7,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjVfMjcz/MDAxNzk1NTc3NTk4OTc3.vp-syFNZHIGaIN8Mk-1s088prv_TT8xnJ9mi1KBdf7og.sCQ-FHd4gupE99j_0KP-i2RVZBBTKGDIrKaOIF8xKKsg.PNG/p4_thumb.png"
+  },
+  {
+   "logNo": "224500938924",
+   "title": "개발행위허가 진입도로, 공장부지 계약 전 건축법상 도로 확인｜접도요건",
+   "url": "https://blog.naver.com/hb660/224500938924",
+   "date": "2026-12-08T08:20:00+09:00",
+   "category": "건축 소식",
+   "likes": 81,
+   "comments": 7,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjVfMTE4/MDAxNzk1NTc3Njc2MDM3.Mj8ZU3hW7mRmhGp4Dzh87ZcVa0fbUZoSh96AXP3BYLAg.jzaWB1j5qMR5Cc2fXBAeKxMD8UaAYrtAkbz_fhxzv-Mg.PNG/p5_thumb.png"
+  },
+  {
+   "logNo": "224500887759",
+   "title": "국립춘천박물관 오백나한 전시실과 원형 중앙홀, 건축 답사 미리 보기",
+   "url": "https://blog.naver.com/hb660/224500887759",
+   "date": "2026-12-07T08:20:00+09:00",
+   "category": "건축 칼럼",
+   "likes": 86,
+   "comments": 6,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjVfMjU4/MDAxNzk1NTkxNDY5NzQ4.uMSFeGxQIgU_S59UVN4Q3kAy3Kqk0E_bPBiAmMNt-J4g.IAGefOWoBtTVAwUL7iw-rfG6aznxaEU4gHdojE4svaIg.PNG/w3_thumb.png"
+  },
+  {
+   "logNo": "224500900325",
+   "title": "춘천 상상마당, 김수근 건축가가 그린 두 날개와 부채꼴 야외극장",
+   "url": "https://blog.naver.com/hb660/224500900325",
+   "date": "2026-12-04T08:20:00+09:00",
+   "category": "건축 칼럼",
+   "likes": 89,
+   "comments": 11,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjVfMTgx/MDAxNzk1NTkxNTUzODgw.dFIUl1wsiI9npeFdmOrJOt3xZiuRxMtnZxw3vIkdpvgg.pO54HDR3wEZSHPf9E4t5l1gZ_Vu8HFAybHbYJ9flxnwg.PNG/w4_thumb.png"
+  },
+  {
+   "logNo": "224500869903",
+   "title": "구하우스 미술관, 조민석 건축가의 픽셀 벽돌과 마당 배치｜양평 구하우스 미술관",
+   "url": "https://blog.naver.com/hb660/224500869903",
+   "date": "2026-12-03T08:20:00+09:00",
+   "category": "건축 칼럼",
+   "likes": 86,
+   "comments": 3,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjVfODAg/MDAxNzk1NTkxMzU3NzIx.2q3JUMdG_0YQZO9HcnPA7rOkIY7LESYv8XUO5ml5Yzcg.esccXLiLChsiq7Dj56rWqcdoTvJFNGcMX5Ut7GjPEKEg.PNG/w2_thumb.png"
+  },
+  {
+   "logNo": "224500835394",
+   "title": "양평 이함캠퍼스, 김개천 건축가의 일획과 물길로 읽는 배치",
+   "url": "https://blog.naver.com/hb660/224500835394",
+   "date": "2026-12-02T09:46:30.112000+09:00",
+   "category": "건축 칼럼",
+   "likes": 91,
+   "comments": 8,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjVfMzIg/MDAxNzk1NTkxMTM2NTgz.1eQkxJmH7KB592wdADKZPJp5PR9EP9YUkltDm_209LYg.vDE6_y2zUoEdmS2q6nWJoBkMIOTCouFKAfxfP4KleZIg.PNG/w1_thumb.png"
+  },
+  {
+   "logNo": "224491373053",
+   "title": "공장 설계비, 건축 설계비용 요율로 따져 보는 법｜건축사 대가기준",
+   "url": "https://blog.naver.com/hb660/224491373053",
+   "date": "2026-12-01T08:20:00+09:00",
+   "category": "건축 소식",
+   "likes": 94,
+   "comments": 7,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjVfNjkg/MDAxNzk1NTc3NDQzNzIw.wOv9Dxs1jDFvMm1n8xqnHALN9EQo0_rfO8LxY_6YyZAg.Dqrvudd0RipqRfX1adtCf4jKsO0S5Pz_kHb89uhkKIog.PNG/p2_thumb.png"
+  },
+  {
+   "logNo": "224491339088",
+   "title": "건물신축단가표, 공장 건축비 평당과 별도 비용｜한국부동산원",
+   "url": "https://blog.naver.com/hb660/224491339088",
+   "date": "2026-11-30T08:20:00+09:00",
+   "category": "건축 소식",
+   "likes": 81,
+   "comments": 9,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjVfMzIg/MDAxNzk1NTc3MDI1ODMz.Z9WDs3Jk_vM-dh7CZV-IZSOQ240qxOYU1uYaZS4Ey0gg.OzHkWisyzMHpC39YdPyEYOAeOv_rySrtTKh3LqTQrSgg.PNG/p1_thumb.png"
+  },
+  {
+   "logNo": "224483047071",
+   "title": "유리온실 스마트팜 설계, 부속동까지 한 동선으로 묶은 천안 사례",
+   "url": "https://blog.naver.com/hb660/224483047071",
+   "date": "2026-11-27T08:20:00+09:00",
+   "category": "식품ㆍ스마트팜",
+   "likes": 101,
+   "comments": 16,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTlfMTM5/MDAxNzk1MDQ4MDk5MTk2.ctVkGtJ6iFxi9tfIVodo1izIRAt5hsLXRoXVhTfc3Zkg.OnWWc_XwQJ2bsPooBv_h3QptWgMfhw8yQyrejQnz4l4g.PNG/r1.png"
+  },
+  {
+   "logNo": "224484505807",
+   "title": "다세대 다가구 규제 완화, 1천㎡ 미만·다가구 4층｜건축법 시행령",
+   "url": "https://blog.naver.com/hb660/224484505807",
+   "date": "2026-11-26T08:20:00+09:00",
+   "category": "건축 소식",
+   "likes": 90,
+   "comments": 9,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjBfMjM5/MDAxNzk1MTQwNTU2MzA2.4SF7zZxjqqNTE47goFuIwXIRD90pNIwFs0SmRCcctQ0g.NBWRdmJ_4UtGyhlAzS8pYAKl74suBngajaZsYuXjAksg.PNG/h6_thumb2.png"
+  },
+  {
+   "logNo": "224481944943",
+   "title": "공장디자인 정문 하나로 바꾼 출근길과 직원 휴게실｜그린필드 팩토리",
+   "url": "https://blog.naver.com/hb660/224481944943",
+   "date": "2026-11-25T12:24:25.660000+09:00",
+   "category": "건축 칼럼",
+   "likes": 95,
+   "comments": 8,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjVfMTEw/MDAxNzk1NTgwMTE2NjU4.se8UvsEGo4GzArm18LBiGqG_zi5rqNFy7U6Sb8IL0_gg.GR1gOBmG8pAr98o2RZ7sykKSjpfNxCtKg9myJOyKN7Ig.PNG/gf_thumb.png"
+  },
   {
    "logNo": "224483026425",
    "title": "일조권 사선제한 완화 시행, 변경허가도 새 기준｜국토부 안내",
    "url": "https://blog.naver.com/hb660/224483026425",
    "date": "2026-11-23T08:20:00+09:00",
    "category": "건축 소식",
-   "likes": 86,
-   "comments": 6,
+   "likes": 95,
+   "comments": 7,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTlfMTAx/MDAxNzk1MDQ1OTc4MDg0.u0jmphO4-qJGhdna4VLK3FGhU2xYB0Kh9n1Vro4qLjEg.8CRkI6rlJvBOlG8ZVbrRcbfWPoR8EUx8DBE6MohAjmYg.PNG/c_thumb.png"
   },
@@ -1554,95 +2171,95 @@
    "url": "https://blog.naver.com/hb660/224471600104",
    "date": "2026-11-19T08:27:47.820000+09:00",
    "category": "건축 칼럼",
-   "likes": 112,
-   "comments": 7,
+   "likes": 116,
+   "comments": 8,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTRfMzAg/MDAxNzkxOTQyNTczMzc3.Ws1ZPk7Y_ENjT5l7NL8BP_V1USOZPDT6dDtqz28aK24g.O5GvwBRIcQD-vICJ9_1iicbSAD44Nelk5zLGSCIpKoAg.PNG/main-image-v2.png"
   },
   {
    "logNo": "224471585162",
-   "title": "건축물 해체 허가, 여러 동 한 번에 신청 추진｜시행규칙 개정안",
+   "title": "건축물 해체계획서, 동별 순서와 일괄 신청 추진｜해체 허가 개정안",
    "url": "https://blog.naver.com/hb660/224471585162",
    "date": "2026-11-16T08:20:00+09:00",
    "category": "건축 소식",
-   "likes": 109,
+   "likes": 112,
    "comments": 7,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzBfMjAw/MDAxNzkzMzQ0NTMxNDkz.tz2eRZVii8JtGuGNrlD631amx2ONuYQVS9TSGOcORH4g.2Vvl75ZtPACtMTX7PZrIciHDBey7YLKnRhQm3Sy_JWIg.PNG/n_thumb.png"
   },
   {
    "logNo": "224465690056",
-   "title": "공장 조경면적 고민, 좁은 도로변 녹지를 계단 위로 올리다｜유모토 일렉트릭 공장",
+   "title": "조경 면적 기준, 공장 조경면적을 계단 위로 올리다｜유모토 일렉트릭",
    "url": "https://blog.naver.com/hb660/224465690056",
    "date": "2026-11-12T08:50:00+09:00",
    "category": "건축 칼럼",
-   "likes": 115,
+   "likes": 118,
    "comments": 13,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjlfMTAx/MDAxNzkzMjMwNjczNzIz.JDtKllh_BAcoIinXu7ftQjNqOJw4igPjam0-0aNpQxsg.7YtaAVAv4iAmK41eDA_wzTCc6FJAiRUC1u_xUkj2Q1gg.PNG/00_thumbnail.png"
   },
   {
    "logNo": "224463407933",
-   "title": "구조안전확인대상 확대 추진, 200㎡ 이상 창고도 착공 전 서류 제출｜건축법 시행령 개정안",
+   "title": "구조안전확인대상 확대 추진, 창고도 구조안전확인서 제출｜시행령 개정안",
    "url": "https://blog.naver.com/hb660/224463407933",
    "date": "2026-11-09T09:00:00+09:00",
    "category": "건축 소식",
-   "likes": 111,
+   "likes": 114,
    "comments": 16,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzBfMjM3/MDAxNzkzMzQyOTg4MzI3.ZsKYP78ui3LmetcgO732_le81IOZpDXq1iPAa1YP9X0g.mZOzUILC3QbuSJ3O7ILlU0L2gu8KUztvUr9XenyogHUg.PNG/thumb2.png"
   },
   {
    "logNo": "224459100939",
-   "title": "공장 채광과 자연환기 설계, 통로 천창과 벽돌 루버로 열기를 낮추는 법｜ASA STEAM",
+   "title": "공장 환기, 천창과 벽돌 루버로 잡는 공장 채광｜ASA STEAM",
    "url": "https://blog.naver.com/hb660/224459100939",
    "date": "2026-11-05T09:00:00+09:00",
    "category": "건축 칼럼",
-   "likes": 121,
+   "likes": 125,
    "comments": 9,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTRfMzEg/MDAxNzkxOTM4ODc0ODE0.M_ECjQS5nqOBR__7ICNNXBgOy2ZB1t7E5SVTpLmq2fsg.E5l-GuXEGGHArlW7rugjquir3Rswp0X75ep3Kuyk5w4g.PNG/main-image.png"
   },
   {
    "logNo": "224458698650",
-   "title": "공장 외벽 마감재 기준, 위험물시설 불연재 의무화와 방화셔터 완화｜건축법 시행령·방화규칙 개정",
+   "title": "공장 외벽 마감재 기준, 불연재료 의무와 방화셔터 완화｜시행령",
    "url": "https://blog.naver.com/hb660/224458698650",
    "date": "2026-11-02T09:00:00+09:00",
    "category": "건축 소식",
-   "likes": 124,
+   "likes": 127,
    "comments": 14,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjlfMjQg/MDAxNzkzMjQ3NTczMzE0.p5XbOxBjMFRj2WtmnxzIcgXh3yHaI1k-3zLLfbHzc_Eg.raZmyIgm3h_N79e2TQi8m4wtPtWriUYcSo-YhhYDhrog.PNG/00_thumbnail.png"
   },
   {
    "logNo": "224453942052",
-   "title": "감추지 않은 설비가 얼굴이 되다｜캄포아모르 사회공간 사례에서 다시 보는 공장설계",
+   "title": "피난계단과 설비를 바깥으로, 공장 증축 힌트｜캄포아모르 사회공간",
    "url": "https://blog.naver.com/hb660/224453942052",
    "date": "2026-10-29T09:30:00+09:00",
    "category": "건축 칼럼",
-   "likes": 116,
+   "likes": 118,
    "comments": 12,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMjIz/MDAxNzkyMDIwMjI1NDU5.cvxg9ATVpgQXQmeU_Rihv55aHykf9_qoeZ5JBX0xWt4g.iZSLWRwpSzKrC6N7tTi1BSBZCv6MId_EscV3wsuJgRQg.PNG/main-image.png"
   },
   {
    "logNo": "224450014074",
-   "title": "바위에 기대어 온도를 얻다｜사를라 미디어 도서관에서 다시 보는 공장설계",
+   "title": "노출콘크리트에 돌의 결, 절벽에 기댄 도서관｜사를라 미디어 도서관",
    "url": "https://blog.naver.com/hb660/224450014074",
    "date": "2026-10-26T09:00:00+09:00",
    "category": "건축 칼럼",
-   "likes": 121,
+   "likes": 123,
    "comments": 9,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTlfMjE5/MDAxNzkyMzc2Mjk0NTcy.lSbt9jwMA0iv6IqwqzVx32ojpejSes9abeSzFxwOtJ4g.v6yXtK_83YE8yVsKwm2T1-VEx7DRPM6N0GHWJwYRG_Eg.PNG/main-image.png"
   },
   {
    "logNo": "224447395798",
-   "title": "배관 수직통로 층간 방화구획 완화｜반도체공장 시행령 개정으로 보는 공장설계",
+   "title": "방화구획 완화, 배관 수직통로 층간 기준｜반도체공장 시행령 개정으로 보는 공장설계",
    "url": "https://blog.naver.com/hb660/224447395798",
    "date": "2026-10-22T09:00:00+09:00",
    "category": "건축 소식",
-   "likes": 129,
+   "likes": 131,
    "comments": 10,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTlfMTkw/MDAxNzkyMzkzMDk4MTYx.IfiezXX_Fb-8fMaJSzw2K4qQv-sxsTGq8HUIHuHQxTMg.bl0bh2ogho9hszUSrTII9kutPu1zxdAg3Xz8O98KfXMg.PNG/00_thumbnail.png"
@@ -1653,7 +2270,7 @@
    "url": "https://blog.naver.com/hb660/224442573068",
    "date": "2026-10-19T09:03:30.849000+09:00",
    "category": "건축 칼럼",
-   "likes": 142,
+   "likes": 143,
    "comments": 13,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDJfMjY1/MDAxNzkwOTE0MzU4OTA2.GS5KYQdfA4n7iLRKZ1WNyZB4kJ3OL1kgD6bQx08bDewg.3HKfbhRg6cfQIz7ggL4BetDLaFgCtdmQJRCw-kIPWI0g.PNG/thumbnail_%289%29.png"
@@ -1664,7 +2281,7 @@
    "url": "https://blog.naver.com/hb660/224435238496",
    "date": "2026-10-12T09:00:00+09:00",
    "category": "건축 칼럼",
-   "likes": 198,
+   "likes": 199,
    "comments": 17,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDhfMjcg/MDAxNzkxNDM3NTk4ODAx.B0w6CgNqKawcoAz45urzpmEpzIiQK7colj3AO_q6QbUg.QkWjA0EIYbGrm0aUAEb2EDpZnw6agd6yIehpELUk9w8g.PNG/%BC%B1%C0%FC_%C0%DA%BF%AC%BB%E7_%B9%DA%B9%B0%B0%FC_%281%29.png"
@@ -1675,7 +2292,7 @@
    "url": "https://blog.naver.com/hb660/224429102362",
    "date": "2026-10-06T11:00:00+09:00",
    "category": "건축 칼럼",
-   "likes": 162,
+   "likes": 163,
    "comments": 18,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MzBfMjUz/MDAxNzkwNzYxNDQ1MjM0.u4_zL0ifdxNA9viLPCvU7mI9g6SahcPB49ZfrEkn0-Eg.bshpyd79aiJsuybkJ8vfXyg44CFZBHV_d69fynHWw4sg.PNG/thumbnail.png"
@@ -1686,7 +2303,7 @@
    "url": "https://blog.naver.com/hb660/224420697524",
    "date": "2026-09-28T08:45:54.930000+09:00",
    "category": "건축 칼럼",
-   "likes": 177,
+   "likes": 178,
    "comments": 21,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjYx/MDAxNzkwMDYwMzk0MTU3.KFAkIUiV1EYcffKSoG_Lf0mM4p9nJYDdzwYReM08uWkg.AGxZaEtZMHJ145VKmJcGYxu8sIb3kykJGm69-aXuT80g.PNG/thumbnail.png"
@@ -1697,7 +2314,7 @@
    "url": "https://blog.naver.com/hb660/224415741493",
    "date": "2026-09-21T11:00:00+09:00",
    "category": "건축 칼럼",
-   "likes": 173,
+   "likes": 174,
    "comments": 22,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTFfMjI4/MDAxNzg5MDkxNjA0MTc4.Ww5ifnKwH4k0fho1lMyeTr7lOARakmoIyfIz0j_hIaIg.VEVfKUrIl3qVrcjqFlCC1v0Sbl3fNLAw2jZLWP0HaiEg.PNG/thumbnail_%289%29.png"
@@ -1807,7 +2424,7 @@
    "url": "https://blog.naver.com/hb660/224342516785",
    "date": "2026-07-13T11:00:00+09:00",
    "category": "반도체",
-   "likes": 206,
+   "likes": 207,
    "comments": 32,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTVfMTAx/MDAxNzg0MDc5MjQ1NzQ1.q9ZMT-VH2zb0HMfb2Yq-sdMoBlfW770e-23bjIzndwsg.DSpUoDpCKLS4uFPoq-SrPn_8wKfKZ6bn201K-D_Vp8Yg.PNG/%C5%F5%BD%C3%B5%B5-1.png"
@@ -2423,7 +3040,7 @@
    "url": "https://blog.naver.com/hb660/223924422900",
    "date": "2025-07-07T09:01:01.385000+09:00",
    "category": "행사",
-   "likes": 263,
+   "likes": 264,
    "comments": 31,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNTA3MDFfMjQ0/MDAxNzUxMzQ0NDcwNTI3.nGQHWbtH9HZ0U3AuPbgSXxcw7t4yqqPgU0t9EGnezqsg.xN4M8c4pkOXUGZrumzxIgSMXr7seAm81l8qQaQco_yUg.JPEG/250526%B1%E8%B0%B3%C3%B5%B1%B3%BC%F6%B4%D4_%B0%AD%C0%C73_%C6%F7%BD%BA%C5%CD.jpg"
@@ -3061,7 +3678,7 @@
    "url": "https://blog.naver.com/hb660/223474369370",
    "date": "2024-06-10T09:54:39.537000+09:00",
    "category": "이차전지",
-   "likes": 204,
+   "likes": 205,
    "comments": 20,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNDA5MjBfMjg0/MDAxNzI2ODA0OTM0NDQ1.qomi6K_jGHCHhIqz-DlmN8CzWeU6tZcdPD9to6toy1Qg.0u65mVeSohP-Ng8-AzjoyCwwz47AguE2GWmA3NewZQsg.JPEG/1.jpg"
@@ -3395,519 +4012,482 @@
    "comments": 11,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNDAxMDJfMjQy/MDAxNzA0MTc4NTc4MTI0.VnArWLeTobqfu5aWhRdTJQMc0CMXpkGEcKdqVHdCU2Mg.6D0ttB52hlDe15snuXuOzjmB7w_ELZSY6iaj-LXpDDEg.JPEG.hb660/1_%28213%29.jpg"
-  },
-  {
-   "logNo": "223305580641",
-   "title": "[한백 이야기] 2023년 뮤지컬 '레미제라블'",
-   "url": "https://blog.naver.com/hb660/223305580641",
-   "date": "2023-12-28T14:26:03.798000+09:00",
-   "category": "행사",
-   "likes": 161,
-   "comments": 19,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMjhfMjgg/MDAxNzAzNzM1ODk3NTA0.WwD8e8UMrFkfsHYE6_uJJE3NMn2TKNnq-eQN2TqG-hYg.9TXdUXaL0iZMka8r55zsNNDMft6CjaPYx2upM3KX2wwg.JPEG.hb660/%B8%B6%C1%F6%B8%B7.jpg"
-  },
-  {
-   "logNo": "223303585678",
-   "title": "[건축지식] 광주비엔날레 전시관 국제설계공모, 토문+운생동+리가온 당선",
-   "url": "https://blog.naver.com/hb660/223303585678",
-   "date": "2023-12-26T15:57:49.086000+09:00",
-   "category": "건축 칼럼",
-   "likes": 146,
-   "comments": 13,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMThfMTc5/MDAxNzAyODU2NTA2MzUw.ye1jy51sKwxu2HDT-dwmRq08ZWCozFYgttJvdXmYtggg.d4Relpq0n3ZXgpIdknRTBK8gZgTidFwJjDeQAm0qIjIg.PNG.hb660/1.png"
-  },
-  {
-   "logNo": "223295947173",
-   "title": "[한백 이야기] 한백 건축물 견학_고양아람누리-1",
-   "url": "https://blog.naver.com/hb660/223295947173",
-   "date": "2023-12-20T10:00:00+09:00",
-   "category": "답사",
-   "likes": 140,
-   "comments": 18,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzExMDFfMjEw/MDAxNjk4ODI3MzEwNzgy.EkvsbMv2mvsAcjfoeZ_OyMb1yrLf828nQfhOV_6uiGkg.bxmcVW1sDzfvAGUpyz0GvFOkMj-sdMih-4ObvH33pRog.PNG.hb660/1.png"
-  },
-  {
-   "logNo": "223295949543",
-   "title": "[한백 이야기] 2023 한백 두바이 워크샵-3",
-   "url": "https://blog.naver.com/hb660/223295949543",
-   "date": "2023-12-18T08:55:17.706000+09:00",
-   "category": "답사",
-   "likes": 146,
-   "comments": 15,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzExMjNfMjIx/MDAxNzAwNzA0MDY5ODAw.irHRiTZyT5P3afepiYFtqwIDOriNC8fihydpYGeWdiog.ooQ6Y0NuRyrFuR8dTG8FS15bvlLZ61meEUP0bjz4Hvog.JPEG.hb660/GG4A1876.jpg"
-  },
-  {
-   "logNo": "223291337101",
-   "title": "[건축지식] 서리풀 보이는 수장고 설계, 프리츠커 건축상 수상 '헤르조그 앤 드 뫼롱' 당선",
-   "url": "https://blog.naver.com/hb660/223291337101",
-   "date": "2023-12-13T13:20:26.463000+09:00",
-   "category": "건축 칼럼",
-   "likes": 147,
-   "comments": 17,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMTJfMjky/MDAxNzAyMzU2OTI2NTE5.RvCPiYa2RfbnctURKeZ5-JccoenVIxOCwUkr9wPKwigg.wi4Cq4dtuhV2DzPMO16YIhLCJMDUCHEe-D3vZoEXFP8g.PNG.hb660/1.png"
-  },
-  {
-   "logNo": "223285572091",
-   "title": "[건축지식] 하얗고 은은하게 빛나는 우물정(井)",
-   "url": "https://blog.naver.com/hb660/223285572091",
-   "date": "2023-12-07T13:33:10.936000+09:00",
-   "category": "건축 칼럼",
-   "likes": 143,
-   "comments": 13,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzEyMDdfNDcg/MDAxNzAxOTEzMzEwNTc2.nyMxSTetdty-Zmzhd-1GVs47TCEg-w76ojXn2EkpS-sg.iAyV8T6EkfjwzM5wJTzjGlL23Uk9cOb2exZ9xNpSNSsg.PNG.hb660/1.png"
-  },
-  {
-   "logNo": "223276969268",
-   "title": "[건축지식] 땅에서 솟아오른 프리즘",
-   "url": "https://blog.naver.com/hb660/223276969268",
-   "date": "2023-11-28T13:31:35.073000+09:00",
-   "category": "건축 칼럼",
-   "likes": 156,
-   "comments": 14,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzExMjhfMjEy/MDAxNzAxMTQzMzgxNTI1.KMyr2OvHuReMa2cAsXJYURWw-90DNJVakBURo26fOPEg.3mDxAYTPpFrnHMX1_JORoa9ZrXMtu5VVMpoBCucbvzQg.JPEG.hb660/1.jpg"
-  },
-  {
-   "logNo": "223259135577",
-   "title": "[한백 이야기] 2023 한백 일본(북해도) 워크샵-2",
-   "url": "https://blog.naver.com/hb660/223259135577",
-   "date": "2023-11-08T14:50:16.720000+09:00",
-   "category": "답사",
-   "likes": 154,
-   "comments": 9,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzEwMjZfMTk4/MDAxNjk4MzAzNTEzMjgy.gfLKf54Bwgf4qJmzBo0PJU603czod5JO9c0hjdQNiNIg.O2ptJW4VlNx24aHZortd5f-w4PhyaU8o-Ugot_7Xq0sg.JPEG.hb660/20230922_102600.jpg"
-  },
-  {
-   "logNo": "223257801063",
-   "title": "[한백 이야기] 2023 한백 두바이 워크샵-2",
-   "url": "https://blog.naver.com/hb660/223257801063",
-   "date": "2023-11-07T08:29:00.030000+09:00",
-   "category": "답사",
-   "likes": 158,
-   "comments": 14,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzExMDZfMTU0/MDAxNjk5MjM1NDYyMzQz.39tl_vK_KBb7y9rFO94xO4VQHzVtCNlw9vebmlUadMwg.JcYSee3c2KkleAlSafknWkSFv28Z_oa28swyap9Czisg.JPEG.hb660/GG4A1698.jpg"
-  },
-  {
-   "logNo": "223256834307",
-   "title": "[한백 이야기] 2023 한백 두바이 워크샵-1",
-   "url": "https://blog.naver.com/hb660/223256834307",
-   "date": "2023-11-06T10:17:50.657000+09:00",
-   "category": "답사",
-   "likes": 154,
-   "comments": 7,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzExMDZfMTIw/MDAxNjk5MjI1OTYyNTQy.oIcUk5zAOaMvF74j2GJK0_aGuhHgFzFR6doUeb_NnSgg.6Y82yMCqK2bAB72xD3Wvvlfvt87PyKzomDg9bdBSUG8g.JPEG.hb660/GG4A1680.jpg"
-  },
-  {
-   "logNo": "223256743289",
-   "title": "[한백 이야기] 2023 한백 일본(북해도) 워크샵-1",
-   "url": "https://blog.naver.com/hb660/223256743289",
-   "date": "2023-11-06T07:59:04.687000+09:00",
-   "category": "답사",
-   "likes": 127,
-   "comments": 7,
-   "views": null,
-   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyMzEwMTlfMjM3/MDAxNjk3Njk3OTMyMTAy.F2N6uKW7J6IYn3Xy4VIznoJ6f_YV58CU-IGf5J2luoIg.CGQ8U-WaDH_-AaL2UxU4o-NeK2ZcFrJB95-tjR7bkMgg.JPEG.hb660/IMG_1501.JPG"
   }
  ],
  "watch_keywords": [],
  "competitors": {
   "count": 21,
-  "my_rank": 11,
-  "top_percent": 52,
-  "same_topic": 14,
+  "my_rank": 9,
+  "top_percent": 43,
+  "same_topic": 7,
   "my_place": {
-   "visitors_avg": 6,
+   "visitors_avg": 5,
    "subscribers": 1,
    "posts_30d": 17,
-   "total_posts": 11
+   "total_posts": 15
   },
   "averages": {
-   "visitors_avg": 103.5,
-   "subscribers": 1512.1,
-   "posts_30d": 20.9,
-   "total_posts": 554.6,
-   "score": 52.2
+   "visitors_avg": 132.2,
+   "subscribers": 855.8,
+   "posts_30d": 22.2,
+   "total_posts": 701.4,
+   "score": 60.0
   },
   "blogs": [
    {
-    "blog_id": "pisak001",
-    "name": "방구석 공인중개사",
-    "nickname": "방구석 공인중개사",
+    "blog_id": "wndms2e",
+    "name": "온빛부동산컨설팅",
+    "nickname": "온빛부동산컨설팅",
     "topic": "비즈니스·경제",
-    "subscribers": 4302,
-    "today_visitors": 187,
-    "visitors_avg": 1265.8,
-    "total_posts": 2582,
+    "subscribers": 3340,
+    "today_visitors": 265,
+    "visitors_avg": 704.8,
+    "total_posts": 1336,
     "posts_30d": 30,
     "shared": [
      {
-      "keyword": "일조권사선제한완화",
+      "keyword": "다세대다가구규제완화",
       "rank": 7
      },
      {
-      "keyword": "일조권사선제한",
-      "rank": 11
+      "keyword": "다세대다가구차이",
+      "rank": 9
      },
      {
-      "keyword": "일조사선완화",
-      "rank": 16
+      "keyword": "다가구주택4층",
+      "rank": 9
+     },
+     {
+      "keyword": "용도지역확인",
+      "rank": 15
      }
     ],
     "influencer": false,
-    "score": 86.7,
+    "score": 82.2,
     "rank": 1
    },
    {
-    "blog_id": "choa3472",
-    "name": "아키파머 : 미래 공간을 경작하다",
-    "nickname": "아키파머",
-    "topic": "인테리어·DIY",
-    "subscribers": 1480,
-    "today_visitors": 171,
-    "visitors_avg": 393.5,
-    "total_posts": 509,
+    "blog_id": "joybijous2",
+    "name": "Maison de Me",
+    "nickname": "미로그",
+    "topic": "세계여행",
+    "subscribers": 2272,
+    "today_visitors": 185,
+    "visitors_avg": 552.0,
+    "total_posts": 1074,
     "posts_30d": 30,
     "shared": [
      {
-      "keyword": "창고구조안전확인",
-      "rank": 8
-     },
-     {
-      "keyword": "자연환기설계",
-      "rank": 14
-     },
-     {
       "keyword": "일조권사선제한",
-      "rank": 16
+      "rank": 2
      },
      {
-      "keyword": "가설건축물구조안전",
-      "rank": 25
+      "keyword": "접도요건",
+      "rank": 6
+     },
+     {
+      "keyword": "토지이음",
+      "rank": 7
+     },
+     {
+      "keyword": "토지이용계획열람",
+      "rank": 11
      }
     ],
     "influencer": false,
-    "score": 76.0,
+    "score": 79.7,
     "rank": 2
    },
    {
-    "blog_id": "realnote-",
-    "name": "리얼노트 _ 빌딩매매 / 사옥임대 / 사무실임대",
-    "nickname": "리얼노트",
+    "blog_id": "gmlwk5271",
+    "name": "땅바라기의 수다",
+    "nickname": "땅바라기",
     "topic": "비즈니스·경제",
-    "subscribers": 2496,
-    "today_visitors": 61,
-    "visitors_avg": 185.2,
-    "total_posts": 828,
-    "posts_30d": 30,
-    "shared": [
-     {
-      "keyword": "일조권사선제한완화",
-      "rank": 1
-     },
-     {
-      "keyword": "일조권사선제한",
-      "rank": 2
-     },
-     {
-      "keyword": "일조사선완화",
-      "rank": 5
-     }
-    ],
-    "influencer": false,
-    "score": 73.7,
-    "rank": 3
-   },
-   {
-    "blog_id": "jejuland_realestate",
-    "name": "제주영어교육도시 전문 이준 부동산",
-    "nickname": "제주이준부동산",
-    "topic": "비즈니스·경제",
-    "subscribers": 3692,
-    "today_visitors": 79,
+    "subscribers": 1606,
+    "today_visitors": 572,
     "visitors_avg": null,
-    "total_posts": 1370,
+    "total_posts": 456,
     "posts_30d": 30,
     "shared": [
      {
-      "keyword": "일조권사선제한",
-      "rank": 1
+      "keyword": "다가구주택4층",
+      "rank": 6
      },
      {
-      "keyword": "일조권사선제한완화",
-      "rank": 2
-     },
-     {
-      "keyword": "일조사선완화",
-      "rank": 4
-     }
-    ],
-    "influencer": false,
-    "score": 70.6,
-    "rank": 4
-   },
-   {
-    "blog_id": "mc138855",
-    "name": "건설plus부동산",
-    "nickname": "360플러스",
-    "topic": "비즈니스·경제",
-    "subscribers": 1099,
-    "today_visitors": 56,
-    "visitors_avg": null,
-    "total_posts": 731,
-    "posts_30d": 30,
-    "shared": [
-     {
-      "keyword": "공장건축",
+      "keyword": "현황도로",
       "rank": 7
      },
      {
-      "keyword": "공장외벽마감재기준",
-      "rank": 15
+      "keyword": "건축법상도로",
+      "rank": 23
      },
      {
-      "keyword": "사옥형공장신축",
-      "rank": 20
-     },
-     {
-      "keyword": "공장해체허가",
-      "rank": 28
-     }
-    ],
-    "influencer": false,
-    "score": 65.3,
-    "rank": 5
-   },
-   {
-    "blog_id": "coreasta1",
-    "name": "어시스트 행정사사무소 | 행정법률 행정심판 인허가",
-    "nickname": "김기홍AdminLaw",
-    "topic": "비즈니스·경제",
-    "subscribers": 82,
-    "today_visitors": 69,
-    "visitors_avg": 167.8,
-    "total_posts": 505,
-    "posts_30d": 30,
-    "shared": [
-     {
-      "keyword": "가설건축물구조안전",
-      "rank": 7
-     },
-     {
-      "keyword": "창고구조안전확인",
-      "rank": 12
-     },
-     {
-      "keyword": "구조안전확인",
-      "rank": 19
-     }
-    ],
-    "influencer": false,
-    "score": 65.2,
-    "rank": 6
-   },
-   {
-    "blog_id": "hunarch2009",
-    "name": "J.HUN(제이훈) 건축사사무소",
-    "nickname": "제이훈 건축사사무소",
-    "topic": "인테리어·DIY",
-    "subscribers": 2579,
-    "today_visitors": 27,
-    "visitors_avg": null,
-    "total_posts": 1678,
-    "posts_30d": 30,
-    "shared": [
-     {
-      "keyword": "공장설계",
-      "rank": 3
-     },
-     {
-      "keyword": "공장천창",
-      "rank": 5
-     },
-     {
-      "keyword": "사옥형공장신축",
-      "rank": 16
-     },
-     {
-      "keyword": "공장건축",
-      "rank": 25
-     },
-     {
-      "keyword": "일조사선완화",
-      "rank": 27
-     }
-    ],
-    "influencer": false,
-    "score": 64.4,
-    "rank": 7
-   },
-   {
-    "blog_id": "leb5000",
-    "name": "본LEB건설-창고,공장 건축",
-    "nickname": "공장 창고 건축전문",
-    "topic": "비즈니스·경제",
-    "subscribers": 6788,
-    "today_visitors": 95,
-    "visitors_avg": null,
-    "total_posts": 549,
-    "posts_30d": 13,
-    "shared": [
-     {
-      "keyword": "공장채광",
-      "rank": 1
-     },
-     {
-      "keyword": "공장외벽마감재기준",
-      "rank": 7
-     },
-     {
-      "keyword": "창고구조안전확인",
+      "keyword": "다세대다가구규제완화",
       "rank": 29
      }
     ],
     "influencer": false,
-    "score": 60.4,
-    "rank": 8
+    "score": 78.1,
+    "rank": 3
    },
    {
-    "blog_id": "su-jakk",
-    "name": "건축사사무소 수작의 [건축상담소]",
-    "nickname": "소장ㅣ건축사",
-    "topic": "비즈니스·경제",
-    "subscribers": 134,
-    "today_visitors": 55,
+    "blog_id": "bit_blog",
+    "name": "산소거북이",
+    "nickname": "산소거북이",
+    "topic": "원예·재배",
+    "subscribers": 642,
+    "today_visitors": 735,
     "visitors_avg": null,
-    "total_posts": 116,
+    "total_posts": 698,
     "posts_30d": 30,
     "shared": [
      {
-      "keyword": "창고구조안전확인",
-      "rank": 4
+      "keyword": "국립춘천박물관",
+      "rank": 1
      },
      {
-      "keyword": "가설건축물구조안전",
-      "rank": 4
+      "keyword": "춘천박물관",
+      "rank": 1
      },
      {
-      "keyword": "일조사선완화",
-      "rank": 8
+      "keyword": "국립춘천박물관오백나한",
+      "rank": 2
+     }
+    ],
+    "influencer": false,
+    "score": 78.0,
+    "rank": 4
+   },
+   {
+    "blog_id": "thechuncheon",
+    "name": "춘천여행 더담다- 더춘천블로그",
+    "nickname": "더춘천",
+    "topic": "국내여행",
+    "subscribers": 345,
+    "today_visitors": 333,
+    "visitors_avg": 863.2,
+    "total_posts": 498,
+    "posts_30d": 30,
+    "shared": [
+     {
+      "keyword": "춘천상상마당",
+      "rank": 1
      },
      {
-      "keyword": "일조권사선제한완화",
+      "keyword": "상상마당춘천",
+      "rank": 1
+     },
+     {
+      "keyword": "상상마당춘천아트센터",
+      "rank": 1
+     },
+     {
+      "keyword": "국립춘천박물관",
+      "rank": 5
+     },
+     {
+      "keyword": "춘천박물관",
       "rank": 9
-     },
+     }
+    ],
+    "influencer": false,
+    "score": 77.1,
+    "rank": 5
+   },
+   {
+    "blog_id": "youngjinlee0407",
+    "name": "진타운JINTOWN",
+    "nickname": "진타운JINTOWN",
+    "topic": "맛집",
+    "subscribers": 1348,
+    "today_visitors": 63,
+    "visitors_avg": 205.8,
+    "total_posts": 1000,
+    "posts_30d": 30,
+    "shared": [
      {
-      "keyword": "일조권사선제한",
-      "rank": 12
-     },
-     {
-      "keyword": "건축물해체",
-      "rank": 16
-     },
-     {
-      "keyword": "구조안전확인",
-      "rank": 18
-     },
-     {
-      "keyword": "공장외벽마감재기준",
+      "keyword": "구하우스미술관",
       "rank": 27
      },
      {
-      "keyword": "해체계획서",
+      "keyword": "양평구하우스",
+      "rank": 27
+     },
+     {
+      "keyword": "이함캠퍼스건축가",
+      "rank": 27
+     },
+     {
+      "keyword": "구하우스",
       "rank": 30
      }
     ],
     "influencer": false,
-    "score": 58.4,
-    "rank": 9
+    "score": 73.2,
+    "rank": 6
    },
    {
-    "blog_id": "buildhada",
-    "name": "올인원 건축 플랫폼, 빌드하다",
-    "nickname": "빌드하다",
-    "topic": "비즈니스·경제",
-    "subscribers": 42,
-    "today_visitors": 77,
-    "visitors_avg": null,
-    "total_posts": 166,
-    "posts_30d": 26,
+    "blog_id": "springii0208",
+    "name": "아뷰 Artvue",
+    "nickname": "springii",
+    "topic": "공연·전시",
+    "subscribers": 326,
+    "today_visitors": 27,
+    "visitors_avg": 115.8,
+    "total_posts": 282,
+    "posts_30d": 30,
     "shared": [
      {
-      "keyword": "일조권사선제한완화",
+      "keyword": "이함캠퍼스건축가",
+      "rank": 1
+     },
+     {
+      "keyword": "구하우스",
+      "rank": 2
+     },
+     {
+      "keyword": "양평구하우스",
       "rank": 3
      },
      {
-      "keyword": "일조권사선제한",
+      "keyword": "이함캠퍼스",
       "rank": 4
      },
      {
-      "keyword": "일조사선완화",
-      "rank": 19
+      "keyword": "양평이함캠퍼스",
+      "rank": 6
+     },
+     {
+      "keyword": "구하우스미술관",
+      "rank": 8
      }
     ],
     "influencer": false,
-    "score": 55.5,
-    "rank": 10
+    "score": 65.4,
+    "rank": 7
+   },
+   {
+    "blog_id": "rc-one",
+    "name": "CONRIVA 콘리바｜건설의 흐름을 바꾸다",
+    "nickname": "CONRIVA",
+    "topic": "비즈니스·경제",
+    "subscribers": 254,
+    "today_visitors": 110,
+    "visitors_avg": null,
+    "total_posts": 440,
+    "posts_30d": 30,
+    "shared": [
+     {
+      "keyword": "건축설계비용평당가격",
+      "rank": 8
+     },
+     {
+      "keyword": "건물신축단가표",
+      "rank": 8
+     },
+     {
+      "keyword": "일조권사선제한",
+      "rank": 22
+     },
+     {
+      "keyword": "현황도로",
+      "rank": 30
+     }
+    ],
+    "influencer": false,
+    "score": 65.2,
+    "rank": 8
    },
    {
     "blog_id": "hb660",
     "name": "㈜한백건축사사무소",
     "nickname": "주 한백건축사사무소",
     "topic": "비즈니스·경제",
-    "subscribers": 13115,
-    "today_visitors": 24,
-    "visitors_avg": 54.5,
-    "total_posts": 305,
-    "posts_30d": 9,
+    "subscribers": 13139,
+    "today_visitors": 80,
+    "visitors_avg": 124.5,
+    "total_posts": 316,
+    "posts_30d": 15,
     "shared": [],
-    "score": 54.9,
+    "score": 63.4,
     "me": true,
-    "rank": 11
+    "rank": 9
    },
    {
-    "blog_id": "matthew2615",
-    "name": "매튜건축사사무소",
-    "nickname": "매튜건축사사무소",
-    "topic": "인테리어·DIY",
-    "subscribers": 118,
-    "today_visitors": 19,
+    "blog_id": "howl3148",
+    "name": "이플루언서",
+    "nickname": "이플루언서",
+    "topic": "상품리뷰",
+    "subscribers": 937,
+    "today_visitors": 140,
     "visitors_avg": null,
-    "total_posts": 110,
-    "posts_30d": 30,
+    "total_posts": 1072,
+    "posts_30d": 19,
     "shared": [
      {
-      "keyword": "일조사선완화",
-      "rank": 6
+      "keyword": "이함캠퍼스",
+      "rank": 1
      },
      {
-      "keyword": "구조안전확인",
-      "rank": 6
+      "keyword": "양평이함캠퍼스",
+      "rank": 2
      },
      {
-      "keyword": "공장외벽마감재기준",
-      "rank": 9
-     },
-     {
-      "keyword": "일조권사선제한완화",
-      "rank": 17
-     },
-     {
-      "keyword": "일조권사선제한",
-      "rank": 22
+      "keyword": "이함캠퍼스건축가",
+      "rank": 2
      }
     ],
     "influencer": false,
-    "score": 52.5,
+    "score": 63.1,
+    "rank": 10
+   },
+   {
+    "blog_id": "zitto_lab",
+    "name": "잡박사의 보물상자",
+    "nickname": "잡박사",
+    "topic": "IT·컴퓨터",
+    "subscribers": 548,
+    "today_visitors": 10,
+    "visitors_avg": 28.5,
+    "total_posts": 79,
+    "posts_30d": 29,
+    "shared": [
+     {
+      "keyword": "건축설계비용평당가격",
+      "rank": 2
+     },
+     {
+      "keyword": "공장건축비",
+      "rank": 3
+     },
+     {
+      "keyword": "공장건축비평당",
+      "rank": 5
+     }
+    ],
+    "influencer": false,
+    "score": 56.8,
+    "rank": 11
+   },
+   {
+    "blog_id": "unwind_kr",
+    "name": "UNWiND 언와인드 공식블로그",
+    "nickname": "언와인드",
+    "topic": "인테리어·DIY",
+    "subscribers": 611,
+    "today_visitors": 58,
+    "visitors_avg": null,
+    "total_posts": 1628,
+    "posts_30d": 17,
+    "shared": [
+     {
+      "keyword": "양평이함캠퍼스",
+      "rank": 3
+     },
+     {
+      "keyword": "이함캠퍼스건축가",
+      "rank": 3
+     },
+     {
+      "keyword": "이함캠퍼스",
+      "rank": 5
+     }
+    ],
+    "influencer": false,
+    "score": 56.6,
     "rank": 12
+   },
+   {
+    "blog_id": "giantbiz",
+    "name": "나를 찾아 떠나는 도전!!!",
+    "nickname": "박달재",
+    "topic": "국내여행",
+    "subscribers": 290,
+    "today_visitors": 37,
+    "visitors_avg": 120.5,
+    "total_posts": 473,
+    "posts_30d": 14,
+    "shared": [
+     {
+      "keyword": "양평구하우스",
+      "rank": 2
+     },
+     {
+      "keyword": "구하우스미술관",
+      "rank": 3
+     },
+     {
+      "keyword": "구하우스",
+      "rank": 4
+     }
+    ],
+    "influencer": false,
+    "score": 55.4,
+    "rank": 13
+   },
+   {
+    "blog_id": "gtta04",
+    "name": "건축&유지보수",
+    "nickname": "세림빌더스",
+    "topic": "비즈니스·경제",
+    "subscribers": 1105,
+    "today_visitors": 28,
+    "visitors_avg": null,
+    "total_posts": 986,
+    "posts_30d": 18,
+    "shared": [
+     {
+      "keyword": "공장건축비평당",
+      "rank": 4
+     },
+     {
+      "keyword": "건물신축단가표",
+      "rank": 5
+     },
+     {
+      "keyword": "공장건축비",
+      "rank": 5
+     },
+     {
+      "keyword": "건축설계비용평당가격",
+      "rank": 19
+     }
+    ],
+    "influencer": false,
+    "score": 54.1,
+    "rank": 14
+   },
+   {
+    "blog_id": "budsprout",
+    "name": "budsprout님의 블로그",
+    "nickname": "budsprout",
+    "topic": "문학·책",
+    "subscribers": 43,
+    "today_visitors": 18,
+    "visitors_avg": null,
+    "total_posts": 1805,
+    "posts_30d": 30,
+    "shared": [
+     {
+      "keyword": "이함캠퍼스건축가",
+      "rank": 12
+     },
+     {
+      "keyword": "이함캠퍼스",
+      "rank": 16
+     },
+     {
+      "keyword": "구하우스",
+      "rank": 17
+     },
+     {
+      "keyword": "양평이함캠퍼스",
+      "rank": 28
+     }
+    ],
+    "influencer": false,
+    "score": 53.5,
+    "rank": 15
    },
    {
     "blog_id": "grisimgroup",
@@ -3915,258 +4495,194 @@
     "nickname": "건축설계 사무소",
     "topic": "비즈니스·경제",
     "subscribers": 2116,
-    "today_visitors": 15,
-    "visitors_avg": 57.5,
-    "total_posts": 1244,
+    "today_visitors": 40,
+    "visitors_avg": 53.5,
+    "total_posts": 1247,
     "posts_30d": 4,
     "shared": [
      {
-      "keyword": "공장설계",
+      "keyword": "공장건축비평당",
       "rank": 1
      },
      {
-      "keyword": "공장건축",
-      "rank": 3
+      "keyword": "공장건축비",
+      "rank": 1
      },
      {
-      "keyword": "공장인허가",
-      "rank": 20
-     }
-    ],
-    "influencer": false,
-    "score": 50.2,
-    "rank": 13
-   },
-   {
-    "blog_id": "citent",
-    "name": "책임시공기업 대명사 - 씨아이텐트",
-    "nickname": "씨아이텐트",
-    "topic": "인테리어·DIY",
-    "subscribers": 5116,
-    "today_visitors": 15,
-    "visitors_avg": null,
-    "total_posts": 334,
-    "posts_30d": 14,
-    "shared": [
-     {
-      "keyword": "가설건축물구조안전",
+      "keyword": "건축설계비용",
       "rank": 2
      },
      {
-      "keyword": "공장해체허가",
-      "rank": 9
-     },
-     {
-      "keyword": "창고구조안전확인",
-      "rank": 10
-     },
-     {
-      "keyword": "공장채광",
-      "rank": 27
+      "keyword": "건축설계비용평당가격",
+      "rank": 6
      }
     ],
     "influencer": false,
-    "score": 50.1,
-    "rank": 14
-   },
-   {
-    "blog_id": "factoryplus_",
-    "name": "공장건축PLUS",
-    "nickname": "페이지종합건설",
-    "topic": "비즈니스·경제",
-    "subscribers": 49,
-    "today_visitors": 21,
-    "visitors_avg": null,
-    "total_posts": 66,
-    "posts_30d": 17,
-    "shared": [
-     {
-      "keyword": "공장건축",
-      "rank": 4
-     },
-     {
-      "keyword": "공장외벽마감재기준",
-      "rank": 8
-     },
-     {
-      "keyword": "공장설계",
-      "rank": 13
-     }
-    ],
-    "influencer": false,
-    "score": 41.8,
-    "rank": 15
-   },
-   {
-    "blog_id": "areumworks",
-    "name": "건축사사무소 아름",
-    "nickname": "건축사사무소 아름",
-    "topic": "교육·학문",
-    "subscribers": 34,
-    "today_visitors": 10,
-    "visitors_avg": null,
-    "total_posts": 114,
-    "posts_30d": 22,
-    "shared": [
-     {
-      "keyword": "창고구조안전확인",
-      "rank": 1
-     },
-     {
-      "keyword": "구조안전확인",
-      "rank": 9
-     },
-     {
-      "keyword": "가설건축물구조안전",
-      "rank": 20
-     },
-     {
-      "keyword": "일조사선완화",
-      "rank": 25
-     }
-    ],
-    "influencer": false,
-    "score": 41.3,
+    "score": 49.8,
     "rank": 16
    },
    {
-    "blog_id": "factory_and",
-    "name": "공장앤&",
-    "nickname": "공장앤",
+    "blog_id": "hb_demolish",
+    "name": "21년 차 건축전문가, (주)단테종합건설",
+    "nickname": "건축마스터",
     "topic": "비즈니스·경제",
-    "subscribers": 8,
-    "today_visitors": 10,
+    "subscribers": 468,
+    "today_visitors": 21,
     "visitors_avg": null,
-    "total_posts": 23,
-    "posts_30d": 21,
+    "total_posts": 421,
+    "posts_30d": 16,
     "shared": [
      {
-      "keyword": "공장인허가",
-      "rank": 3
+      "keyword": "건축설계비",
+      "rank": 4
      },
      {
-      "keyword": "공장설계",
-      "rank": 12
-     },
-     {
-      "keyword": "공장해체허가",
-      "rank": 16
-     }
-    ],
-    "influencer": false,
-    "score": 35.7,
-    "rank": 17
-   },
-   {
-    "blog_id": "pe_eng",
-    "name": "구조 안전 설계 검토 연구소",
-    "nickname": "기술사 설계검토날인",
-    "topic": "",
-    "subscribers": 7,
-    "today_visitors": 10,
-    "visitors_avg": null,
-    "total_posts": 42,
-    "posts_30d": 11,
-    "shared": [
-     {
-      "keyword": "구조안전확인",
-      "rank": 1
-     },
-     {
-      "keyword": "창고구조안전확인",
+      "keyword": "건축설계비용",
       "rank": 6
      },
      {
-      "keyword": "가설건축물구조안전",
-      "rank": 24
-     }
-    ],
-    "influencer": false,
-    "score": 29.5,
-    "rank": 18
-   },
-   {
-    "blog_id": "with_byulla",
-    "name": "청운부동산 유실장",
-    "nickname": "공인중개사 유실장",
-    "topic": "비즈니스·경제",
-    "subscribers": 23,
-    "today_visitors": 7,
-    "visitors_avg": null,
-    "total_posts": 29,
-    "posts_30d": 8,
-    "shared": [
-     {
-      "keyword": "일조권사선제한",
-      "rank": 3
+      "keyword": "공장건축비평당",
+      "rank": 9
      },
      {
-      "keyword": "일조권사선제한완화",
-      "rank": 6
+      "keyword": "공장건축비",
+      "rank": 11
      },
      {
-      "keyword": "일조사선완화",
-      "rank": 7
-     }
-    ],
-    "influencer": false,
-    "score": 27.7,
-    "rank": 19
-   },
-   {
-    "blog_id": "whdms--hong",
-    "name": "홍인영공인중개사010 8704 8696",
-    "nickname": "똑소리나는 홍소장",
-    "topic": "비즈니스·경제",
-    "subscribers": 72,
-    "today_visitors": 4,
-    "visitors_avg": null,
-    "total_posts": 89,
-    "posts_30d": 5,
-    "shared": [
-     {
-      "keyword": "일조권사선제한",
-      "rank": 5
+      "keyword": "건축설계비용평당가격",
+      "rank": 13
      },
      {
-      "keyword": "일조권사선제한완화",
-      "rank": 5
-     },
-     {
-      "keyword": "일조사선완화",
+      "keyword": "건물신축단가표",
       "rank": 15
      }
     ],
     "influencer": false,
-    "score": 27.0,
-    "rank": 20
+    "score": 48.3,
+    "rank": 17
    },
    {
-    "blog_id": "todam_archi",
-    "name": "건축사사무소토담",
-    "nickname": "",
+    "blog_id": "go_arkinos369",
+    "name": "go_arkinos369님의 블로그",
+    "nickname": "건축신재생부동산쟁이",
     "topic": "비즈니스·경제",
-    "subscribers": 5,
-    "today_visitors": 0,
+    "subscribers": 774,
+    "today_visitors": 18,
     "visitors_avg": null,
-    "total_posts": 7,
-    "posts_30d": 7,
+    "total_posts": 194,
+    "posts_30d": 9,
     "shared": [
      {
-      "keyword": "건축소식",
-      "rank": 1
+      "keyword": "건축설계비",
+      "rank": 6
      },
      {
-      "keyword": "공장설계",
-      "rank": 4
+      "keyword": "건축설계비용",
+      "rank": 12
      },
      {
-      "keyword": "공장건축",
+      "keyword": "현황도로",
+      "rank": 15
+     },
+     {
+      "keyword": "건축설계비용평당가격",
       "rank": 17
      }
     ],
     "influencer": false,
-    "score": 11.1,
+    "score": 43.0,
+    "rank": 18
+   },
+   {
+    "blog_id": "knu_konnectors",
+    "name": "강원대학교 커넥터즈",
+    "nickname": "강원대학교 커넥터즈",
+    "topic": "교육·학문",
+    "subscribers": 38,
+    "today_visitors": 16,
+    "visitors_avg": null,
+    "total_posts": 217,
+    "posts_30d": 16,
+    "shared": [
+     {
+      "keyword": "상상마당춘천아트센터",
+      "rank": 5
+     },
+     {
+      "keyword": "춘천상상마당",
+      "rank": 9
+     },
+     {
+      "keyword": "춘천박물관",
+      "rank": 17
+     },
+     {
+      "keyword": "상상마당춘천",
+      "rank": 21
+     }
+    ],
+    "influencer": false,
+    "score": 40.7,
+    "rank": 19
+   },
+   {
+    "blog_id": "shin12136",
+    "name": "와니유니의 다음 페이지",
+    "nickname": "와니유니",
+    "topic": "",
+    "subscribers": 45,
+    "today_visitors": 51,
+    "visitors_avg": null,
+    "total_posts": 93,
+    "posts_30d": 8,
+    "shared": [
+     {
+      "keyword": "구하우스미술관",
+      "rank": 1
+     },
+     {
+      "keyword": "구하우스",
+      "rank": 1
+     },
+     {
+      "keyword": "양평구하우스",
+      "rank": 1
+     }
+    ],
+    "influencer": false,
+    "score": 40.7,
+    "rank": 20
+   },
+   {
+    "blog_id": "architectin2",
+    "name": "건축사가 알려주는 돈 되는 부동산",
+    "nickname": "",
+    "topic": "",
+    "subscribers": 8,
+    "today_visitors": 14,
+    "visitors_avg": null,
+    "total_posts": 28,
+    "posts_30d": 24,
+    "shared": [
+     {
+      "keyword": "공장건축비",
+      "rank": 2
+     },
+     {
+      "keyword": "공장건축비평당",
+      "rank": 10
+     },
+     {
+      "keyword": "건축설계비용",
+      "rank": 11
+     },
+     {
+      "keyword": "건축설계비용평당가격",
+      "rank": 23
+     }
+    ],
+    "influencer": false,
+    "score": 39.7,
     "rank": 21
    }
   ]

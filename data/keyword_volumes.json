@@ -946,10 +946,10 @@
  },
  "일조권사선제한": {
   "pc": 290,
-  "mobile": 260,
-  "total": 550,
-  "competition": "중간",
-  "date": "2026-11-25"
+  "mobile": 240,
+  "total": 530,
+  "competition": "높음",
+  "date": "2026-12-09"
  },
  "일조권사선제한완화": {
   "pc": 5,
@@ -970,7 +970,7 @@
   "mobile": 5,
   "total": 10,
   "competition": "높음",
-  "date": "2026-11-25"
+  "date": "2026-12-09"
  },
  "외관파사드": {
   "pc": 5,
@@ -1286,5 +1286,236 @@
   "total": 390,
   "competition": "낮음",
   "date": "2026-12-02"
+ },
+ "토지이용계획열람": {
+  "pc": 5,
+  "mobile": 5,
+  "total": 10,
+  "competition": "낮음",
+  "date": "2026-12-09"
+ },
+ "토지이음": {
+  "pc": 206700,
+  "mobile": 88200,
+  "total": 294900,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "용도지역확인": {
+  "pc": 130,
+  "mobile": 60,
+  "total": 190,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "건축법상도로": {
+  "pc": 80,
+  "mobile": 40,
+  "total": 120,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "현황도로": {
+  "pc": 5,
+  "mobile": 5,
+  "total": 10,
+  "competition": "낮음",
+  "date": "2026-12-09"
+ },
+ "접도요건": {
+  "pc": 40,
+  "mobile": 180,
+  "total": 220,
+  "competition": "낮음",
+  "date": "2026-12-09"
+ },
+ "국립춘천박물관": {
+  "pc": 1120,
+  "mobile": 4490,
+  "total": 5610,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "춘천박물관": {
+  "pc": 510,
+  "mobile": 1770,
+  "total": 2280,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "국립춘천박물관오백나한": {
+  "pc": 5,
+  "mobile": 5,
+  "total": 10,
+  "competition": "낮음",
+  "date": "2026-12-09"
+ },
+ "춘천상상마당": {
+  "pc": 300,
+  "mobile": 1040,
+  "total": 1340,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "상상마당춘천": {
+  "pc": 130,
+  "mobile": 450,
+  "total": 580,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "상상마당춘천아트센터": {
+  "pc": 5,
+  "mobile": 20,
+  "total": 25,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "구하우스미술관": {
+  "pc": 320,
+  "mobile": 2130,
+  "total": 2450,
+  "competition": "낮음",
+  "date": "2026-12-09"
+ },
+ "구하우스": {
+  "pc": 280,
+  "mobile": 700,
+  "total": 980,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "양평구하우스": {
+  "pc": 60,
+  "mobile": 250,
+  "total": 310,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "이함캠퍼스": {
+  "pc": 820,
+  "mobile": 2850,
+  "total": 3670,
+  "competition": "낮음",
+  "date": "2026-12-09"
+ },
+ "양평이함캠퍼스": {
+  "pc": 250,
+  "mobile": 1730,
+  "total": 1980,
+  "competition": "낮음",
+  "date": "2026-12-09"
+ },
+ "이함캠퍼스건축가": {
+  "pc": 5,
+  "mobile": 20,
+  "total": 25,
+  "competition": "낮음",
+  "date": "2026-12-09"
+ },
+ "건축설계비용": {
+  "pc": 20,
+  "mobile": 60,
+  "total": 80,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "건축설계비": {
+  "pc": 10,
+  "mobile": 30,
+  "total": 40,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "건축설계비용평당가격": {
+  "pc": 10,
+  "mobile": 30,
+  "total": 40,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "건물신축단가표": {
+  "pc": 290,
+  "mobile": 60,
+  "total": 350,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "공장건축비평당": {
+  "pc": 10,
+  "mobile": 10,
+  "total": 20,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "공장건축비": {
+  "pc": 20,
+  "mobile": 20,
+  "total": 40,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "유리온실": {
+  "pc": 310,
+  "mobile": 1190,
+  "total": 1500,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "유리온실스마트팜": {
+  "pc": 10,
+  "mobile": 10,
+  "total": 20,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "스마트팜설계": {
+  "pc": 10,
+  "mobile": 10,
+  "total": 20,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "다세대다가구규제완화": {
+  "pc": 40,
+  "mobile": 80,
+  "total": 120,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "다세대다가구차이": {
+  "pc": 950,
+  "mobile": 1970,
+  "total": 2920,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "다가구주택4층": {
+  "pc": 120,
+  "mobile": 160,
+  "total": 280,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "직원휴게공간": {
+  "pc": 10,
+  "mobile": 10,
+  "total": 20,
+  "competition": "중간",
+  "date": "2026-12-09"
+ },
+ "건축물해체계획서": {
+  "pc": 200,
+  "mobile": 60,
+  "total": 260,
+  "competition": "높음",
+  "date": "2026-12-09"
+ },
+ "조경면적기준": {
+  "pc": 70,
+  "mobile": 20,
+  "total": 90,
+  "competition": "중간",
+  "date": "2026-12-09"
  }
 }
