@@ -1,7 +1,7 @@
 {
  "configured": true,
  "blog_id": "hbokey",
- "updated_at": "2026-12-09T14:21:24.424923+09:00",
+ "updated_at": "2026-12-09T14:27:18.584125+09:00",
  "search_mode": "web",
  "keyword_tool": true,
  "search_calls": 90,
@@ -17,8 +17,8 @@
   "name": "쭈아월드｜우당탕탕 여행일기",
   "nickname": "쭈아",
   "subscribers": 1013,
-  "total_visitors": 67133,
-  "today_visitors": 142,
+  "total_visitors": 67139,
+  "today_visitors": 148,
   "topic": "세계여행",
   "power_blog": false,
   "naver_mate": false,
@@ -26,7 +26,7 @@
   "official": false
  },
  "total_posts": 154,
- "last_post": "2026-12-09T08:21:26.638476+09:00",
+ "last_post": "2026-12-09T08:27:22.435993+09:00",
  "posts_12w": 53,
  "visitors": [
   {
@@ -47,7 +47,7 @@
   },
   {
    "date": "2026-12-09",
-   "count": 142
+   "count": 148
   }
  ],
  "index": {
@@ -347,7 +347,7 @@
   {
    "level": "warn",
    "title": "방문자 추세",
-   "detail": "최근 5일 평균 267명, 그 전 5일 대비 -38%."
+   "detail": "최근 5일 평균 268명, 그 전 5일 대비 -38%."
   }
  ],
  "posts": [
@@ -355,9 +355,9 @@
    "logNo": "224509114753",
    "title": "대만 지우펀 노을 시간｜찻집 창가부터 전망대까지 저녁 동선",
    "url": "https://blog.naver.com/hbokey/224509114753",
-   "date": "2026-12-09T08:21:26.638476+09:00",
+   "date": "2026-12-09T08:27:22.435993+09:00",
    "comments": 8,
-   "likes": 18,
+   "likes": 19,
    "category": "해외여행·신혼여행",
    "tags": [
     "지우펀노을",
@@ -529,7 +529,7 @@
     {
      "keyword": "대만여행",
      "rank": null,
-     "of": 31,
+     "of": 30,
      "volume": {
       "pc": 17700,
       "mobile": 69500,
@@ -2167,7 +2167,7 @@
    "url": "https://blog.naver.com/hbokey/224509114753",
    "date": "2026-12-09T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 18,
+   "likes": 19,
    "comments": 8,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMTg0/MDAxNzk2NzM2MjA1NDMz.zbaantjIcuY_Q6ohvIaZMo5DmtlTp0ODjQSCwVqz4uYg.iPB8Myp_PWIFYyyB9ybh8ZU3lXL7Jo8k8brLruu3QZUg.PNG/thumb_jiufen2.png"
@@ -3859,21 +3859,21 @@
  "watch_keywords": [],
  "competitors": {
   "count": 21,
-  "my_rank": 7,
-  "top_percent": 33,
-  "same_topic": 13,
+  "my_rank": 8,
+  "top_percent": 38,
+  "same_topic": 12,
   "my_place": {
-   "visitors_avg": 5,
-   "subscribers": 8,
-   "posts_30d": 13,
-   "total_posts": 18
+   "visitors_avg": 7,
+   "subscribers": 9,
+   "posts_30d": 12,
+   "total_posts": 16
   },
   "averages": {
-   "visitors_avg": 370.0,
-   "subscribers": 1133.5,
-   "posts_30d": 24.6,
-   "total_posts": 580.8,
-   "score": 66.8
+   "visitors_avg": 446.1,
+   "subscribers": 1319.7,
+   "posts_30d": 22.4,
+   "total_posts": 603.8,
+   "score": 64.9
   },
   "blogs": [
    {
@@ -3882,7 +3882,7 @@
     "nickname": "곽자",
     "topic": "세계여행",
     "subscribers": 3872,
-    "today_visitors": 2415,
+    "today_visitors": 2425,
     "visitors_avg": 4209.0,
     "total_posts": 1770,
     "posts_30d": 29,
@@ -3909,56 +3909,12 @@
     "rank": 1
    },
    {
-    "blog_id": "today_traveller",
-    "name": "트래블픽",
-    "nickname": "오늘여기",
-    "topic": "세계여행",
-    "subscribers": 1371,
-    "today_visitors": 1401,
-    "visitors_avg": null,
-    "total_posts": 1327,
-    "posts_30d": 30,
-    "shared": [
-     {
-      "keyword": "파리개선문전망대",
-      "rank": 1
-     },
-     {
-      "keyword": "노트르담대성당예약",
-      "rank": 4
-     },
-     {
-      "keyword": "오페라가르니에예약",
-      "rank": 5
-     },
-     {
-      "keyword": "파리오랑주리미술관",
-      "rank": 6
-     },
-     {
-      "keyword": "파리콩시에르주리",
-      "rank": 14
-     },
-     {
-      "keyword": "노트르담대성당",
-      "rank": 14
-     },
-     {
-      "keyword": "파리오르세미술관",
-      "rank": 24
-     }
-    ],
-    "influencer": false,
-    "score": 83.9,
-    "rank": 2
-   },
-   {
     "blog_id": "yuni__log_",
     "name": "여니의 여행하고 먹고 사용한 것들의 기록",
     "nickname": "여니의 로그",
     "topic": "맛집",
     "subscribers": 1932,
-    "today_visitors": 230,
+    "today_visitors": 234,
     "visitors_avg": 576.5,
     "total_posts": 348,
     "posts_30d": 30,
@@ -3994,6 +3950,42 @@
     ],
     "influencer": false,
     "score": 78.2,
+    "rank": 2
+   },
+   {
+    "blog_id": "jcropen",
+    "name": "디자이너의 여행노트",
+    "nickname": "귀니",
+    "topic": "국내여행",
+    "subscribers": 1261,
+    "today_visitors": 229,
+    "visitors_avg": 446.5,
+    "total_posts": 1579,
+    "posts_30d": 30,
+    "shared": [
+     {
+      "keyword": "아이슬란드오로라",
+      "rank": 6
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 14
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 16
+     },
+     {
+      "keyword": "12월해외여행",
+      "rank": 17
+     },
+     {
+      "keyword": "아이슬란드크로나",
+      "rank": 23
+     }
+    ],
+    "influencer": false,
+    "score": 77.8,
     "rank": 3
    },
    {
@@ -4002,7 +3994,7 @@
     "nickname": "꿈꾸는지니킴",
     "topic": "맛집",
     "subscribers": 567,
-    "today_visitors": 373,
+    "today_visitors": 380,
     "visitors_avg": 812.5,
     "total_posts": 625,
     "posts_30d": 29,
@@ -4033,6 +4025,42 @@
     "rank": 4
    },
    {
+    "blog_id": "iamzipzuin",
+    "name": "짚주인 도파민 끌어올려",
+    "nickname": "짚주인",
+    "topic": "세계여행",
+    "subscribers": 189,
+    "today_visitors": 514,
+    "visitors_avg": 1268.8,
+    "total_posts": 341,
+    "posts_30d": 30,
+    "shared": [
+     {
+      "keyword": "케리드분화구입장료",
+      "rank": 8
+     },
+     {
+      "keyword": "케리드",
+      "rank": 10
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 11
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 14
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 19
+     }
+    ],
+    "influencer": false,
+    "score": 77.4,
+    "rank": 5
+   },
+   {
     "blog_id": "pupu556",
     "name": "딸이랑 세계여행 프로젝트",
     "nickname": "실비아",
@@ -4058,11 +4086,19 @@
      {
       "keyword": "아이슬란드크로나",
       "rank": 12
+     },
+     {
+      "keyword": "케리드",
+      "rank": 19
+     },
+     {
+      "keyword": "9월오로라",
+      "rank": 23
      }
     ],
     "influencer": false,
     "score": 77.1,
-    "rank": 5
+    "rank": 6
    },
    {
     "blog_id": "jaypol_2022",
@@ -4070,7 +4106,7 @@
     "nickname": "제이폴",
     "topic": "세계여행",
     "subscribers": 4008,
-    "today_visitors": 103,
+    "today_visitors": 104,
     "visitors_avg": 266.2,
     "total_posts": 392,
     "posts_30d": 30,
@@ -4093,7 +4129,11 @@
      },
      {
       "keyword": "블루라군",
-      "rank": 25
+      "rank": 26
+     },
+     {
+      "keyword": "케리드분화구입장료",
+      "rank": 27
      },
      {
       "keyword": "유럽크리스마스마켓",
@@ -4102,7 +4142,7 @@
     ],
     "influencer": false,
     "score": 75.8,
-    "rank": 6
+    "rank": 7
    },
    {
     "blog_id": "hbokey",
@@ -4110,14 +4150,14 @@
     "nickname": "쭈아",
     "topic": "세계여행",
     "subscribers": 1013,
-    "today_visitors": 142,
+    "today_visitors": 148,
     "visitors_avg": 298.2,
     "total_posts": 154,
     "posts_30d": 28,
     "shared": [],
     "score": 70.9,
     "me": true,
-    "rank": 7
+    "rank": 8
    },
    {
     "blog_id": "sto0917",
@@ -4157,39 +4197,43 @@
     ],
     "influencer": false,
     "score": 70.4,
-    "rank": 8
+    "rank": 9
    },
    {
-    "blog_id": "wienj0608",
-    "name": "유럽을 오래 걷다",
-    "nickname": "유럽산책자",
+    "blog_id": "jma7179",
+    "name": "여행으로 크는 라니네",
+    "nickname": "나디아",
     "topic": "세계여행",
-    "subscribers": 634,
-    "today_visitors": 219,
+    "subscribers": 5132,
+    "today_visitors": 255,
     "visitors_avg": null,
-    "total_posts": 299,
-    "posts_30d": 30,
+    "total_posts": 1267,
+    "posts_30d": 16,
     "shared": [
      {
-      "keyword": "노트르담대성당예약",
-      "rank": 3
+      "keyword": "9월오로라",
+      "rank": 8
      },
      {
-      "keyword": "노트르담대성당",
-      "rank": 5
+      "keyword": "블루라군예약",
+      "rank": 12
      },
      {
-      "keyword": "파리개선문전망대",
-      "rank": 5
+      "keyword": "아이슬란드블루라군",
+      "rank": 17
      },
      {
-      "keyword": "유럽크리스마스마켓",
-      "rank": 11
+      "keyword": "블루라군",
+      "rank": 27
+     },
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 28
      }
     ],
     "influencer": false,
-    "score": 70.4,
-    "rank": 9
+    "score": 68.2,
+    "rank": 10
    },
    {
     "blog_id": "kdw743",
@@ -4197,7 +4241,7 @@
     "nickname": "하쿠",
     "topic": "세계여행",
     "subscribers": 1423,
-    "today_visitors": 79,
+    "today_visitors": 80,
     "visitors_avg": null,
     "total_posts": 400,
     "posts_30d": 30,
@@ -4211,21 +4255,21 @@
       "rank": 2
      },
      {
+      "keyword": "케리드",
+      "rank": 2
+     },
+     {
       "keyword": "아이슬란드오로라",
       "rank": 3
      },
      {
       "keyword": "아이슬란드크로나",
       "rank": 5
-     },
-     {
-      "keyword": "파리오르세미술관",
-      "rank": 12
      }
     ],
     "influencer": false,
-    "score": 67.0,
-    "rank": 10
+    "score": 67.1,
+    "rank": 11
    },
    {
     "blog_id": "i_want_it_",
@@ -4233,18 +4277,26 @@
     "nickname": "아온",
     "topic": "세계여행",
     "subscribers": 1693,
-    "today_visitors": 142,
+    "today_visitors": 145,
     "visitors_avg": 233.8,
     "total_posts": 405,
     "posts_30d": 19,
     "shared": [
      {
+      "keyword": "아이슬란드로투스",
+      "rank": 1
+     },
+     {
       "keyword": "레이캬비크맛집",
       "rank": 4
      },
      {
+      "keyword": "로투스렌트카",
+      "rank": 9
+     },
+     {
       "keyword": "아이슬란드빙하투어",
-      "rank": 20
+      "rank": 19
      },
      {
       "keyword": "아이슬란드환전",
@@ -4265,7 +4317,7 @@
     ],
     "influencer": false,
     "score": 65.9,
-    "rank": 11
+    "rank": 12
    },
    {
     "blog_id": "roadeat-",
@@ -4273,7 +4325,7 @@
     "nickname": "로드잇",
     "topic": "세계여행",
     "subscribers": 820,
-    "today_visitors": 123,
+    "today_visitors": 124,
     "visitors_avg": 332.0,
     "total_posts": 381,
     "posts_30d": 17,
@@ -4281,14 +4333,6 @@
      {
       "keyword": "블루라군예약",
       "rank": 8
-     },
-     {
-      "keyword": "파리콩시에르주리",
-      "rank": 10
-     },
-     {
-      "keyword": "오페라가르니에예약",
-      "rank": 12
      },
      {
       "keyword": "지우펀",
@@ -4309,42 +4353,6 @@
     ],
     "influencer": false,
     "score": 64.8,
-    "rank": 12
-   },
-   {
-    "blog_id": "silverlove_n",
-    "name": "홀리의 여행 서랍",
-    "nickname": "홀리",
-    "topic": "세계여행",
-    "subscribers": 652,
-    "today_visitors": 74,
-    "visitors_avg": 194.0,
-    "total_posts": 798,
-    "posts_30d": 20,
-    "shared": [
-     {
-      "keyword": "파리콩시에르주리",
-      "rank": 6
-     },
-     {
-      "keyword": "사크레쾨르대성당",
-      "rank": 8
-     },
-     {
-      "keyword": "파리개선문전망대",
-      "rank": 9
-     },
-     {
-      "keyword": "파리오르세미술관",
-      "rank": 20
-     },
-     {
-      "keyword": "오페라가르니에예약",
-      "rank": 21
-     }
-    ],
-    "influencer": false,
-    "score": 64.3,
     "rank": 13
    },
    {
@@ -4353,7 +4361,7 @@
     "nickname": "김씨",
     "topic": "세계여행",
     "subscribers": 77,
-    "today_visitors": 209,
+    "today_visitors": 212,
     "visitors_avg": null,
     "total_posts": 71,
     "posts_30d": 30,
@@ -4371,6 +4379,14 @@
       "rank": 1
      },
      {
+      "keyword": "9월오로라",
+      "rank": 1
+     },
+     {
+      "keyword": "아이슬란드오로라시기",
+      "rank": 1
+     },
+     {
       "keyword": "12월대만여행",
       "rank": 2
      },
@@ -4384,7 +4400,7 @@
      }
     ],
     "influencer": false,
-    "score": 63.8,
+    "score": 63.9,
     "rank": 14
    },
    {
@@ -4393,7 +4409,7 @@
     "nickname": "포트래블러",
     "topic": "세계여행",
     "subscribers": 31,
-    "today_visitors": 120,
+    "today_visitors": 121,
     "visitors_avg": 272.5,
     "total_posts": 30,
     "posts_30d": 29,
@@ -4401,6 +4417,14 @@
      {
       "keyword": "레이캬비크맛집",
       "rank": 1
+     },
+     {
+      "keyword": "케리드",
+      "rank": 4
+     },
+     {
+      "keyword": "케리드분화구입장료",
+      "rank": 5
      },
      {
       "keyword": "아이슬란드빙하투어",
@@ -4428,52 +4452,12 @@
     "rank": 15
    },
    {
-    "blog_id": "ollehahi",
-    "name": "오늘 하루:)",
-    "nickname": "Ohhazl",
-    "topic": "세계여행",
-    "subscribers": 235,
-    "today_visitors": 115,
-    "visitors_avg": null,
-    "total_posts": 233,
-    "posts_30d": 25,
-    "shared": [
-     {
-      "keyword": "노트르담대성당",
-      "rank": 1
-     },
-     {
-      "keyword": "노트르담대성당예약",
-      "rank": 2
-     },
-     {
-      "keyword": "파리콩시에르주리",
-      "rank": 8
-     },
-     {
-      "keyword": "사크레쾨르대성당",
-      "rank": 12
-     },
-     {
-      "keyword": "파리오르세미술관",
-      "rank": 19
-     },
-     {
-      "keyword": "파리오랑주리미술관",
-      "rank": 28
-     }
-    ],
-    "influencer": false,
-    "score": 61.1,
-    "rank": 16
-   },
-   {
     "blog_id": "tasadar7777",
     "name": "＃크크비의 여행블로그♥",
     "nickname": "크크비",
     "topic": "국내여행",
     "subscribers": 796,
-    "today_visitors": 106,
+    "today_visitors": 108,
     "visitors_avg": null,
     "total_posts": 872,
     "posts_30d": 19,
@@ -4504,44 +4488,8 @@
      }
     ],
     "influencer": false,
-    "score": 60.9,
-    "rank": 17
-   },
-   {
-    "blog_id": "wbj_book",
-    "name": "똑똑한 자산, 단단한 일상",
-    "nickname": "지니비니",
-    "topic": "비즈니스·경제",
-    "subscribers": 119,
-    "today_visitors": 48,
-    "visitors_avg": null,
-    "total_posts": 199,
-    "posts_30d": 30,
-    "shared": [
-     {
-      "keyword": "몽마르트언덕",
-      "rank": 1
-     },
-     {
-      "keyword": "사크레쾨르대성당",
-      "rank": 3
-     },
-     {
-      "keyword": "파리개선문전망대",
-      "rank": 11
-     },
-     {
-      "keyword": "노트르담대성당예약",
-      "rank": 12
-     },
-     {
-      "keyword": "노트르담대성당",
-      "rank": 13
-     }
-    ],
-    "influencer": false,
-    "score": 58.1,
-    "rank": 18
+    "score": 61.0,
+    "rank": 16
    },
    {
     "blog_id": "jolliya",
@@ -4573,7 +4521,7 @@
     ],
     "influencer": false,
     "score": 49.6,
-    "rank": 19
+    "rank": 17
    },
    {
     "blog_id": "dazzle10_",
@@ -4600,7 +4548,7 @@
      },
      {
       "keyword": "블루라군예약",
-      "rank": 16
+      "rank": 15
      },
      {
       "keyword": "아이슬란드환전",
@@ -4613,7 +4561,7 @@
     ],
     "influencer": false,
     "score": 48.8,
-    "rank": 20
+    "rank": 18
    },
    {
     "blog_id": "bbangdaeng94",
@@ -4631,11 +4579,19 @@
       "rank": 1
      },
      {
+      "keyword": "로투스렌트카",
+      "rank": 1
+     },
+     {
       "keyword": "아이슬란드블루라군",
       "rank": 2
      },
      {
       "keyword": "블루라군",
+      "rank": 3
+     },
+     {
+      "keyword": "아이슬란드로투스",
       "rank": 3
      },
      {
@@ -4645,6 +4601,82 @@
     ],
     "influencer": false,
     "score": 44.9,
+    "rank": 19
+   },
+   {
+    "blog_id": "thdtdmgus",
+    "name": "승도비 다락방",
+    "nickname": "승도비",
+    "topic": "일상·생각",
+    "subscribers": 44,
+    "today_visitors": 28,
+    "visitors_avg": null,
+    "total_posts": 64,
+    "posts_30d": 11,
+    "shared": [
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 4
+     },
+     {
+      "keyword": "케리드",
+      "rank": 5
+     },
+     {
+      "keyword": "아이슬란드로투스",
+      "rank": 6
+     },
+     {
+      "keyword": "케리드분화구입장료",
+      "rank": 7
+     },
+     {
+      "keyword": "아이슬란드크로나",
+      "rank": 19
+     }
+    ],
+    "influencer": false,
+    "score": 39.1,
+    "rank": 20
+   },
+   {
+    "blog_id": "answer130",
+    "name": "쥬의 기록일지",
+    "nickname": "김쥬",
+    "topic": "세계여행",
+    "subscribers": 107,
+    "today_visitors": 26,
+    "visitors_avg": null,
+    "total_posts": 65,
+    "posts_30d": 6,
+    "shared": [
+     {
+      "keyword": "케리드분화구입장료",
+      "rank": 6
+     },
+     {
+      "keyword": "케리드",
+      "rank": 8
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 9
+     },
+     {
+      "keyword": "레이캬비크맛집",
+      "rank": 14
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 20
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 29
+     }
+    ],
+    "influencer": false,
+    "score": 37.3,
     "rank": 21
    }
   ]
