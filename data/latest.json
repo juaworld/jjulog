@@ -1,10 +1,10 @@
 {
  "configured": true,
  "blog_id": "hbokey",
- "updated_at": "2026-12-02T18:11:27.992930+09:00",
+ "updated_at": "2026-12-09T14:21:24.424923+09:00",
  "search_mode": "web",
  "keyword_tool": true,
- "search_calls": 94,
+ "search_calls": 90,
  "search_reused": 0,
  "search_blocked": false,
  "profile": {
@@ -16,42 +16,42 @@
  "info": {
   "name": "쭈아월드｜우당탕탕 여행일기",
   "nickname": "쭈아",
-  "subscribers": 967,
-  "total_visitors": 64885,
-  "today_visitors": 259,
+  "subscribers": 1013,
+  "total_visitors": 67133,
+  "today_visitors": 142,
   "topic": "세계여행",
   "power_blog": false,
   "naver_mate": false,
   "mate_citations": null,
   "official": false
  },
- "total_posts": 151,
- "last_post": "2026-12-01T12:00:00+09:00",
- "posts_12w": 50,
+ "total_posts": 154,
+ "last_post": "2026-12-09T08:21:26.638476+09:00",
+ "posts_12w": 53,
  "visitors": [
   {
-   "date": "2026-11-28",
-   "count": 397
+   "date": "2026-12-05",
+   "count": 267
   },
   {
-   "date": "2026-11-29",
-   "count": 448
+   "date": "2026-12-06",
+   "count": 334
   },
   {
-   "date": "2026-11-30",
-   "count": 545
+   "date": "2026-12-07",
+   "count": 309
   },
   {
-   "date": "2026-12-01",
-   "count": 503
+   "date": "2026-12-08",
+   "count": 283
   },
   {
-   "date": "2026-12-02",
-   "count": 259
+   "date": "2026-12-09",
+   "count": 142
   }
  ],
  "index": {
-  "score": 52.8,
+  "score": 52.0,
   "grade": "준최3",
   "grade_index": 3,
   "grades": [
@@ -93,162 +93,162 @@
     "key": "visitors",
     "label": "방문자 규모",
     "weight": 30,
-    "value": 0.669
+    "value": 0.619
    },
    {
     "key": "keyword",
     "label": "키워드 경쟁력",
     "weight": 30,
-    "value": 0.233
+    "value": 0.272
    },
    {
     "key": "exposure",
     "label": "블로그탭 노출",
     "weight": 10,
-    "value": 0.6
+    "value": 0.533
    },
    {
     "key": "total",
     "label": "통합검색 노출",
     "weight": 10,
-    "value": 0.533
+    "value": 0.467
    },
    {
     "key": "pace",
     "label": "발행 페이스",
     "weight": 10,
-    "value": 0.595
+    "value": 0.631
    },
    {
     "key": "consistency",
     "label": "꾸준함",
     "weight": 5,
-    "value": 0.75
+    "value": 0.833
    },
    {
     "key": "engagement",
     "label": "소통·구독",
     "weight": 5,
-    "value": 0.949
+    "value": 0.953
    }
   ],
   "stats": {
-   "weekly_posts": 4.2,
-   "weeks_active": 9,
-   "exposure_rate": 0.6,
-   "total_exposure_rate": 0.533,
-   "avg_comments": 51.1,
-   "avg_content_score": 91,
-   "visitors_avg": 473.2,
-   "top10_keywords": 8,
-   "best_top10_volume": 6710
+   "weekly_posts": 4.4,
+   "weeks_active": 10,
+   "exposure_rate": 0.533,
+   "total_exposure_rate": 0.467,
+   "avg_comments": 51.5,
+   "avg_content_score": 93,
+   "visitors_avg": 298.2,
+   "top10_keywords": 10,
+   "best_top10_volume": 9970
   },
   "low_quality_risk": false,
   "plan": {
    "next_grade": "준최4",
    "next_at": 54.8,
-   "need": 2.0,
+   "need": 2.8,
    "this_at": 48.1,
    "scenarios": [
     {
      "label": "최근 12주 평균 속도 그대로",
-     "per_week": 4.2,
+     "per_week": 4.4,
      "weeks": null,
-     "after_4w": 53.3,
-     "after_12w": 54.1
+     "after_4w": 52.2,
+     "after_12w": 52.8
     },
     {
      "label": "주 3개 · 대표 키워드 월 검색 1~3천, 10위 안",
      "per_week": 3,
      "weeks": 2,
-     "after_4w": 61.1,
-     "after_12w": 63.5
+     "after_4w": 60.0,
+     "after_12w": 60.7
     },
     {
      "label": "주 5개 · 대표 키워드 월 검색 1~3천, 10위 안",
      "per_week": 5,
-     "weeks": 2,
-     "after_4w": 64.8,
-     "after_12w": 66.4
+     "weeks": 1,
+     "after_4w": 62.5,
+     "after_12w": 63.6
     },
     {
      "label": "매일 1개 · 대표 키워드 월 검색 3~5천, 5위 안",
      "per_week": 7,
      "weeks": 1,
-     "after_4w": 67.4,
-     "after_12w": 70.9
+     "after_4w": 65.1,
+     "after_12w": 68.1
     }
    ],
    "levers": [
     {
+     "label": "키워드 경쟁력",
+     "how": "새 글 5개를 월 검색 2천 키워드 10위 안에 띄우면",
+     "gain": 3.9
+    },
+    {
      "label": "통합검색 노출",
      "how": "최근 글 80%가 통검에 뜨면",
-     "gain": 2.7
+     "gain": 3.3
     },
     {
      "label": "방문자 규모",
-     "how": "하루 방문이 473명 → 946명이 되면",
-     "gain": 2.3
+     "how": "하루 방문이 298명 → 596명이 되면",
+     "gain": 2.2
     },
     {
      "label": "꾸준함",
      "how": "12주 동안 매주 1개 이상 쓰면",
-     "gain": 1.3
-    },
-    {
-     "label": "키워드 경쟁력",
-     "how": "새 글 5개를 월 검색 2천 키워드 10위 안에 띄우면",
-     "gain": 1.1
+     "gain": 0.8
     }
    ],
    "goal": {
     "grade": "최적1",
     "at": 75.1,
-    "score": 52.8,
-    "need": 22.3,
-    "progress": 70,
-    "visitors_now": 473,
+    "score": 52.0,
+    "need": 23.1,
+    "progress": 69,
+    "visitors_now": 298,
     "factors": [
      {
       "key": "visitors",
       "label": "방문자 규모",
-      "points": 20.1,
+      "points": 18.6,
       "max": 30.0
      },
      {
       "key": "keyword",
       "label": "키워드 경쟁력",
-      "points": 7.0,
+      "points": 8.2,
       "max": 30.0
      },
      {
       "key": "exposure",
       "label": "블로그탭 노출",
-      "points": 6.0,
+      "points": 5.3,
       "max": 10.0
      },
      {
       "key": "total",
       "label": "통합검색 노출",
-      "points": 5.3,
+      "points": 4.7,
       "max": 10.0
      },
      {
       "key": "pace",
       "label": "발행 페이스",
-      "points": 5.9,
+      "points": 6.3,
       "max": 10.0
      },
      {
       "key": "consistency",
       "label": "꾸준함",
-      "points": 3.8,
+      "points": 4.2,
       "max": 5.0
      },
      {
       "key": "engagement",
       "label": "소통·구독",
-      "points": 4.7,
+      "points": 4.8,
       "max": 5.0
      }
     ],
@@ -256,64 +256,64 @@
      {
       "label": "주 3개",
       "weeks": null,
-      "score_12w": 52.4
+      "score_12w": 50.8
      },
      {
       "label": "주 5개",
       "weeks": null,
-      "score_12w": 55.3
+      "score_12w": 53.6
      },
      {
       "label": "매일 1개",
       "weeks": null,
-      "score_12w": 58.1
+      "score_12w": 56.5
      }
     ],
     "daily": [
      {
       "weeks": 2,
-      "score": 53.7
+      "score": 52.7
      },
      {
       "weeks": 4,
-      "score": 54.6
+      "score": 53.5
      },
      {
       "weeks": 6,
-      "score": 55.5
+      "score": 54.2
      },
      {
       "weeks": 8,
-      "score": 56.4
+      "score": 55.0
      },
      {
       "weeks": 10,
-      "score": 57.3
+      "score": 55.7
      },
      {
       "weeks": 12,
-      "score": 58.1
+      "score": 56.5
      }
     ],
-    "after_daily": 58.1,
-    "remain_after_daily": 17.0,
+    "after_daily": 56.5,
+    "remain_after_daily": 18.6,
     "finish": []
    }
   },
   "reflect": {
    "grade": "준최3",
    "since": "2026-10-26",
-   "days": 37,
+   "days": 38,
    "gap": {
     "from": "2026-08-28",
     "to": "2026-10-01",
     "days": 34
    },
    "clean_on": "2026-12-24",
-   "weeks_left": 4,
+   "weeks_left": 3,
    "daily_then": {
-    "weeks": 4,
-    "score": 54.6,
+    "weeks": 2,
+    "score": 52.7,
     "grade": "준최3"
    }
   }
@@ -322,17 +322,17 @@
   {
    "level": "warn",
    "title": "블로그탭 노출",
-   "detail": "최근 글 60%가 블로그 검색에 보여요. 누락된 글은 제목·본문 중복이나 금칙어를 점검해 보세요."
+   "detail": "최근 글 53%가 블로그 검색에 보여요. 누락된 글은 제목·본문 중복이나 금칙어를 점검해 보세요."
   },
   {
-   "level": "good",
+   "level": "warn",
    "title": "통합검색 진입",
-   "detail": "최근 글 53%가 통합검색(통검)에도 떠요."
+   "detail": "최근 글 47%가 통합검색(통검)에도 떠요."
   },
   {
    "level": "good",
    "title": "최근 7일 발행",
-   "detail": "최근 7일 동안 9개 발행. 주 3개 이상이 지수에 유리해요."
+   "detail": "최근 7일 동안 3개 발행. 주 3개 이상이 지수에 유리해요."
   },
   {
    "level": "warn",
@@ -342,22 +342,403 @@
   {
    "level": "good",
    "title": "글 최적화",
-   "detail": "최근 글 평균 91점. 글자 수·사진·키워드 반복을 맞추면 올라가요."
+   "detail": "최근 글 평균 93점. 글자 수·사진·키워드 반복을 맞추면 올라가요."
   },
   {
    "level": "warn",
    "title": "방문자 추세",
-   "detail": "최근 5일 평균 430명, 그 전 5일 대비 -24%."
+   "detail": "최근 5일 평균 267명, 그 전 5일 대비 -38%."
   }
  ],
  "posts": [
+  {
+   "logNo": "224509114753",
+   "title": "대만 지우펀 노을 시간｜찻집 창가부터 전망대까지 저녁 동선",
+   "url": "https://blog.naver.com/hbokey/224509114753",
+   "date": "2026-12-09T08:21:26.638476+09:00",
+   "comments": 8,
+   "likes": 18,
+   "category": "해외여행·신혼여행",
+   "tags": [
+    "지우펀노을",
+    "지우펀",
+    "지우펀일몰",
+    "지우펀찻집",
+    "대만여행",
+    "타이베이근교",
+    "타이베이여행",
+    "대만버스투어",
+    "예스폭진지",
+    "대만노을",
+    "대만신혼여행",
+    "대만교복",
+    "신베이여행",
+    "루이팡",
+    "홍등골목",
+    "대만야경",
+    "5월대만여행",
+    "지산제",
+    "수치루",
+    "대만4박5일"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "지우펀노을",
+     "rank": 1,
+     "of": 30,
+     "volume": {
+      "pc": 5,
+      "mobile": 5,
+      "total": 10,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "지우펀",
+     "rank": 3,
+     "of": 31,
+     "volume": {
+      "pc": 1530,
+      "mobile": 6300,
+      "total": 7830,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "지우펀일몰",
+     "rank": 1,
+     "of": 30,
+     "volume": {
+      "pc": 5,
+      "mobile": 5,
+      "total": 10,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 1565,
+    "images": 23,
+    "videos": 0,
+    "quotes": 9,
+    "headings": 0,
+    "links": 4,
+    "maps": 1,
+    "title_len": 32,
+    "kw_count": 3,
+    "links_internal": 3,
+    "links_external": 1,
+    "links_dup": 0,
+    "short_links": 1,
+    "title_words": 9,
+    "title_in_body": 0.78,
+    "top_words": [
+     [
+      "노을",
+      13
+     ],
+     [
+      "지우펀",
+      10
+     ],
+     [
+      "버스",
+      7
+     ],
+     [
+      "바다",
+      7
+     ],
+     [
+      "골목",
+      6
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "정말",
+      "제일"
+     ]
+    },
+    "score": 98,
+    "tips": [
+     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224507007351",
+   "title": "대만 스펀 천등 색깔 의미와 날리는 순서, 폭포까지 다녀온 하루",
+   "url": "https://blog.naver.com/hbokey/224507007351",
+   "date": "2026-12-07T12:00:00+09:00",
+   "comments": 46,
+   "likes": 33,
+   "category": "해외여행·신혼여행",
+   "tags": [
+    "스펀천등",
+    "스펀폭포",
+    "대만여행",
+    "타이베이근교",
+    "예스폭진지",
+    "대만버스투어",
+    "닭날개볶음밥",
+    "대만교복",
+    "타이베이여행",
+    "핑시선"
+   ],
+   "status": "노출",
+   "total_search": "노출",
+   "keywords": [
+    {
+     "keyword": "스펀천등",
+     "rank": 1,
+     "of": 34,
+     "volume": {
+      "pc": 50,
+      "mobile": 290,
+      "total": 340,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "스펀폭포",
+     "rank": 2,
+     "of": 30,
+     "volume": {
+      "pc": 220,
+      "mobile": 480,
+      "total": 700,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "대만여행",
+     "rank": null,
+     "of": 31,
+     "volume": {
+      "pc": 17700,
+      "mobile": 69500,
+      "total": 87200,
+      "competition": "높음",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 1587,
+    "images": 28,
+    "videos": 0,
+    "quotes": 9,
+    "headings": 0,
+    "links": 4,
+    "maps": 1,
+    "title_len": 35,
+    "kw_count": 2,
+    "links_internal": 3,
+    "links_external": 1,
+    "links_dup": 0,
+    "short_links": 1,
+    "title_words": 10,
+    "title_in_body": 0.6,
+    "top_words": [
+     [
+      "천등",
+      19
+     ],
+     [
+      "폭포",
+      17
+     ],
+     [
+      "소원",
+      7
+     ],
+     [
+      "가게",
+      7
+     ],
+     [
+      "옛거리",
+      6
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [
+      "무료"
+     ],
+     "금융광고": [],
+     "강조어": [
+      "가장",
+      "정말",
+      "진짜"
+     ]
+    },
+    "score": 91,
+    "tips": [
+     "대표 키워드 '스펀천등' 본문 2회 — 3~10회 권장",
+     "제목 낱말 중 본문에 나오는 건 60% — 70% 이상이면 제목과 본문이 어울려요",
+     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   }
+  },
+  {
+   "logNo": "224504538471",
+   "title": "얼리언스 티슈오프 립타투 05 무화과 티 베이지 발색과 착색 후기",
+   "url": "https://blog.naver.com/hbokey/224504538471",
+   "date": "2026-12-04T12:00:00+09:00",
+   "comments": 57,
+   "likes": 31,
+   "category": "뷰티·헤어 리뷰",
+   "tags": [
+    "얼리언스",
+    "EARLYANCE",
+    "얼리언스립타투",
+    "티슈오프립타투",
+    "얼리언스티슈오프립타투",
+    "3초티슈립",
+    "3초립타투",
+    "립타투",
+    "립타투추천",
+    "수채화발색",
+    "묻어나지않는립",
+    "워터프루프립",
+    "24시간지속",
+    "롱래스팅",
+    "립타투전문브랜드",
+    "무화과티베이지",
+    "티슈오프립",
+    "글로우립스테인",
+    "립스테인",
+    "데일리립"
+   ],
+   "status": "누락",
+   "total_search": "미노출",
+   "keywords": [
+    {
+     "keyword": "얼리언스",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 360,
+      "mobile": 1350,
+      "total": 1710,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "EARLYANCE",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 50,
+      "mobile": 300,
+      "total": 350,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    },
+    {
+     "keyword": "얼리언스립타투",
+     "rank": null,
+     "of": 30,
+     "volume": {
+      "pc": 470,
+      "mobile": 8740,
+      "total": 9210,
+      "competition": "중간",
+      "date": "2026-12-09"
+     },
+     "docs": null
+    }
+   ],
+   "content": {
+    "chars": 1015,
+    "images": 18,
+    "videos": 1,
+    "quotes": 9,
+    "headings": 0,
+    "links": 3,
+    "maps": 0,
+    "title_len": 36,
+    "kw_count": 7,
+    "links_internal": 2,
+    "links_external": 1,
+    "links_dup": 0,
+    "short_links": 0,
+    "title_words": 8,
+    "title_in_body": 1.0,
+    "top_words": [
+     [
+      "티슈",
+      8
+     ],
+     [
+      "입술",
+      7
+     ],
+     [
+      "얼리언스",
+      7
+     ],
+     [
+      "바르고",
+      7
+     ],
+     [
+      "색이",
+      6
+     ]
+    ],
+    "flags": {
+     "비속어": [],
+     "상업어": [],
+     "금융광고": [],
+     "강조어": [
+      "정말",
+      "제일"
+     ]
+    },
+    "score": 92,
+    "tips": [
+     "본문 1,015자 — 1,500자 이상 권장",
+     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
+    ]
+   },
+   "miss": [
+    {
+     "level": "info",
+     "title": "쭈로그가 확인할 수 있는 원인은 없어요",
+     "detail": "쭈로그가 못 보는 원인: 발행 뒤 잦은 수정, 다른 사이트·카페에 같은 글·사진, 네이버 일시 지연. 2~3일 지켜보고, 그래도 누락이면 그때 본문 일부를 새로 쓰세요."
+    }
+   ]
+  },
   {
    "logNo": "224499367234",
    "title": "대만 예류지질공원 여왕머리 위치와 입장료, 버스투어 1시간 동선",
    "url": "https://blog.naver.com/hbokey/224499367234",
    "date": "2026-12-01T12:00:00+09:00",
-   "comments": 60,
-   "likes": 51,
+   "comments": 101,
+   "likes": 62,
    "category": "해외여행·신혼여행",
    "tags": [
     "예류지질공원",
@@ -390,7 +771,7 @@
     {
      "keyword": "예류여왕머리",
      "rank": null,
-     "of": 31,
+     "of": 33,
      "volume": {
       "pc": 5,
       "mobile": 10,
@@ -415,26 +796,22 @@
     }
    ],
    "content": {
-    "chars": 1881,
-    "images": 28,
+    "chars": 1849,
+    "images": 27,
     "videos": 0,
     "quotes": 9,
     "headings": 0,
-    "links": 4,
+    "links": 3,
     "maps": 1,
     "title_len": 35,
-    "kw_count": 3,
+    "kw_count": 4,
     "links_internal": 3,
-    "links_external": 1,
+    "links_external": 0,
     "links_dup": 0,
-    "short_links": 1,
+    "short_links": 0,
     "title_words": 8,
-    "title_in_body": 0.88,
+    "title_in_body": 1.0,
     "top_words": [
-     [
-      "바위",
-      24
-     ],
      [
       "구역",
       13
@@ -450,41 +827,28 @@
      [
       "신랑",
       5
+     ],
+     [
+      "시간",
+      5
      ]
     ],
     "flags": {
      "비속어": [],
-     "상업어": [
-      "무료"
-     ],
+     "상업어": [],
      "금융광고": [],
      "강조어": [
-      "가장",
-      "정말",
-      "진짜"
+      "정말"
      ]
     },
-    "score": 94,
-    "tips": [
-     "'바위' 본문 24회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
-     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
-    ]
+    "score": 100,
+    "tips": []
    },
    "miss": [
     {
-     "level": "mid",
-     "title": "발행 30시간 — 아직 반영 중일 수 있어요",
-     "detail": "보통 하루 안에, 늦으면 2~3일 뒤 반영돼요. 그 전에 지우거나 다시 올리지 마세요."
-    },
-    {
-     "level": "mid",
-     "title": "단축·제휴 링크 1개",
-     "detail": "단축 주소·제휴 링크는 스팸 신호로 볼 수 있어요. 원래 주소로 바꾸거나 개수를 줄여 보세요."
-    },
-    {
-     "level": "mid",
-     "title": "같은 낱말 반복 과다",
-     "detail": "바위 — 20회 넘게 반복하면 어뷰징으로 볼 수 있어요."
+     "level": "info",
+     "title": "쭈로그가 확인할 수 있는 원인은 없어요",
+     "detail": "쭈로그가 못 보는 원인: 발행 뒤 잦은 수정, 다른 사이트·카페에 같은 글·사진, 네이버 일시 지연. 2~3일 지켜보고, 그래도 누락이면 그때 본문 일부를 새로 쓰세요."
     }
    ]
   },
@@ -493,8 +857,8 @@
    "title": "대만 진과스 광부도시락 가격과 맛, 황금박물관 휴관일 정리",
    "url": "https://blog.naver.com/hbokey/224498710145",
    "date": "2026-11-30T12:00:00+09:00",
-   "comments": 22,
-   "likes": 41,
+   "comments": 26,
+   "likes": 44,
    "category": "해외여행·신혼여행",
    "tags": [
     "진과스",
@@ -552,7 +916,7 @@
     }
    ],
    "content": {
-    "chars": 1780,
+    "chars": 1773,
     "images": 26,
     "videos": 0,
     "quotes": 9,
@@ -609,11 +973,6 @@
    "miss": [
     {
      "level": "mid",
-     "title": "발행 54시간 — 아직 반영 중일 수 있어요",
-     "detail": "보통 하루 안에, 늦으면 2~3일 뒤 반영돼요. 그 전에 지우거나 다시 올리지 마세요."
-    },
-    {
-     "level": "mid",
      "title": "같은 날 글 4개 발행",
      "detail": "짧은 시간에 몰아 올리면 일부가 늦게 반영되거나 빠질 수 있어요. 하루 1~2개 간격을 두세요."
     },
@@ -629,8 +988,8 @@
    "title": "대만 12월 옷차림 날씨, 타이베이 기온과 신베이 크리스마스랜드 일정",
    "url": "https://blog.naver.com/hbokey/224492851839",
    "date": "2026-11-30T12:00:00+09:00",
-   "comments": 33,
-   "likes": 41,
+   "comments": 35,
+   "likes": 43,
    "category": "여행 준비·꿀팁",
    "tags": [
     "대만12월날씨",
@@ -688,7 +1047,7 @@
     }
    ],
    "content": {
-    "chars": 2410,
+    "chars": 2397,
     "images": 19,
     "videos": 0,
     "quotes": 11,
@@ -731,8 +1090,7 @@
      "금융광고": [],
      "강조어": [
       "가장",
-      "정말",
-      "최고"
+      "정말"
      ]
     },
     "score": 83,
@@ -744,11 +1102,6 @@
     ]
    },
    "miss": [
-    {
-     "level": "mid",
-     "title": "발행 54시간 — 아직 반영 중일 수 있어요",
-     "detail": "보통 하루 안에, 늦으면 2~3일 뒤 반영돼요. 그 전에 지우거나 다시 올리지 마세요."
-    },
     {
      "level": "mid",
      "title": "같은 날 글 4개 발행",
@@ -768,11 +1121,11 @@
   },
   {
    "logNo": "224491287049",
-   "title": "12월 해외여행지 추천 5곳, 따뜻한 대만부터 오로라 아이슬란드까지",
+   "title": "12월 해외여행지 5곳, 따뜻한 대만부터 오로라 아이슬란드까지",
    "url": "https://blog.naver.com/hbokey/224491287049",
    "date": "2026-11-30T12:00:00+09:00",
-   "comments": 28,
-   "likes": 28,
+   "comments": 30,
+   "likes": 30,
    "category": "해외여행·신혼여행",
    "tags": [
     "12월해외여행",
@@ -830,21 +1183,21 @@
     }
    ],
    "content": {
-    "chars": 2027,
+    "chars": 2009,
     "images": 22,
     "videos": 0,
     "quotes": 8,
     "headings": 0,
     "links": 12,
     "maps": 0,
-    "title_len": 37,
+    "title_len": 34,
     "kw_count": 3,
     "links_internal": 4,
     "links_external": 8,
     "links_dup": 0,
     "short_links": 0,
-    "title_words": 6,
-    "title_in_body": 0.83,
+    "title_words": 5,
+    "title_in_body": 1.0,
     "top_words": [
      [
       "출처",
@@ -875,8 +1228,7 @@
       "가장",
       "아주",
       "제일",
-      "진짜",
-      "최고"
+      "진짜"
      ]
     },
     "score": 94,
@@ -886,11 +1238,6 @@
     ]
    },
    "miss": [
-    {
-     "level": "mid",
-     "title": "발행 54시간 — 아직 반영 중일 수 있어요",
-     "detail": "보통 하루 안에, 늦으면 2~3일 뒤 반영돼요. 그 전에 지우거나 다시 올리지 마세요."
-    },
     {
      "level": "mid",
      "title": "같은 날 글 4개 발행",
@@ -909,7 +1256,7 @@
    "url": "https://blog.naver.com/hbokey/224489877090",
    "date": "2026-11-30T12:00:00+09:00",
    "comments": 12,
-   "likes": 16,
+   "likes": 17,
    "category": "해외여행·신혼여행",
    "tags": [
     "아이슬란드환전",
@@ -967,16 +1314,16 @@
     }
    ],
    "content": {
-    "chars": 1659,
+    "chars": 1648,
     "images": 11,
     "videos": 0,
     "quotes": 9,
     "headings": 0,
-    "links": 2,
+    "links": 1,
     "maps": 0,
     "title_len": 39,
     "kw_count": 2,
-    "links_internal": 2,
+    "links_internal": 1,
     "links_external": 0,
     "links_dup": 0,
     "short_links": 0,
@@ -985,7 +1332,7 @@
     "top_words": [
      [
       "카드",
-      32
+      33
      ],
      [
       "결제",
@@ -1019,16 +1366,11 @@
     "score": 86,
     "tips": [
      "대표 키워드 '아이슬란드환전' 본문 2회 — 3~10회 권장",
-     "'카드' 본문 32회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
+     "'카드' 본문 33회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
      "동영상이나 지도 1개 이상"
     ]
    },
    "miss": [
-    {
-     "level": "mid",
-     "title": "발행 54시간 — 아직 반영 중일 수 있어요",
-     "detail": "보통 하루 안에, 늦으면 2~3일 뒤 반영돼요. 그 전에 지우거나 다시 올리지 마세요."
-    },
     {
      "level": "mid",
      "title": "같은 날 글 4개 발행",
@@ -1043,11 +1385,11 @@
   },
   {
    "logNo": "224489876244",
-   "title": "아이슬란드 신혼여행 추천 이유 5가지, 9월 오로라와 빙하 하이킹 후기",
+   "title": "아이슬란드 신혼여행 이유 5가지, 9월 오로라와 빙하 하이킹 후기",
    "url": "https://blog.naver.com/hbokey/224489876244",
    "date": "2026-11-29T12:00:00+09:00",
-   "comments": 58,
-   "likes": 43,
+   "comments": 66,
+   "likes": 47,
    "category": "해외여행·신혼여행",
    "tags": [
     "아이슬란드신혼여행",
@@ -1070,10 +1412,10 @@
      "of": 30,
      "volume": {
       "pc": 170,
-      "mobile": 420,
-      "total": 590,
+      "mobile": 460,
+      "total": 630,
       "competition": "높음",
-      "date": "2026-11-29"
+      "date": "2026-12-09"
      },
      "docs": null
     },
@@ -1095,31 +1437,31 @@
      "rank": null,
      "of": 30,
      "volume": {
-      "pc": 70,
-      "mobile": 140,
-      "total": 210,
-      "competition": "중간",
-      "date": "2026-11-27"
+      "pc": 50,
+      "mobile": 150,
+      "total": 200,
+      "competition": "높음",
+      "date": "2026-12-09"
      },
      "docs": null
     }
    ],
    "content": {
-    "chars": 1849,
+    "chars": 1840,
     "images": 14,
     "videos": 0,
     "quotes": 7,
     "headings": 0,
     "links": 3,
     "maps": 0,
-    "title_len": 39,
+    "title_len": 36,
     "kw_count": 3,
     "links_internal": 3,
     "links_external": 0,
     "links_dup": 0,
     "short_links": 0,
-    "title_words": 8,
-    "title_in_body": 0.75,
+    "title_words": 7,
+    "title_in_body": 0.86,
     "top_words": [
      [
       "오로라",
@@ -1147,16 +1489,13 @@
      "상업어": [
       "결제"
      ],
-     "금융광고": [
-      "보험"
-     ],
+     "금융광고": [],
      "강조어": [
       "가장",
       "아주",
       "정말",
       "제일",
-      "진짜",
-      "최고"
+      "진짜"
      ]
     },
     "score": 98,
@@ -1177,8 +1516,8 @@
    "title": "아이슬란드 블루라군 예약 방법과 후기｜실리카 머드팩과 인워터바 꿀팁",
    "url": "https://blog.naver.com/hbokey/224485736146",
    "date": "2026-11-28T12:00:00+09:00",
-   "comments": 60,
-   "likes": 49,
+   "comments": 62,
+   "likes": 51,
    "category": "해외여행·신혼여행",
    "tags": [
     "블루라군",
@@ -1219,11 +1558,11 @@
      "rank": 1,
      "of": 30,
      "volume": {
-      "pc": 780,
-      "mobile": 5930,
-      "total": 6710,
+      "pc": 1110,
+      "mobile": 8860,
+      "total": 9970,
       "competition": "높음",
-      "date": "2026-11-28"
+      "date": "2026-12-09"
      },
      "docs": null
     },
@@ -1232,24 +1571,24 @@
      "rank": 1,
      "of": 30,
      "volume": {
-      "pc": 200,
-      "mobile": 670,
-      "total": 870,
+      "pc": 210,
+      "mobile": 730,
+      "total": 940,
       "competition": "높음",
-      "date": "2026-11-28"
+      "date": "2026-12-09"
      },
      "docs": null
     },
     {
      "keyword": "블루라군예약",
-     "rank": 1,
+     "rank": 2,
      "of": 30,
      "volume": {
-      "pc": 20,
+      "pc": 30,
       "mobile": 50,
-      "total": 70,
+      "total": 80,
       "competition": "높음",
-      "date": "2026-11-28"
+      "date": "2026-12-09"
      },
      "docs": null
     }
@@ -1347,39 +1686,13 @@
     {
      "keyword": "중치마",
      "rank": null,
-     "of": 30,
+     "of": 31,
      "volume": {
       "pc": 2050,
       "mobile": 9320,
       "total": 11370,
       "competition": "낮음",
       "date": "2026-12-02"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "중치마후기",
-     "rank": 20,
-     "of": 31,
-     "volume": {
-      "pc": 90,
-      "mobile": 200,
-      "total": 290,
-      "competition": "중간",
-      "date": "2026-12-02"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "중치마직구",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 240,
-      "mobile": 480,
-      "total": 720,
-      "competition": "중간",
-      "date": "2026-11-27"
      },
      "docs": null
     }
@@ -1443,7 +1756,7 @@
    "url": "https://blog.naver.com/hbokey/224489752499",
    "date": "2026-11-26T12:00:00+09:00",
    "comments": 70,
-   "likes": 49,
+   "likes": 50,
    "category": "뷰티·헤어 리뷰",
    "tags": [
     "메이플자이미용실",
@@ -1476,36 +1789,10 @@
      "of": 30,
      "volume": {
       "pc": 10,
-      "mobile": 190,
-      "total": 200,
+      "mobile": 200,
+      "total": 210,
       "competition": "중간",
-      "date": "2026-11-26"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "잠원동미용실",
-     "rank": 1,
-     "of": 30,
-     "volume": {
-      "pc": 60,
-      "mobile": 250,
-      "total": 310,
-      "competition": "중간",
-      "date": "2026-11-26"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "반포역미용실",
-     "rank": 1,
-     "of": 30,
-     "volume": {
-      "pc": 10,
-      "mobile": 160,
-      "total": 170,
-      "competition": "중간",
-      "date": "2026-11-26"
+      "date": "2026-12-09"
      },
      "docs": null
     }
@@ -1601,37 +1888,11 @@
      "rank": null,
      "of": 30,
      "volume": {
-      "pc": 390,
-      "mobile": 1140,
-      "total": 1530,
-      "competition": "중간",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "크리스마스마켓",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 4870,
-      "mobile": 19000,
-      "total": 23870,
+      "pc": 350,
+      "mobile": 1070,
+      "total": 1420,
       "competition": "높음",
-      "date": "2026-11-25"
-     },
-     "docs": null
-    },
-    {
-     "keyword": "파리크리스마스마켓",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 140,
-      "mobile": 470,
-      "total": 610,
-      "competition": "높음",
-      "date": "2026-11-25"
+      "date": "2026-12-09"
      },
      "docs": null
     }
@@ -1698,7 +1959,7 @@
    "url": "https://blog.naver.com/hbokey/224485722260",
    "date": "2026-11-24T12:00:00+09:00",
    "comments": 70,
-   "likes": 59,
+   "likes": 60,
    "category": "해외여행·신혼여행",
    "tags": [
     "레이캬비크맛집",
@@ -1727,7 +1988,7 @@
    "keywords": [
     {
      "keyword": "레이캬비크맛집",
-     "rank": 1,
+     "rank": 5,
      "of": 30,
      "volume": {
       "pc": 30,
@@ -1827,7 +2088,7 @@
    "keywords": [
     {
      "keyword": "스톡스네스",
-     "rank": 1,
+     "rank": 2,
      "of": 30,
      "volume": {
       "pc": 10,
@@ -1897,331 +2158,50 @@
      "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
     ]
    }
-  },
-  {
-   "logNo": "224485772231",
-   "title": "2026 블랙프라이데이 여행 할인 총정리｜아고다 플래시세일, 항공, 클룩 쿠폰코드",
-   "url": "https://blog.naver.com/hbokey/224485772231",
-   "date": "2026-11-22T12:00:00+09:00",
-   "comments": 52,
-   "likes": 41,
-   "category": "여행 준비·꿀팁",
-   "tags": [
-    "블랙프라이데이",
-    "블랙프라이데이2026",
-    "블프",
-    "블프여행",
-    "블랙프라이데이여행",
-    "여행할인",
-    "아고다",
-    "아고다메가세일",
-    "아고다플래시세일",
-    "아고다쿠폰",
-    "아고다할인코드",
-    "트립닷컴",
-    "트립닷컴할인코드",
-    "항공권할인",
-    "클룩",
-    "클룩쿠폰",
-    "호텔할인",
-    "여행쿠폰",
-    "연말여행",
-    "해외여행준비"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "블랙프라이데이",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 99700,
-      "mobile": 294900,
-      "total": 394600,
-      "competition": "높음",
-      "date": "2026-11-30"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 1389,
-    "images": 8,
-    "videos": 0,
-    "quotes": 12,
-    "headings": 0,
-    "links": 7,
-    "maps": 0,
-    "title_len": 45,
-    "kw_count": 8,
-    "links_internal": 3,
-    "links_external": 4,
-    "links_dup": 0,
-    "short_links": 4,
-    "title_words": 9,
-    "title_in_body": 0.89,
-    "top_words": [
-     [
-      "할인",
-      11
-     ],
-     [
-      "여행",
-      11
-     ],
-     [
-      "숙소",
-      11
-     ],
-     [
-      "쿠폰",
-      10
-     ],
-     [
-      "최대",
-      10
-     ]
-    ],
-    "flags": {
-     "비속어": [],
-     "상업어": [
-      "결제",
-      "이벤트",
-      "쿠폰",
-      "특가",
-      "할인"
-     ],
-     "금융광고": [],
-     "강조어": [
-      "제일"
-     ]
-    },
-    "score": 88,
-    "tips": [
-     "본문 1,389자 — 1,500자 이상 권장",
-     "제목 45자·낱말 9개 — 15~40자, 낱말 3~12개 권장",
-     "동영상이나 지도 1개 이상",
-     "외부 링크 4개 — 외부(특히 단축·제휴) 링크는 적을수록 안전",
-     "주의 단어: 상업어 결제, 이벤트, 쿠폰, 특가, 할인"
-    ]
-   }
-  },
-  {
-   "logNo": "224480378521",
-   "title": "아이슬란드 비크 마을 산책｜비크 교회 주차와 N1 주유소 핫도그 후기",
-   "url": "https://blog.naver.com/hbokey/224480378521",
-   "date": "2026-11-21T12:00:00+09:00",
-   "comments": 58,
-   "likes": 52,
-   "category": "해외여행·신혼여행",
-   "tags": [
-    "아이슬란드비크",
-    "비크",
-    "비크마을",
-    "비크교회",
-    "비크교회주차",
-    "아이슬란드비크마을",
-    "아이슬란드핫도그",
-    "N1주유소",
-    "아이슬란드주유소",
-    "레이니스드랑가르",
-    "비크검은모래해변",
-    "아이슬란드검은모래해변",
-    "아이슬란드남부",
-    "아이슬란드남부해안",
-    "아이슬란드링로드",
-    "아이슬란드렌트카여행",
-    "아이슬란드신혼여행",
-    "아이슬란드여행",
-    "아이슬란드자유여행",
-    "유럽신혼여행"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "아이슬란드비크",
-     "rank": 1,
-     "of": 30,
-     "volume": {
-      "pc": 10,
-      "mobile": 50,
-      "total": 60,
-      "competition": "낮음",
-      "date": "2026-11-29"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 1641,
-    "images": 27,
-    "videos": 0,
-    "quotes": 9,
-    "headings": 0,
-    "links": 5,
-    "maps": 1,
-    "title_len": 38,
-    "kw_count": 4,
-    "links_internal": 4,
-    "links_external": 1,
-    "links_dup": 0,
-    "short_links": 1,
-    "title_words": 9,
-    "title_in_body": 1.0,
-    "top_words": [
-     [
-      "마을",
-      25
-     ],
-     [
-      "비크",
-      15
-     ],
-     [
-      "교회",
-      13
-     ],
-     [
-      "아이슬란드",
-      12
-     ],
-     [
-      "주유소",
-      9
-     ]
-    ],
-    "flags": {
-     "비속어": [],
-     "상업어": [
-      "무료"
-     ],
-     "금융광고": [],
-     "강조어": [
-      "가장",
-      "제일"
-     ]
-    },
-    "score": 94,
-    "tips": [
-     "'마을' 본문 25회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
-     "외부 링크 1개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
-    ]
-   }
-  },
-  {
-   "logNo": "224483617836",
-   "title": "치이카와 클리닉 예약 방법｜더현대 팝업 사전예약과 공식몰 신상 일정",
-   "url": "https://blog.naver.com/hbokey/224483617836",
-   "date": "2026-11-20T12:00:00+09:00",
-   "comments": 70,
-   "likes": 53,
-   "category": "공연·전시·문화",
-   "tags": [
-    "치이카와클리닉",
-    "치이카와클리닉예약",
-    "치이카와클리닉팝업",
-    "더현대치이카와",
-    "더현대치이카와팝업",
-    "더현대팝업",
-    "치이카와팝업",
-    "치이카와팝업예약",
-    "팝콘D플레이",
-    "치이카와마켓",
-    "치이카와공식몰",
-    "치이카와신상",
-    "치이카와간호사",
-    "간호사치이카와",
-    "치이카와마스코트",
-    "먼작귀",
-    "먼작귀팝업",
-    "치이카와",
-    "치이카와굿즈",
-    "웨이브서울"
-   ],
-   "status": "노출",
-   "total_search": "노출",
-   "keywords": [
-    {
-     "keyword": "치이카와클리닉",
-     "rank": null,
-     "of": 30,
-     "volume": {
-      "pc": 6600,
-      "mobile": 18000,
-      "total": 24600,
-      "competition": "중간",
-      "date": "2026-11-28"
-     },
-     "docs": null
-    }
-   ],
-   "content": {
-    "chars": 1948,
-    "images": 19,
-    "videos": 0,
-    "quotes": 9,
-    "headings": 0,
-    "links": 12,
-    "maps": 1,
-    "title_len": 37,
-    "kw_count": 12,
-    "links_internal": 4,
-    "links_external": 8,
-    "links_dup": 0,
-    "short_links": 0,
-    "title_words": 10,
-    "title_in_body": 1.0,
-    "top_words": [
-     [
-      "치이카",
-      24
-     ],
-     [
-      "예약",
-      14
-     ],
-     [
-      "클리닉",
-      12
-     ],
-     [
-      "더현대",
-      9
-     ],
-     [
-      "출처",
-      8
-     ]
-    ],
-    "flags": {
-     "비속어": [],
-     "상업어": [
-      "결제",
-      "주문"
-     ],
-     "금융광고": [],
-     "강조어": []
-    },
-    "score": 86,
-    "tips": [
-     "대표 키워드 '치이카와클리닉' 본문 12회 — 3~10회 권장",
-     "'치이카' 본문 24회 — 한 낱말 20회 넘으면 반복 과다로 보일 수 있어요",
-     "외부 링크 8개 — 외부(특히 단축·제휴) 링크는 적을수록 안전"
-    ]
-   }
   }
  ],
  "post_stats": [
+  {
+   "logNo": "224509114753",
+   "title": "대만 지우펀 노을 시간｜찻집 창가부터 전망대까지 저녁 동선",
+   "url": "https://blog.naver.com/hbokey/224509114753",
+   "date": "2026-12-09T08:20:00+09:00",
+   "category": "해외여행·신혼여행",
+   "likes": 18,
+   "comments": 8,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDhfMTg0/MDAxNzk2NzM2MjA1NDMz.zbaantjIcuY_Q6ohvIaZMo5DmtlTp0ODjQSCwVqz4uYg.iPB8Myp_PWIFYyyB9ybh8ZU3lXL7Jo8k8brLruu3QZUg.PNG/thumb_jiufen2.png"
+  },
+  {
+   "logNo": "224507007351",
+   "title": "대만 스펀 천등 색깔 의미와 날리는 순서, 폭포까지 다녀온 하루",
+   "url": "https://blog.naver.com/hbokey/224507007351",
+   "date": "2026-12-07T11:51:38.116000+09:00",
+   "category": "해외여행·신혼여행",
+   "likes": 33,
+   "comments": 46,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDFfMjc4/MDAxNzk2MDk2MDg0MjI4.qLd1wGkrrKKcq-J0-oF0xYSqNlqcTr-Pmi1eFsnpuW8g.LlkXcuk0eSMjyxPwfzYjsEKkETiiBCewIJxglZ1Cdt8g.PNG/thumb_shifen3.png"
+  },
+  {
+   "logNo": "224504538471",
+   "title": "얼리언스 티슈오프 립타투 05 무화과 티 베이지 발색과 착색 후기",
+   "url": "https://blog.naver.com/hbokey/224504538471",
+   "date": "2026-12-04T23:19:45.067000+09:00",
+   "category": "뷰티·헤어 리뷰",
+   "likes": 31,
+   "comments": 57,
+   "views": null,
+   "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDRfMTY2/MDAxNzk2MzM5NDI0NTYy.wVBbBbyqe4_YWojvk9XMwzarbgazGhlOCb71-hWVb98g.jy-VI7KfPvp4oWPJYF0DrXBwxsAbxd_BZX5KFnpjghwg.PNG/thumb_earlyance.png"
+  },
   {
    "logNo": "224499367234",
    "title": "대만 예류지질공원 여왕머리 위치와 입장료, 버스투어 1시간 동선",
    "url": "https://blog.naver.com/hbokey/224499367234",
    "date": "2026-12-01T10:04:04.709000+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 51,
-   "comments": 60,
+   "likes": 62,
+   "comments": 101,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDFfNjAg/MDAxNzk2MDkzMTc4MjEy.EX2Oge3sK1IlC9Ju6eHbZ2fd6rYI_MLHabTgezGkKo8g.YIOV73mMMHc_n3V8wF-yOLrnbKcRAdBOjcnHqrlBa9Qg.PNG/thumb_yehliu3.png"
   },
@@ -2231,8 +2211,8 @@
    "url": "https://blog.naver.com/hbokey/224498710145",
    "date": "2026-11-30T20:16:00.586000+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 41,
-   "comments": 22,
+   "likes": 44,
+   "comments": 26,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDFfMjUz/MDAxNzk2MDkzMjEwMjMz.inAhvdzllA_Cg710fGLrFJoy3HIIDbcXrUcC_t8Y4vIg.zuvwu6pnB3ICrVGCyWYCSdJYviDPl0LlMjagw5wvVWcg.PNG/thumb_jinguashi2.png"
   },
@@ -2242,19 +2222,19 @@
    "url": "https://blog.naver.com/hbokey/224492851839",
    "date": "2026-11-30T11:53:15.762000+09:00",
    "category": "여행 준비·꿀팁",
-   "likes": 41,
-   "comments": 33,
+   "likes": 43,
+   "comments": 35,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjRfMjgz/MDAxNzk1NTA4NDM0Mjkx.wN2IUHkIGSgcjsm5Dc1dIeFLFhaAbzECBSldjPR-eVUg.JK5eeCpiULGS8Ymfpn1imI7hiEsJcfH-iO33YIhaRLkg.PNG/thumb_tw12.png"
   },
   {
    "logNo": "224491287049",
-   "title": "12월 해외여행지 추천 5곳, 따뜻한 대만부터 오로라 아이슬란드까지",
+   "title": "12월 해외여행지 5곳, 따뜻한 대만부터 오로라 아이슬란드까지",
    "url": "https://blog.naver.com/hbokey/224491287049",
    "date": "2026-11-30T11:46:27.439000+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 28,
-   "comments": 28,
+   "likes": 30,
+   "comments": 30,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjRfMjM1/MDAxNzk1NTA4NDM5MzM3.uHIexzmPsHsmhCFw0H539DwhsLUzKr22WW7Tn-dPQv4g.RCj2uoFUAPHiuYtdQ-oN7jwTuTwLz9E5C1PH45iM2GEg.PNG/thumb_dec.png"
   },
@@ -2264,19 +2244,19 @@
    "url": "https://blog.naver.com/hbokey/224489877090",
    "date": "2026-11-30T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 16,
+   "likes": 17,
    "comments": 12,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjNfMjY4/MDAxNzk1NDIyNzg5ODY1.5meLlycnxoKWF4z6ibd-NwfYBnZzkfP4PUiJ2DbliCMg.bFYbvKhcrlHEC5e3ES5NweRGhnDBTu5FbPBkRyE5nNIg.PNG/thumb_cash.png"
   },
   {
    "logNo": "224489876244",
-   "title": "아이슬란드 신혼여행 추천 이유 5가지, 9월 오로라와 빙하 하이킹 후기",
+   "title": "아이슬란드 신혼여행 이유 5가지, 9월 오로라와 빙하 하이킹 후기",
    "url": "https://blog.naver.com/hbokey/224489876244",
    "date": "2026-11-29T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 43,
-   "comments": 58,
+   "likes": 47,
+   "comments": 66,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMzBfNDYg/MDAxNzk1OTY1MjczMzkw.Wthba9uDdLHyPKv-o2ELmseSIfYP4avU692lxYjQEdkg.HEE3TiTSLp4kM6Qy-5G73UbgEVQsZ9fPVgpVeuCW6J4g.PNG/thumb_iceland_reason5.png"
   },
@@ -2286,8 +2266,8 @@
    "url": "https://blog.naver.com/hbokey/224485736146",
    "date": "2026-11-28T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 49,
-   "comments": 60,
+   "likes": 51,
+   "comments": 62,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjFfMjU4/MDAxNzk1MjIyMDU0ODI0.iBuhBsQu2xPsuVXeKGvaZtEB21znHi3caikE_fVTI3Ig.5DR1ZgvDuDik2wir-R1gfAms-BoJdfS-H3jtgDrlZk8g.PNG/thumb_bluelagoon2.png"
   },
@@ -2308,7 +2288,7 @@
    "url": "https://blog.naver.com/hbokey/224489752499",
    "date": "2026-11-26T08:20:00+09:00",
    "category": "뷰티·헤어 리뷰",
-   "likes": 49,
+   "likes": 50,
    "comments": 70,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMjNfMTUg/MDAxNzk1NDAzNTc3MzEx.ikGJVai2gzUj4o6vWqUp6SvFlXyti-F0vmUPKabbS8kg.pKvK7YHhxQiQfZVvgbOMNTg_Vnikbllx2kiEoxE9qTkg.PNG/thumb_h.png"
@@ -2330,7 +2310,7 @@
    "url": "https://blog.naver.com/hbokey/224485722260",
    "date": "2026-11-24T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 59,
+   "likes": 60,
    "comments": 70,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTdfMTQ4/MDAxNzk0ODg1MDc2MTE4.8cg5ZaZ1oTINXT51s0ulQRGL7yuC9cxxfxTeI-tOP3gg.mWE4JtKrEQAFP96uOh1BJfKAqDVd28dYK581hRYKsRYg.PNG/thumb_a2.png"
@@ -2385,7 +2365,7 @@
    "url": "https://blog.naver.com/hbokey/224478199793",
    "date": "2026-11-19T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 59,
+   "likes": 60,
    "comments": 77,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTlfOTIg/MDAxNzk1MDQ0ODgyNjg1.vPROqY-RQPeI-7uWUAHudD1zdYGWhjJFghQJ62juxWog.e9t5xLo78IW3LdaJsDkLw5G5OnxWeWaXFwspR-Tg3UYg.PNG/thumb_ic2.png"
@@ -2396,7 +2376,7 @@
    "url": "https://blog.naver.com/hbokey/224478182371",
    "date": "2026-11-18T08:20:00+09:00",
    "category": "데이트 맛집·카페",
-   "likes": 46,
+   "likes": 47,
    "comments": 50,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTBfMjYy/MDAxNzk0Mjk0MDcxMTk4.Mij7PY_i9dwEb_1sNcugULuhW51qh39RtPq9fEeD_okg.Lvex-t7nkIYhbQgLqHkqAY5tUl2Mcm8cVHWewEKhvxog.PNG/thumb_bc.png"
@@ -2429,8 +2409,8 @@
    "url": "https://blog.naver.com/hbokey/224474961011",
    "date": "2026-11-15T08:20:00+09:00",
    "category": "신혼살림·생활 리뷰",
-   "likes": 56,
-   "comments": 60,
+   "likes": 59,
+   "comments": 62,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjQy/MDAxNzk0MDY2NTE4NjIz.1c4D3-zFbDplUXyBTqPDCC_RsHz4KRshjPKf0Pslkksg.YBqotAoXF-UXwoHHhAEhihduzpHdhmhNSPK0v6l7qg8g.PNG/thumb_jc2.png"
   },
@@ -2451,7 +2431,7 @@
    "url": "https://blog.naver.com/hbokey/224474943274",
    "date": "2026-11-13T08:20:00+09:00",
    "category": "신혼살림·생활 리뷰",
-   "likes": 52,
+   "likes": 53,
    "comments": 54,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMTJfMTE0/MDAxNzk0NDUzMjkzNjg5.LrYQuK7wOceDsxMCVYZqBa5MUXP5Wvi1L01bUyQBSuYg.God8PXgZVI3Di1F-iE7io-AW4_68xNNwlpY732MRqGMg.PNG/thumb_bb.png"
@@ -2462,7 +2442,7 @@
    "url": "https://blog.naver.com/hbokey/224470094799",
    "date": "2026-11-12T08:20:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 57,
+   "likes": 58,
    "comments": 83,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfNjEg/MDAxNzk0MDY4NzE5NzU0.5vKo98-kGHMh5CzdDkmsUy8Xq2LfMS-CrqGJ0HfQ3mkg.n_MFrhL8gYd6zgYpmd_n2HaX4J84unjs3uosOKY8PEog.PNG/thumb_diamond.png"
@@ -2517,8 +2497,8 @@
    "url": "https://blog.naver.com/hbokey/224467190796",
    "date": "2026-11-07T08:20:00+09:00",
    "category": "신혼살림·생활 리뷰",
-   "likes": 35,
-   "comments": 18,
+   "likes": 38,
+   "comments": 19,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDVfMjY5/MDAxNzkzODUxMzEyODM4.EQbXMq0W1huqAwiSVvUekAHZY6mNqcEYJIQ_Sp55-h8g.no5m6fAt876uG2LNFjcKlCVdvHb4HWb20fAzL3GBXqEg.PNG/thumb_jc.png"
   },
@@ -2550,7 +2530,7 @@
    "url": "https://blog.naver.com/hbokey/224462080024",
    "date": "2026-11-04T08:30:00+09:00",
    "category": "데이트 맛집·카페",
-   "likes": 82,
+   "likes": 85,
    "comments": 87,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDJfMjU0/MDAxNzkzNTg4MDg4MzM0.qB3vG1qquXBUwsbtlbJig4jrpDNoGGyhwJJl3gi6YZQg.BHXShJmnYbvr5SNMwB19urGpuWrhCMFMWr4nJa4ob0Ag.PNG/thumb_xmascake_2026.png"
@@ -2572,7 +2552,7 @@
    "url": "https://blog.naver.com/hbokey/224461342799",
    "date": "2026-11-02T09:00:00+09:00",
    "category": "여행 준비·꿀팁",
-   "likes": 71,
+   "likes": 72,
    "comments": 84,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjhfMTA5/MDAxNzkzMTg5NjI1ODM5.JdXAXCfL0vd_IbdJQpAoJpwtxwG2v952VsdhPrBUOwIg.-a3LCkRFg-sXP0DjVuIj8iC-Ze0LOQeMqXabFOW-H8cg.PNG/thumb-draft-taiwan-new.png"
@@ -2638,7 +2618,7 @@
    "url": "https://blog.naver.com/hbokey/224453974245",
    "date": "2026-10-27T08:00:00+09:00",
    "category": "해외여행·신혼여행",
-   "likes": 31,
+   "likes": 32,
    "comments": 24,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjdfMjk1/MDAxNzkzMDYyMjE4NzY5.i8dnRb6CAwvwqxHoDb2nOrTX1tBYjvCbQBCYtKIkt7Qg.YRXoVo8PJXxuDWuTvlixUZvWvHwEVkoh_VSwfdcoeSsg.PNG/thumb-224453974245-opera.png"
@@ -2694,7 +2674,7 @@
    "date": "2026-10-23T11:53:29.756000+09:00",
    "category": "꿀팁·체크리스트",
    "likes": 17,
-   "comments": 5,
+   "comments": 8,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjIw/MDAxNzkyOTEwNTg4NjA1.DWL97vnKORbCiC6DJREottk89e3Qg7FsLQrVz3X_yqgg.1qIfaHLPxdxWIT-P9nuBSGpFt6V3vxNpgi8Vnkxcr8Ug.PNG/thumb-224451116799.png"
   },
@@ -2705,7 +2685,7 @@
    "date": "2026-10-22T11:40:11.619000+09:00",
    "category": "결혼준비",
    "likes": 32,
-   "comments": 86,
+   "comments": 87,
    "views": null,
    "thumb": "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjM5/MDAxNzkyOTEwNjU2MzI4.FTtCVsCVchsxrPbl6iTd6iAHjMPSRYmYxakpK48NSTMg.CUf5y9CxLx0uv3w-O_TMWTPrvqnk1nA1L79OYzP8bmwg.PNG/thumb-224449951803.png"
   },
@@ -3879,57 +3859,53 @@
  "watch_keywords": [],
  "competitors": {
   "count": 21,
-  "my_rank": 9,
-  "top_percent": 43,
+  "my_rank": 7,
+  "top_percent": 33,
   "same_topic": 13,
   "my_place": {
-   "visitors_avg": 7,
+   "visitors_avg": 5,
    "subscribers": 8,
-   "posts_30d": 1,
-   "total_posts": 15
+   "posts_30d": 13,
+   "total_posts": 18
   },
   "averages": {
-   "visitors_avg": 382.6,
-   "subscribers": 1385.1,
-   "posts_30d": 24.4,
-   "total_posts": 658.9,
-   "score": 67.8
+   "visitors_avg": 370.0,
+   "subscribers": 1133.5,
+   "posts_30d": 24.6,
+   "total_posts": 580.8,
+   "score": 66.8
   },
   "blogs": [
    {
-    "blog_id": "yune1912",
-    "name": "연이의 일상",
-    "nickname": "연이",
+    "blog_id": "wnsgur70031",
+    "name": "곽자 살아가는 세상",
+    "nickname": "곽자",
     "topic": "세계여행",
-    "subscribers": 1412,
-    "today_visitors": 1775,
-    "visitors_avg": 2518.8,
-    "total_posts": 1838,
-    "posts_30d": 30,
+    "subscribers": 3872,
+    "today_visitors": 2415,
+    "visitors_avg": 4209.0,
+    "total_posts": 1770,
+    "posts_30d": 29,
     "shared": [
      {
-      "keyword": "오랑주리미술관예약",
-      "rank": 4
+      "keyword": "스펀천등",
+      "rank": 2
      },
      {
-      "keyword": "디즈니랜드파리",
-      "rank": 5
+      "keyword": "지우펀",
+      "rank": 6
      },
      {
-      "keyword": "오르세미술관예약",
-      "rank": 8
+      "keyword": "지우펀일몰",
+      "rank": 6
      },
      {
-      "keyword": "오랑주리미술관",
-      "rank": 9
-     },
-     {
-      "keyword": "오르세미술관",
-      "rank": 17
+      "keyword": "지우펀노을",
+      "rank": 20
      }
     ],
     "influencer": false,
-    "score": 87.6,
+    "score": 91.9,
     "rank": 1
    },
    {
@@ -3937,319 +3913,403 @@
     "name": "트래블픽",
     "nickname": "오늘여기",
     "topic": "세계여행",
-    "subscribers": 1375,
-    "today_visitors": 1976,
+    "subscribers": 1371,
+    "today_visitors": 1401,
     "visitors_avg": null,
-    "total_posts": 1308,
+    "total_posts": 1327,
     "posts_30d": 30,
     "shared": [
      {
-      "keyword": "오르세미술관예약",
-      "rank": 6
-     },
-     {
-      "keyword": "생트샤펠",
-      "rank": 11
-     },
-     {
-      "keyword": "파리오페라가르니에",
-      "rank": 12
-     },
-     {
-      "keyword": "오페라가르니에",
-      "rank": 13
-     },
-     {
-      "keyword": "콩시에르주리",
-      "rank": 19
-     },
-     {
-      "keyword": "오랑주리미술관예약",
-      "rank": 26
-     },
-     {
-      "keyword": "파리개선문",
-      "rank": 26
-     },
-     {
-      "keyword": "진과스",
-      "rank": 28
-     }
-    ],
-    "influencer": false,
-    "score": 85.8,
-    "rank": 2
-   },
-   {
-    "blog_id": "pasmal_jun",
-    "name": "All about Paris",
-    "nickname": "Paris Traveler",
-    "topic": "세계여행",
-    "subscribers": 4903,
-    "today_visitors": 486,
-    "visitors_avg": 781.5,
-    "total_posts": 1220,
-    "posts_30d": 30,
-    "shared": [
-     {
-      "keyword": "오랑주리미술관",
-      "rank": 12
-     },
-     {
-      "keyword": "오랑주리미술관예약",
-      "rank": 12
-     },
-     {
-      "keyword": "파리오페라가르니에",
-      "rank": 16
-     },
-     {
-      "keyword": "오르세미술관예약",
-      "rank": 16
-     },
-     {
-      "keyword": "파리개선문",
-      "rank": 18
-     },
-     {
-      "keyword": "오르세미술관",
-      "rank": 21
-     },
-     {
-      "keyword": "오페라가르니에",
-      "rank": 23
-     },
-     {
-      "keyword": "생트샤펠",
-      "rank": 25
-     }
-    ],
-    "influencer": false,
-    "score": 83.4,
-    "rank": 3
-   },
-   {
-    "blog_id": "dini_25",
-    "name": "Dɪɴɪ Dɪᴀʀʏ ·˚ ༘ ♡",
-    "nickname": "디니",
-    "topic": "맛집",
-    "subscribers": 5357,
-    "today_visitors": 271,
-    "visitors_avg": 482.2,
-    "total_posts": 731,
-    "posts_30d": 28,
-    "shared": [
-     {
-      "keyword": "오랑주리미술관예약",
+      "keyword": "파리개선문전망대",
       "rank": 1
      },
      {
-      "keyword": "오랑주리미술관",
-      "rank": 2
+      "keyword": "노트르담대성당예약",
+      "rank": 4
      },
      {
-      "keyword": "오르세미술관",
+      "keyword": "오페라가르니에예약",
+      "rank": 5
+     },
+     {
+      "keyword": "파리오랑주리미술관",
       "rank": 6
      },
      {
-      "keyword": "오페라가르니에",
-      "rank": 7
+      "keyword": "파리콩시에르주리",
+      "rank": 14
      },
      {
-      "keyword": "파리오페라가르니에",
-      "rank": 8
+      "keyword": "노트르담대성당",
+      "rank": 14
      },
      {
-      "keyword": "오르세미술관예약",
-      "rank": 12
+      "keyword": "파리오르세미술관",
+      "rank": 24
      }
     ],
     "influencer": false,
-    "score": 79.0,
-    "rank": 4
+    "score": 83.9,
+    "rank": 2
    },
    {
     "blog_id": "yuni__log_",
     "name": "여니의 여행하고 먹고 사용한 것들의 기록",
     "nickname": "여니의 로그",
     "topic": "맛집",
-    "subscribers": 1916,
-    "today_visitors": 371,
-    "visitors_avg": 634.2,
-    "total_posts": 339,
+    "subscribers": 1932,
+    "today_visitors": 230,
+    "visitors_avg": 576.5,
+    "total_posts": 348,
     "posts_30d": 30,
     "shared": [
      {
       "keyword": "진과스",
-      "rank": 2
+      "rank": 4
      },
      {
-      "keyword": "예류입장료",
-      "rank": 7
+      "keyword": "스펀천등",
+      "rank": 6
      },
      {
       "keyword": "진과스광부도시락",
-      "rank": 9
+      "rank": 17
      },
      {
-      "keyword": "예류여왕머리",
-      "rank": 14
+      "keyword": "예류입장료",
+      "rank": 20
      },
      {
       "keyword": "예류지질공원",
-      "rank": 20
+      "rank": 21
+     },
+     {
+      "keyword": "예류여왕머리",
+      "rank": 21
+     },
+     {
+      "keyword": "지우펀",
+      "rank": 26
      }
     ],
     "influencer": false,
-    "score": 78.7,
-    "rank": 5
+    "score": 78.2,
+    "rank": 3
    },
    {
-    "blog_id": "babyferen",
-    "name": "MY DAY, 하루하루가 채워져 나의 삶이 되다",
-    "nickname": "happyday 햅데",
-    "topic": "국내여행",
-    "subscribers": 530,
-    "today_visitors": 459,
-    "visitors_avg": 831.0,
-    "total_posts": 536,
-    "posts_30d": 30,
+    "blog_id": "withjinykim",
+    "name": "JinyKim’s Universe",
+    "nickname": "꿈꾸는지니킴",
+    "topic": "맛집",
+    "subscribers": 567,
+    "today_visitors": 373,
+    "visitors_avg": 812.5,
+    "total_posts": 625,
+    "posts_30d": 29,
     "shared": [
      {
-      "keyword": "12월해외여행",
+      "keyword": "지우펀노을",
       "rank": 7
      },
      {
-      "keyword": "대만12월날씨",
-      "rank": 9
+      "keyword": "진과스",
+      "rank": 8
      },
      {
-      "keyword": "대만12월옷차림",
-      "rank": 9
+      "keyword": "진과스황금박물관",
+      "rank": 8
      },
      {
-      "keyword": "12월대만여행",
+      "keyword": "진과스광부도시락",
+      "rank": 16
+     },
+     {
+      "keyword": "스펀폭포",
       "rank": 19
      }
     ],
     "influencer": false,
-    "score": 77.9,
-    "rank": 6
+    "score": 77.5,
+    "rank": 4
    },
    {
-    "blog_id": "cat_veling",
-    "name": "인생 여행중인 고양이",
-    "nickname": "캣블링",
+    "blog_id": "pupu556",
+    "name": "딸이랑 세계여행 프로젝트",
+    "nickname": "실비아",
     "topic": "세계여행",
-    "subscribers": 2381,
-    "today_visitors": 321,
-    "visitors_avg": 453.5,
-    "total_posts": 1338,
-    "posts_30d": 28,
-    "shared": [
-     {
-      "keyword": "진과스",
-      "rank": 1
-     },
-     {
-      "keyword": "진과스황금박물관",
-      "rank": 1
-     },
-     {
-      "keyword": "진과스광부도시락",
-      "rank": 2
-     },
-     {
-      "keyword": "파리개선문",
-      "rank": 21
-     }
-    ],
-    "influencer": false,
-    "score": 77.7,
-    "rank": 7
-   },
-   {
-    "blog_id": "gamstory1",
-    "name": "하루공책 | 여행과 맛집 기록",
-    "nickname": "하루공책",
-    "topic": "맛집",
-    "subscribers": 858,
-    "today_visitors": 445,
-    "visitors_avg": 774.5,
-    "total_posts": 81,
+    "subscribers": 3336,
+    "today_visitors": 101,
+    "visitors_avg": 262.8,
+    "total_posts": 1686,
     "posts_30d": 30,
     "shared": [
      {
-      "keyword": "12월해외여행",
+      "keyword": "블루라군예약",
+      "rank": 1
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 2
+     },
+     {
+      "keyword": "아이슬란드블루라군",
       "rank": 3
      },
      {
-      "keyword": "12월대만여행",
-      "rank": 10
-     },
-     {
-      "keyword": "진과스광부도시락",
-      "rank": 11
-     },
-     {
-      "keyword": "진과스",
-      "rank": 15
-     },
-     {
-      "keyword": "대만12월날씨",
-      "rank": 30
+      "keyword": "아이슬란드크로나",
+      "rank": 12
      }
     ],
     "influencer": false,
-    "score": 76.3,
-    "rank": 8
+    "score": 77.1,
+    "rank": 5
+   },
+   {
+    "blog_id": "jaypol_2022",
+    "name": "제이폴의 유럽 미국 살아가며 담는 여행",
+    "nickname": "제이폴",
+    "topic": "세계여행",
+    "subscribers": 4008,
+    "today_visitors": 103,
+    "visitors_avg": 266.2,
+    "total_posts": 392,
+    "posts_30d": 30,
+    "shared": [
+     {
+      "keyword": "레이캬비크맛집",
+      "rank": 12
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 20
+     },
+     {
+      "keyword": "아이슬란드화폐",
+      "rank": 22
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 22
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 25
+     },
+     {
+      "keyword": "유럽크리스마스마켓",
+      "rank": 28
+     }
+    ],
+    "influencer": false,
+    "score": 75.8,
+    "rank": 6
    },
    {
     "blog_id": "hbokey",
     "name": "쭈아월드｜우당탕탕 여행일기",
     "nickname": "쭈아",
     "topic": "세계여행",
-    "subscribers": 967,
-    "today_visitors": 259,
-    "visitors_avg": 473.2,
-    "total_posts": 151,
-    "posts_30d": 32,
+    "subscribers": 1013,
+    "today_visitors": 142,
+    "visitors_avg": 298.2,
+    "total_posts": 154,
+    "posts_30d": 28,
     "shared": [],
-    "score": 74.6,
+    "score": 70.9,
     "me": true,
-    "rank": 9
+    "rank": 7
    },
    {
-    "blog_id": "tourdesigner",
-    "name": "투어디자이너 여행 크리에이터",
-    "nickname": "투어디자이너",
-    "topic": "세계여행",
-    "subscribers": 5763,
-    "today_visitors": 206,
+    "blog_id": "sto0917",
+    "name": "피카Chu 블로그",
+    "nickname": "피카Chu",
+    "topic": "취미",
+    "subscribers": 284,
+    "today_visitors": 245,
     "visitors_avg": null,
-    "total_posts": 2277,
-    "posts_30d": 20,
+    "total_posts": 1344,
+    "posts_30d": 29,
     "shared": [
      {
-      "keyword": "오랑주리미술관",
-      "rank": 1
-     },
-     {
-      "keyword": "오르세미술관",
+      "keyword": "예류여왕머리",
       "rank": 2
      },
      {
-      "keyword": "오랑주리미술관예약",
-      "rank": 2
+      "keyword": "진과스",
+      "rank": 3
      },
      {
-      "keyword": "오르세미술관예약",
-      "rank": 5
+      "keyword": "진과스황금박물관",
+      "rank": 3
+     },
+     {
+      "keyword": "진과스광부도시락",
+      "rank": 7
+     },
+     {
+      "keyword": "지우펀",
+      "rank": 12
+     },
+     {
+      "keyword": "스펀천등",
+      "rank": 15
      }
     ],
     "influencer": false,
-    "score": 70.7,
+    "score": 70.4,
+    "rank": 8
+   },
+   {
+    "blog_id": "wienj0608",
+    "name": "유럽을 오래 걷다",
+    "nickname": "유럽산책자",
+    "topic": "세계여행",
+    "subscribers": 634,
+    "today_visitors": 219,
+    "visitors_avg": null,
+    "total_posts": 299,
+    "posts_30d": 30,
+    "shared": [
+     {
+      "keyword": "노트르담대성당예약",
+      "rank": 3
+     },
+     {
+      "keyword": "노트르담대성당",
+      "rank": 5
+     },
+     {
+      "keyword": "파리개선문전망대",
+      "rank": 5
+     },
+     {
+      "keyword": "유럽크리스마스마켓",
+      "rank": 11
+     }
+    ],
+    "influencer": false,
+    "score": 70.4,
+    "rank": 9
+   },
+   {
+    "blog_id": "kdw743",
+    "name": "\"어웨이로그 (Awaylog)\"-행복한 사진여행",
+    "nickname": "하쿠",
+    "topic": "세계여행",
+    "subscribers": 1423,
+    "today_visitors": 79,
+    "visitors_avg": null,
+    "total_posts": 400,
+    "posts_30d": 30,
+    "shared": [
+     {
+      "keyword": "아이슬란드환전",
+      "rank": 1
+     },
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 2
+     },
+     {
+      "keyword": "아이슬란드오로라",
+      "rank": 3
+     },
+     {
+      "keyword": "아이슬란드크로나",
+      "rank": 5
+     },
+     {
+      "keyword": "파리오르세미술관",
+      "rank": 12
+     }
+    ],
+    "influencer": false,
+    "score": 67.0,
     "rank": 10
+   },
+   {
+    "blog_id": "i_want_it_",
+    "name": "오늘의 아온",
+    "nickname": "아온",
+    "topic": "세계여행",
+    "subscribers": 1693,
+    "today_visitors": 142,
+    "visitors_avg": 233.8,
+    "total_posts": 405,
+    "posts_30d": 19,
+    "shared": [
+     {
+      "keyword": "레이캬비크맛집",
+      "rank": 4
+     },
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 20
+     },
+     {
+      "keyword": "아이슬란드환전",
+      "rank": 25
+     },
+     {
+      "keyword": "아이슬란드오로라",
+      "rank": 28
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 30
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 30
+     }
+    ],
+    "influencer": false,
+    "score": 65.9,
+    "rank": 11
+   },
+   {
+    "blog_id": "roadeat-",
+    "name": "로드투잇",
+    "nickname": "로드잇",
+    "topic": "세계여행",
+    "subscribers": 820,
+    "today_visitors": 123,
+    "visitors_avg": 332.0,
+    "total_posts": 381,
+    "posts_30d": 17,
+    "shared": [
+     {
+      "keyword": "블루라군예약",
+      "rank": 8
+     },
+     {
+      "keyword": "파리콩시에르주리",
+      "rank": 10
+     },
+     {
+      "keyword": "오페라가르니에예약",
+      "rank": 12
+     },
+     {
+      "keyword": "지우펀",
+      "rank": 13
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 14
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 16
+     },
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 22
+     }
+    ],
+    "influencer": false,
+    "score": 64.8,
+    "rank": 12
    },
    {
     "blog_id": "silverlove_n",
@@ -4257,386 +4317,334 @@
     "nickname": "홀리",
     "topic": "세계여행",
     "subscribers": 652,
-    "today_visitors": 124,
-    "visitors_avg": 207.2,
-    "total_posts": 808,
-    "posts_30d": 26,
+    "today_visitors": 74,
+    "visitors_avg": 194.0,
+    "total_posts": 798,
+    "posts_30d": 20,
     "shared": [
      {
-      "keyword": "콩시에르주리",
-      "rank": 7
+      "keyword": "파리콩시에르주리",
+      "rank": 6
      },
      {
-      "keyword": "콩시에르주리후기",
-      "rank": 17
-     },
-     {
-      "keyword": "파리오페라가르니에",
-      "rank": 23
-     },
-     {
-      "keyword": "오페라가르니에",
-      "rank": 24
-     },
-     {
-      "keyword": "생트샤펠",
-      "rank": 28
-     },
-     {
-      "keyword": "파리개선문",
-      "rank": 30
-     }
-    ],
-    "influencer": false,
-    "score": 68.7,
-    "rank": 11
-   },
-   {
-    "blog_id": "sto0917",
-    "name": "피카Chu 블로그",
-    "nickname": "피카Chu",
-    "topic": "취미",
-    "subscribers": 274,
-    "today_visitors": 232,
-    "visitors_avg": null,
-    "total_posts": 1335,
-    "posts_30d": 27,
-    "shared": [
-     {
-      "keyword": "진과스황금박물관",
-      "rank": 2
-     },
-     {
-      "keyword": "예류여왕머리",
-      "rank": 3
-     },
-     {
-      "keyword": "진과스",
-      "rank": 3
-     },
-     {
-      "keyword": "진과스광부도시락",
-      "rank": 5
-     },
-     {
-      "keyword": "예류지질공원",
+      "keyword": "사크레쾨르대성당",
       "rank": 8
-     }
-    ],
-    "influencer": false,
-    "score": 68.7,
-    "rank": 12
-   },
-   {
-    "blog_id": "roadeat-",
-    "name": "로드투잇",
-    "nickname": "로드잇",
-    "topic": "세계여행",
-    "subscribers": 817,
-    "today_visitors": 211,
-    "visitors_avg": 373.0,
-    "total_posts": 377,
-    "posts_30d": 16,
-    "shared": [
+     },
      {
-      "keyword": "블루라군",
+      "keyword": "파리개선문전망대",
       "rank": 9
      },
      {
-      "keyword": "블루라군예약",
-      "rank": 9
-     },
-     {
-      "keyword": "콩시에르주리후기",
-      "rank": 10
-     },
-     {
-      "keyword": "아이슬란드블루라군",
-      "rank": 12
-     },
-     {
-      "keyword": "아이슬란드빙하투어",
-      "rank": 15
-     },
-     {
-      "keyword": "콩시에르주리",
-      "rank": 16
-     }
-    ],
-    "influencer": false,
-    "score": 64.8,
-    "rank": 13
-   },
-   {
-    "blog_id": "sunnyside___up",
-    "name": "무늬의 여행일기",
-    "nickname": "나문희무늬",
-    "topic": "세계여행",
-    "subscribers": 214,
-    "today_visitors": 132,
-    "visitors_avg": 237.5,
-    "total_posts": 38,
-    "posts_30d": 26,
-    "shared": [
-     {
-      "keyword": "대만12월날씨",
-      "rank": 5
-     },
-     {
-      "keyword": "대만12월옷차림",
-      "rank": 6
-     },
-     {
-      "keyword": "예류입장료",
-      "rank": 12
-     },
-     {
-      "keyword": "12월대만여행",
-      "rank": 23
-     }
-    ],
-    "influencer": false,
-    "score": 63.3,
-    "rank": 14
-   },
-   {
-    "blog_id": "ollehahi",
-    "name": "오늘 하루:)",
-    "nickname": "Ohhazl",
-    "topic": "세계여행",
-    "subscribers": 219,
-    "today_visitors": 143,
-    "visitors_avg": null,
-    "total_posts": 225,
-    "posts_30d": 21,
-    "shared": [
-     {
-      "keyword": "콩시에르주리후기",
-      "rank": 2
-     },
-     {
-      "keyword": "콩시에르주리",
-      "rank": 6
-     },
-     {
-      "keyword": "파리개선문",
-      "rank": 19
-     },
-     {
-      "keyword": "오랑주리미술관예약",
+      "keyword": "파리오르세미술관",
       "rank": 20
      },
      {
-      "keyword": "생트샤펠",
-      "rank": 27
+      "keyword": "오페라가르니에예약",
+      "rank": 21
      }
     ],
     "influencer": false,
-    "score": 59.4,
-    "rank": 15
+    "score": 64.3,
+    "rank": 13
    },
    {
-    "blog_id": "jolliya",
-    "name": "투어 어드바이스 - 똑똑한 해외여행의 시작",
-    "nickname": "tour advice",
+    "blog_id": "wisdom_92-",
+    "name": "김씨의 정보통",
+    "nickname": "김씨",
     "topic": "세계여행",
-    "subscribers": 656,
-    "today_visitors": 69,
+    "subscribers": 77,
+    "today_visitors": 209,
     "visitors_avg": null,
-    "total_posts": 262,
-    "posts_30d": 18,
+    "total_posts": 71,
+    "posts_30d": 30,
     "shared": [
      {
-      "keyword": "아이슬란드환전",
+      "keyword": "12월해외여행",
+      "rank": 1
+     },
+     {
+      "keyword": "연말해외여행",
+      "rank": 1
+     },
+     {
+      "keyword": "아이슬란드오로라",
+      "rank": 1
+     },
+     {
+      "keyword": "12월대만여행",
       "rank": 2
      },
      {
-      "keyword": "아이슬란드화폐",
+      "keyword": "대만12월옷차림",
       "rank": 3
      },
      {
-      "keyword": "아이슬란드크로나",
-      "rank": 8
-     },
-     {
-      "keyword": "블루라군예약",
-      "rank": 30
+      "keyword": "대만12월날씨",
+      "rank": 12
      }
     ],
     "influencer": false,
-    "score": 56.1,
-    "rank": 16
-   },
-   {
-    "blog_id": "dazzle10_",
-    "name": "효용",
-    "nickname": "효용",
-    "topic": "일상·생각",
-    "subscribers": 140,
-    "today_visitors": 77,
-    "visitors_avg": 148.5,
-    "total_posts": 158,
-    "posts_30d": 17,
-    "shared": [
-     {
-      "keyword": "아이슬란드화폐",
-      "rank": 7
-     },
-     {
-      "keyword": "블루라군예약",
-      "rank": 14
-     },
-     {
-      "keyword": "스톡스네스",
-      "rank": 22
-     },
-     {
-      "keyword": "아이슬란드블루라군",
-      "rank": 24
-     },
-     {
-      "keyword": "아이슬란드환전",
-      "rank": 27
-     }
-    ],
-    "influencer": false,
-    "score": 55.6,
-    "rank": 17
+    "score": 63.8,
+    "rank": 14
    },
    {
     "blog_id": "4traveler_",
     "name": "포트래블러 | 4인 가족의 세계여행",
     "nickname": "포트래블러",
     "topic": "세계여행",
-    "subscribers": 19,
-    "today_visitors": 113,
-    "visitors_avg": 130.8,
-    "total_posts": 27,
-    "posts_30d": 27,
+    "subscribers": 31,
+    "today_visitors": 120,
+    "visitors_avg": 272.5,
+    "total_posts": 30,
+    "posts_30d": 29,
     "shared": [
      {
+      "keyword": "레이캬비크맛집",
+      "rank": 1
+     },
+     {
       "keyword": "아이슬란드빙하투어",
-      "rank": 4
-     },
-     {
-      "keyword": "아이슬란드블루라군",
-      "rank": 7
-     },
-     {
-      "keyword": "아이슬란드비크",
       "rank": 7
      },
      {
       "keyword": "블루라군예약",
-      "rank": 13
+      "rank": 7
      },
      {
-      "keyword": "아이슬란드크로나",
-      "rank": 18
-     }
-    ],
-    "influencer": false,
-    "score": 55.1,
-    "rank": 18
-   },
-   {
-    "blog_id": "mromygod",
-    "name": "사초그제 여행 + 일상이야기",
-    "nickname": "사초그제",
-    "topic": "세계여행",
-    "subscribers": 58,
-    "today_visitors": 80,
-    "visitors_avg": null,
-    "total_posts": 115,
-    "posts_30d": 23,
-    "shared": [
-     {
-      "keyword": "예류여왕머리",
-      "rank": 8
-     },
-     {
-      "keyword": "오르세미술관",
+      "keyword": "아이슬란드환전",
       "rank": 10
      },
      {
-      "keyword": "예류지질공원",
-      "rank": 11
+      "keyword": "아이슬란드블루라군",
+      "rank": 12
      },
      {
-      "keyword": "예류입장료",
-      "rank": 18
+      "keyword": "아이슬란드크로나",
+      "rank": 13
      }
     ],
     "influencer": false,
-    "score": 53.9,
-    "rank": 19
+    "score": 61.6,
+    "rank": 15
    },
    {
-    "blog_id": "bbipengtrip",
-    "name": "삐펭트립 | 자유여행 준비노트",
-    "nickname": "삐펭",
+    "blog_id": "ollehahi",
+    "name": "오늘 하루:)",
+    "nickname": "Ohhazl",
     "topic": "세계여행",
-    "subscribers": 18,
-    "today_visitors": 59,
+    "subscribers": 235,
+    "today_visitors": 115,
     "visitors_avg": null,
-    "total_posts": 121,
+    "total_posts": 233,
+    "posts_30d": 25,
+    "shared": [
+     {
+      "keyword": "노트르담대성당",
+      "rank": 1
+     },
+     {
+      "keyword": "노트르담대성당예약",
+      "rank": 2
+     },
+     {
+      "keyword": "파리콩시에르주리",
+      "rank": 8
+     },
+     {
+      "keyword": "사크레쾨르대성당",
+      "rank": 12
+     },
+     {
+      "keyword": "파리오르세미술관",
+      "rank": 19
+     },
+     {
+      "keyword": "파리오랑주리미술관",
+      "rank": 28
+     }
+    ],
+    "influencer": false,
+    "score": 61.1,
+    "rank": 16
+   },
+   {
+    "blog_id": "tasadar7777",
+    "name": "＃크크비의 여행블로그♥",
+    "nickname": "크크비",
+    "topic": "국내여행",
+    "subscribers": 796,
+    "today_visitors": 106,
+    "visitors_avg": null,
+    "total_posts": 872,
     "posts_30d": 19,
     "shared": [
      {
-      "keyword": "디즈니랜드파리",
+      "keyword": "진과스",
       "rank": 2
+     },
+     {
+      "keyword": "스펀폭포",
+      "rank": 3
+     },
+     {
+      "keyword": "예류입장료",
+      "rank": 6
+     },
+     {
+      "keyword": "예류지질공원",
+      "rank": 7
+     },
+     {
+      "keyword": "진과스광부도시락",
+      "rank": 9
+     },
+     {
+      "keyword": "예류여왕머리",
+      "rank": 11
+     }
+    ],
+    "influencer": false,
+    "score": 60.9,
+    "rank": 17
+   },
+   {
+    "blog_id": "wbj_book",
+    "name": "똑똑한 자산, 단단한 일상",
+    "nickname": "지니비니",
+    "topic": "비즈니스·경제",
+    "subscribers": 119,
+    "today_visitors": 48,
+    "visitors_avg": null,
+    "total_posts": 199,
+    "posts_30d": 30,
+    "shared": [
+     {
+      "keyword": "몽마르트언덕",
+      "rank": 1
+     },
+     {
+      "keyword": "사크레쾨르대성당",
+      "rank": 3
+     },
+     {
+      "keyword": "파리개선문전망대",
+      "rank": 11
+     },
+     {
+      "keyword": "노트르담대성당예약",
+      "rank": 12
+     },
+     {
+      "keyword": "노트르담대성당",
+      "rank": 13
+     }
+    ],
+    "influencer": false,
+    "score": 58.1,
+    "rank": 18
+   },
+   {
+    "blog_id": "jolliya",
+    "name": "투어 어드바이스 - 똑똑한 해외여행의 시작",
+    "nickname": "tour advice",
+    "topic": "세계여행",
+    "subscribers": 659,
+    "today_visitors": 38,
+    "visitors_avg": null,
+    "total_posts": 264,
+    "posts_30d": 13,
+    "shared": [
+     {
+      "keyword": "아이슬란드환전",
+      "rank": 2
+     },
+     {
+      "keyword": "아이슬란드화폐",
+      "rank": 2
+     },
+     {
+      "keyword": "아이슬란드크로나",
+      "rank": 7
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 25
+     }
+    ],
+    "influencer": false,
+    "score": 49.6,
+    "rank": 19
+   },
+   {
+    "blog_id": "dazzle10_",
+    "name": "효용",
+    "nickname": "효용",
+    "topic": "일상·생각",
+    "subscribers": 142,
+    "today_visitors": 50,
+    "visitors_avg": 114.2,
+    "total_posts": 159,
+    "posts_30d": 9,
+    "shared": [
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 3
+     },
+     {
+      "keyword": "아이슬란드화폐",
+      "rank": 7
+     },
+     {
+      "keyword": "스톡스네스",
+      "rank": 13
+     },
+     {
+      "keyword": "블루라군예약",
+      "rank": 16
+     },
+     {
+      "keyword": "아이슬란드환전",
+      "rank": 27
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 27
+     }
+    ],
+    "influencer": false,
+    "score": 48.8,
+    "rank": 20
+   },
+   {
+    "blog_id": "bbangdaeng94",
+    "name": "잘 보낸 삶을 기록하는 빵댕",
+    "nickname": "빵댕94",
+    "topic": "일상·생각",
+    "subscribers": 20,
+    "today_visitors": 58,
+    "visitors_avg": 127.2,
+    "total_posts": 13,
+    "posts_30d": 13,
+    "shared": [
+     {
+      "keyword": "아이슬란드빙하투어",
+      "rank": 1
+     },
+     {
+      "keyword": "아이슬란드블루라군",
+      "rank": 2
+     },
+     {
+      "keyword": "블루라군",
+      "rank": 3
      },
      {
       "keyword": "블루라군예약",
       "rank": 5
-     },
-     {
-      "keyword": "블루라군",
-      "rank": 17
-     },
-     {
-      "keyword": "아이슬란드블루라군",
-      "rank": 20
      }
     ],
     "influencer": false,
-    "score": 47.2,
-    "rank": 20
-   },
-   {
-    "blog_id": "leezueun_",
-    "name": "이제 부터",
-    "nickname": "맛짱이",
-    "topic": "맛집",
-    "subscribers": 140,
-    "today_visitors": 53,
-    "visitors_avg": 79.0,
-    "total_posts": 44,
-    "posts_30d": 11,
-    "shared": [
-     {
-      "keyword": "오르세미술관예약",
-      "rank": 9
-     },
-     {
-      "keyword": "오르세미술관",
-      "rank": 12
-     },
-     {
-      "keyword": "오랑주리미술관예약",
-      "rank": 14
-     },
-     {
-      "keyword": "오랑주리미술관",
-      "rank": 16
-     },
-     {
-      "keyword": "파리개선문",
-      "rank": 20
-     }
-    ],
-    "influencer": false,
-    "score": 46.6,
+    "score": 44.9,
     "rank": 21
    }
   ]
